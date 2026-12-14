@@ -440,6 +440,7 @@ function renderMatrix() {
                           <div class="card-badges">
                             <span class="badge badge-primary">${escapeHtml(m.vendor)}</span>
                             <span class="badge">上下文 ${escapeHtml(m.contextWindow)}</span>
+                            ${typeof m.metrics?.intelligenceIndex === 'number' ? `<span class="badge badge-success">AA 智力分 ${m.metrics.intelligenceIndex}</span>` : ''}
                           </div>
                           <h4 class="card-title">${escapeHtml(m.name)}</h4>
                           <div class="card-meta">对标上一代：${escapeHtml(m.previousGen)}</div>
@@ -568,7 +569,7 @@ function renderSourcesDialog() {
           <div class="card-meta">${escapeHtml(s.type)} · 本次抓取 ${s.itemCount} 条</div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;">
-          <span class="badge ${s.status === 'ok' ? 'badge-success' : 'badge-warning'}">${s.status === 'ok' ? '正常' : '异常'}</span>
+          <span class="badge ${s.status === 'ok' ? 'badge-success' : 'badge-warning'}">${s.status === 'ok' ? '正常' : s.status === 'unconfigured' ? '待配置 Key' : '异常'}</span>
           <a class="source-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">源地址</a>
         </div>
       </div>`

@@ -1,16 +1,16 @@
 {
-  "lastCrawlAt": "2026-12-14T12:04:31.709Z",
+  "lastCrawlAt": "2026-12-14T12:54:42.581Z",
   "latestDate": "2026-12-14",
   "latestWeek": "2026-W51",
   "latestMonth": "2026-12",
   "totalDays": 55,
   "totalWeeks": 24,
   "totalMonths": 13,
-  "totalItems": 104,
+  "totalItems": 106,
   "dates": [
     {
       "date": "2026-12-14",
-      "count": 4,
+      "count": 6,
       "spotlightCount": 1,
       "categories": [
         "coding-agent",
@@ -470,7 +470,7 @@
       "label": "2026 第51周 (12-14 ~ 12-20)",
       "weekStart": "2026-12-14",
       "weekEnd": "2026-12-20",
-      "count": 4,
+      "count": 6,
       "spotlightCount": 1
     },
     {
@@ -662,7 +662,7 @@
     {
       "monthKey": "2026-12",
       "label": "2026年12月",
-      "count": 44,
+      "count": 46,
       "spotlightCount": 25
     },
     {
@@ -739,6 +739,14 @@
     }
   ],
   "sourceHealth": [
+    {
+      "id": "artificial-analysis-v2",
+      "label": "Artificial Analysis Official v2 API (待配置 ARTIFICIAL_ANALYSIS_API_KEY)",
+      "type": "Official Benchmark API",
+      "status": "unconfigured",
+      "itemCount": 0,
+      "url": "https://artificialanalysis.ai/insights/api-access"
+    },
     {
       "id": "antigravity-blog-rss",
       "label": "Antigravity Official Blog",
@@ -836,20 +844,20 @@
       "url": "https://github.com/anthropics/claude-code/releases"
     },
     {
-      "id": "qwen-agent",
-      "label": "Qwen-Agent (通义千问智能体) (QwenLM/Qwen-Agent)",
-      "type": "GitHub Releases",
-      "status": "ok",
-      "itemCount": 5,
-      "url": "https://github.com/QwenLM/Qwen-Agent/releases"
-    },
-    {
       "id": "qwen-blog-rss",
       "label": "Qwen Official Blog",
       "type": "Official RSS",
       "status": "ok",
       "itemCount": 12,
       "url": "https://qwenlm.github.io/blog/index.xml"
+    },
+    {
+      "id": "qwen-agent",
+      "label": "Qwen-Agent (通义千问智能体) (QwenLM/Qwen-Agent)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases"
     },
     {
       "id": "qwen3-coder-repo",

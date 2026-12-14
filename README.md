@@ -23,6 +23,13 @@ npm run build   # 构建静态站点至 dist/
 npm run deploy  # 部署至 Cloudflare Pages
 ```
 
-## 每日定时任务
+## 每日定时任务与配置项
 
 通过 `.github/workflows/daily-crawl.yml` 在每天 UTC 22:00（北京时间次日 06:00）自动执行抓取、校验、构建、提交归档并部署至 Cloudflare Pages。
+
+环境变量与 GitHub Secrets 配置说明（见 `.env.example`）：
+
+- `ARTIFICIAL_ANALYSIS_API_KEY`（可选推荐）：Artificial Analysis 官方 v2 Data API 密钥，配置后每日自动校准主流模型的 Intelligence Index、Coding Index、实测 TPS 与美元单价。
+- `NOTIFY_WEBHOOK_URL`（可选）：飞书 / 企业微信 / 钉钉 / Slack Webhook 地址，发现新发布动态时第一时间推送提醒。
+- `CLOUDFLARE_API_TOKEN` & `CLOUDFLARE_ACCOUNT_ID`：用于 GitHub Actions 自动部署至 Cloudflare Pages。
+- `AI_API_KEY` / `AI_BASE_URL` / `AI_MODEL`（可选）：用于英文 Release Notes 自动精炼中文摘要。

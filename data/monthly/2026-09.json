@@ -1,7 +1,7 @@
 {
   "monthKey": "2026-09",
   "label": "2026年09月",
-  "updatedAt": "2026-12-14T12:04:31.705Z",
+  "updatedAt": "2026-12-14T12:54:42.572Z",
   "items": [
     {
       "id": "hf-deepseek-ai-DeepSeek-V4-Flash-Vision-Exp",
@@ -19,7 +19,7 @@
       "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4-Flash-Vision-Exp，下载量 27410，标签：transformers / safetensors / deepseek_v4 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-        "任务类型：image-text-to-text · 累计下载 27410 · 点赞 905",
+        "任务类型：image-text-to-text · 累计下载 27410 · 点赞 906",
         "核心特性标签：transformers, safetensors, deepseek_v4, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",

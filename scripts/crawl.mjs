@@ -13,7 +13,8 @@ import {
   inferDomesticCategory,
   detectChangeType,
   parseRssItems,
-  summarizeWithAiIfAvailable
+  summarizeWithAiIfAvailable,
+  calibrateCatalogWithArtificialAnalysis
 } from './analyzer.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -26,6 +27,7 @@ const CATALOG_PATH = path.join(DATA_DIR, 'models-catalog.json');
 const INDEX_PATH = path.join(DATA_DIR, 'index.json');
 const LATEST_NEW_PATH = path.join(DATA_DIR, 'latest-new.json');
 const IDE_FOCUS_PATH = path.join(DATA_DIR, 'ide-focus.json');
+const AA_BENCHMARKS_PATH = path.join(DATA_DIR, 'aa-benchmarks.json');
 
 const USER_AGENT = '79team-ai-model-daily/1.0 (+https://github.com/rowkin/ai-model-daily)';
 
@@ -395,6 +397,75 @@ async function crawlOpenRouterModels(sourceHealth) {
   return entries;
 }
 
+async function crawlArtificialAnalysis(catalog, sourceHealth) {
+  const apiKey = process.env.ARTIFICIAL_ANALYSIS_API_KEY;
+  const endpoint = process.env.ARTIFICIAL_ANALYSIS_API_URL || 'https://artificialanalysis.ai/api/v2/language/models';
+
+  if (!apiKey) {
+    sourceHealth.push({
+      id: 'artificial-analysis-v2',
+      label: 'Artificial Analysis Official v2 API (待配置 ARTIFICIAL_ANALYSIS_API_KEY)',
+      type: 'Official Benchmark API',
+      status: 'unconfigured',
+      itemCount: 0,
+      url: 'https://artificialanalysis.ai/insights/api-access'
+    });
+    return catalog;
+  }
+
+  try {
+    const payload = await fetchJson(endpoint, { 'x-api-key': apiKey });
+    const aaModels = Array.isArray(payload?.data) ? payload.data : [];
+    const { catalog: calibrated, matchedCount } = calibrateCatalogWithArtificialAnalysis(catalog, aaModels);
+
+    if (matchedCount > 0) {
+      await fs.writeFile(CATALOG_PATH, JSON.stringify(calibrated, null, 2));
+    }
+
+    const topBenchmarks = aaModels
+      .filter((m) => typeof m.evaluations?.artificial_analysis_intelligence_index === 'number')
+      .sort((a, b) => (b.evaluations.artificial_analysis_intelligence_index || 0) - (a.evaluations.artificial_analysis_intelligence_index || 0))
+      .slice(0, 30)
+      .map((m) => ({
+        id: m.id,
+        name: m.name,
+        creator: m.model_creator?.name || '-',
+        intelligenceIndex: m.evaluations?.artificial_analysis_intelligence_index ?? null,
+        codingIndex: m.evaluations?.artificial_analysis_coding_index ?? null,
+        tps: m.performance_v3?.mean_output_tokens_per_second ?? null,
+        inputPer1M: m.pricing?.price_1m_input_tokens ?? null,
+        outputPer1M: m.pricing?.price_1m_output_tokens ?? null
+      }));
+
+    await fs.writeFile(
+      AA_BENCHMARKS_PATH,
+      JSON.stringify({ updatedAt: new Date().toISOString(), total: aaModels.length, top: topBenchmarks }, null, 2)
+    );
+
+    sourceHealth.push({
+      id: 'artificial-analysis-v2',
+      label: `Artificial Analysis Official v2 API (已校准 ${matchedCount} 个目录模型)`,
+      type: 'Official Benchmark API',
+      status: 'ok',
+      itemCount: aaModels.length,
+      url: 'https://artificialanalysis.ai/models'
+    });
+
+    return calibrated;
+  } catch (err) {
+    sourceHealth.push({
+      id: 'artificial-analysis-v2',
+      label: 'Artificial Analysis Official v2 API',
+      type: 'Official Benchmark API',
+      status: 'error',
+      error: err.message,
+      itemCount: 0,
+      url: 'https://artificialanalysis.ai/models'
+    });
+    return catalog;
+  }
+}
+
 async function loadExistingDaily(date) {
   const filePath = path.join(DAILY_DIR, `${date}.json`);
   try {
@@ -411,9 +482,11 @@ async function runCrawl() {
   await fs.mkdir(WEEKLY_DIR, { recursive: true });
   await fs.mkdir(MONTHLY_DIR, { recursive: true });
   const catalogRaw = await fs.readFile(CATALOG_PATH, 'utf8');
-  const catalog = JSON.parse(catalogRaw);
-  const catalogMap = buildCatalogMap(catalog);
+  let catalog = JSON.parse(catalogRaw);
   const sourceHealth = [];
+
+  catalog = await crawlArtificialAnalysis(catalog, sourceHealth);
+  const catalogMap = buildCatalogMap(catalog);
 
   console.log('开始抓取权威信源 (GitHub Releases / 官方 RSS / HuggingFace / 实时模型榜)...');
   const [ghItems, rssItems, hfItems, orItems] = await Promise.all([

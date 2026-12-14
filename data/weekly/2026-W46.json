@@ -3,7 +3,7 @@
   "label": "2026 第46周 (11-09 ~ 11-15)",
   "weekStart": "2026-11-09",
   "weekEnd": "2026-11-15",
-  "updatedAt": "2026-12-14T12:04:31.693Z",
+  "updatedAt": "2026-12-14T12:54:42.562Z",
   "items": [
     {
       "id": "or-google-gemini-4-hydrogen",
@@ -240,7 +240,7 @@
       "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1017，下载量 508849，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "任务类型：image-text-to-text · 累计下载 508849 · 点赞 5932",
+        "任务类型：image-text-to-text · 累计下载 508849 · 点赞 5937",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",

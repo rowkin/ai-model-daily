@@ -190,3 +190,60 @@ export async function summarizeWithAiIfAvailable(entry) {
     return entry;
   }
 }
+
+/**
+ * 使用 Artificial Analysis v2 API 返回的模型列表自动校准本地模型目录的智力分、实测吞吐与单价。
+ */
+export function calibrateCatalogWithArtificialAnalysis(catalog, aaModels = []) {
+  if (!catalog || !Array.isArray(catalog.models) || !Array.isArray(aaModels) || aaModels.length === 0) {
+    return { catalog, matchedCount: 0 };
+  }
+
+  let matchedCount = 0;
+  const normalize = (s = '') => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+  const updatedModels = catalog.models.map((model) => {
+    const targetTokens = normalize(model.name.split('(')[0]);
+    const match = aaModels.find((aa) => {
+      const aaNorm = normalize(aa.name || aa.slug || '');
+      return aaNorm && (targetTokens.includes(aaNorm) || aaNorm.includes(targetTokens));
+    });
+
+    if (!match) return model;
+    matchedCount += 1;
+
+    const intel = match.evaluations?.artificial_analysis_intelligence_index;
+    const coding = match.evaluations?.artificial_analysis_coding_index;
+    const tps = match.performance_v3?.mean_output_tokens_per_second;
+    const inPrice = match.pricing?.price_1m_input_tokens;
+    const outPrice = match.pricing?.price_1m_output_tokens;
+
+    return {
+      ...model,
+      metrics: {
+        ...model.metrics,
+        tps: typeof tps === 'number' && tps > 0 ? Math.round(tps) : model.metrics.tps,
+        intelligenceIndex: typeof intel === 'number' ? Number(intel.toFixed(1)) : model.metrics.intelligenceIndex,
+        codingIndex: typeof coding === 'number' ? Number(coding.toFixed(1)) : model.metrics.codingIndex,
+        aaCalibratedAt: new Date().toISOString().slice(0, 10)
+      },
+      pricing:
+        model.pricing.currency === 'USD' && typeof inPrice === 'number' && inPrice > 0 && typeof outPrice === 'number' && outPrice > 0
+          ? {
+              ...model.pricing,
+              inputPer1M: inPrice,
+              outputPer1M: outPrice
+            }
+          : model.pricing
+    };
+  });
+
+  return {
+    catalog: {
+      ...catalog,
+      updatedAt: new Date().toISOString().slice(0, 10),
+      models: updatedModels
+    },
+    matchedCount
+  };
+}

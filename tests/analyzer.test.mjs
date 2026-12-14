@@ -6,7 +6,8 @@ import {
   extractHighlightsFromNotes,
   inferDomesticCategory,
   detectChangeType,
-  parseRssItems
+  parseRssItems,
+  calibrateCatalogWithArtificialAnalysis
 } from '../scripts/analyzer.mjs';
 
 test('getIsoWeekInfo computes ISO week key and Monday-Sunday bounds', () => {
@@ -62,4 +63,31 @@ test('parseRssItems parses RSS and Atom feed entries', () => {
   assert.equal(items.length, 1);
   assert.equal(items[0].title, 'Introducing GPT-5 Codex');
   assert.equal(items[0].url, 'https://openai.com/index/gpt-5-codex');
+});
+
+test('calibrateCatalogWithArtificialAnalysis updates TPS, intelligenceIndex, and USD pricing', () => {
+  const catalog = {
+    updatedAt: '2026-12-01',
+    models: [
+      {
+        id: 'gpt-63-astra',
+        name: 'OpenAI GPT-6.3 Astra (Codex 默认旗舰)',
+        pricing: { currency: 'USD', inputPer1M: 8.0, outputPer1M: 40.0 },
+        metrics: { tps: 80 }
+      }
+    ]
+  };
+  const aaModels = [
+    {
+      name: 'GPT-6.3 Astra',
+      evaluations: { artificial_analysis_intelligence_index: 78.4, artificial_analysis_coding_index: 81.2 },
+      performance_v3: { mean_output_tokens_per_second: 104.6 },
+      pricing: { price_1m_input_tokens: 7.5, price_1m_output_tokens: 38.0 }
+    }
+  ];
+  const { catalog: updated, matchedCount } = calibrateCatalogWithArtificialAnalysis(catalog, aaModels);
+  assert.equal(matchedCount, 1);
+  assert.equal(updated.models[0].metrics.tps, 105);
+  assert.equal(updated.models[0].metrics.intelligenceIndex, 78.4);
+  assert.equal(updated.models[0].pricing.inputPer1M, 7.5);
 });
