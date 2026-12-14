@@ -21,6 +21,7 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
 const DAILY_DIR = path.join(DATA_DIR, 'daily');
 const WEEKLY_DIR = path.join(DATA_DIR, 'weekly');
+const MONTHLY_DIR = path.join(DATA_DIR, 'monthly');
 const CATALOG_PATH = path.join(DATA_DIR, 'models-catalog.json');
 const INDEX_PATH = path.join(DATA_DIR, 'index.json');
 const LATEST_NEW_PATH = path.join(DATA_DIR, 'latest-new.json');
@@ -316,6 +317,7 @@ async function loadExistingDaily(date) {
 async function runCrawl() {
   await fs.mkdir(DAILY_DIR, { recursive: true });
   await fs.mkdir(WEEKLY_DIR, { recursive: true });
+  await fs.mkdir(MONTHLY_DIR, { recursive: true });
   const catalogRaw = await fs.readFile(CATALOG_PATH, 'utf8');
   const catalog = JSON.parse(catalogRaw);
   const catalogMap = buildCatalogMap(catalog);
@@ -351,6 +353,7 @@ async function runCrawl() {
 
   const indexDates = [];
   const weeklyBuckets = new Map();
+  const monthlyBuckets = new Map();
   const newlyAddedItems = [];
   const sortedDates = [...byDate.keys()].sort((a, b) => b.localeCompare(a));
 
@@ -394,6 +397,13 @@ async function runCrawl() {
       weeklyBuckets.set(weekInfo.weekKey, { ...weekInfo, items: [] });
     }
     weeklyBuckets.get(weekInfo.weekKey).items.push(...items);
+
+    const monthKey = date.slice(0, 7);
+    if (!monthlyBuckets.has(monthKey)) {
+      const [yy, mm] = monthKey.split('-');
+      monthlyBuckets.set(monthKey, { monthKey, label: `${yy}年${mm}月`, items: [] });
+    }
+    monthlyBuckets.get(monthKey).items.push(...items);
   }
 
   const indexWeeks = [];
@@ -430,6 +440,36 @@ async function runCrawl() {
     });
   }
 
+  const indexMonths = [];
+  const sortedMonths = [...monthlyBuckets.values()].sort((a, b) => b.monthKey.localeCompare(a.monthKey));
+  for (const bucket of sortedMonths) {
+    const monthItems = bucket.items.sort((a, b) => {
+      if (Boolean(a.spotlight) !== Boolean(b.spotlight)) {
+        return a.spotlight ? -1 : 1;
+      }
+      return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+    });
+    await fs.writeFile(
+      path.join(MONTHLY_DIR, `${bucket.monthKey}.json`),
+      JSON.stringify(
+        {
+          monthKey: bucket.monthKey,
+          label: bucket.label,
+          updatedAt: new Date().toISOString(),
+          items: monthItems
+        },
+        null,
+        2
+      )
+    );
+    indexMonths.push({
+      monthKey: bucket.monthKey,
+      label: bucket.label,
+      count: monthItems.length,
+      spotlightCount: monthItems.filter((i) => i.spotlight).length
+    });
+  }
+
   await fs.writeFile(
     LATEST_NEW_PATH,
     JSON.stringify({ crawledAt: new Date().toISOString(), count: newlyAddedItems.length, items: newlyAddedItems }, null, 2)
@@ -439,16 +479,19 @@ async function runCrawl() {
     lastCrawlAt: new Date().toISOString(),
     latestDate: indexDates[0]?.date || toBeijingDateString(new Date()),
     latestWeek: indexWeeks[0]?.weekKey || null,
+    latestMonth: indexMonths[0]?.monthKey || null,
     totalDays: indexDates.length,
     totalWeeks: indexWeeks.length,
+    totalMonths: indexMonths.length,
     totalItems: indexDates.reduce((sum, d) => sum + d.count, 0),
     dates: indexDates,
     weekly: indexWeeks,
+    monthly: indexMonths,
     sourceHealth
   };
 
   await fs.writeFile(INDEX_PATH, JSON.stringify(indexData, null, 2));
-  console.log(`已更新 ${indexDates.length} 天归档、${indexWeeks.length} 周周报，新增 ${newlyAddedItems.length} 条。`);
+  console.log(`已更新 ${indexDates.length} 天归档、${indexWeeks.length} 周周报、${indexMonths.length} 月月报，新增 ${newlyAddedItems.length} 条。`);
 }
 
 runCrawl().catch((err) => {

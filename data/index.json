@@ -1,9 +1,11 @@
 {
-  "lastCrawlAt": "2026-12-14T10:10:31.352Z",
+  "lastCrawlAt": "2026-12-14T10:11:52.425Z",
   "latestDate": "2026-12-14",
   "latestWeek": "2026-W51",
+  "latestMonth": "2026-12",
   "totalDays": 29,
   "totalWeeks": 19,
+  "totalMonths": 11,
   "totalItems": 52,
   "dates": [
     {
@@ -400,6 +402,74 @@
       "spotlightCount": 0
     }
   ],
+  "monthly": [
+    {
+      "monthKey": "2026-12",
+      "label": "2026年12月",
+      "count": 28,
+      "spotlightCount": 17
+    },
+    {
+      "monthKey": "2026-11",
+      "label": "2026年11月",
+      "count": 5,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2026-10",
+      "label": "2026年10月",
+      "count": 5,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2026-09",
+      "label": "2026年09月",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2026-08",
+      "label": "2026年08月",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2026-06",
+      "label": "2026年06月",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-09",
+      "label": "2025年09月",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-08",
+      "label": "2025年08月",
+      "count": 2,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-07",
+      "label": "2025年07月",
+      "count": 2,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-06",
+      "label": "2025年06月",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-05",
+      "label": "2025年05月",
+      "count": 5,
+      "spotlightCount": 0
+    }
+  ],
   "sourceHealth": [
     {
       "id": "hf-deepseek",
@@ -474,20 +544,20 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases"
     },
     {
-      "id": "anthropic-claude-code",
-      "label": "Anthropic Claude Code (anthropics/claude-code)",
-      "type": "GitHub Releases",
-      "status": "ok",
-      "itemCount": 5,
-      "url": "https://github.com/anthropics/claude-code/releases"
-    },
-    {
       "id": "qwen-blog-rss",
       "label": "Qwen Official Blog",
       "type": "Official RSS",
       "status": "ok",
       "itemCount": 5,
       "url": "https://qwenlm.github.io/blog/index.xml"
+    },
+    {
+      "id": "anthropic-claude-code",
+      "label": "Anthropic Claude Code (anthropics/claude-code)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/anthropics/claude-code/releases"
     },
     {
       "id": "qwen-agent",

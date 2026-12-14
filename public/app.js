@@ -5,6 +5,7 @@ const state = {
   viewMode: 'weekly',
   currentDate: null,
   currentWeek: null,
+  currentMonth: null,
   currentItems: [],
   category: 'all',
   search: '',
@@ -121,6 +122,29 @@ function initTabs() {
 }
 
 function renderDateStrip() {
+  document.querySelectorAll('[data-view-mode]').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.viewMode === state.viewMode);
+  });
+
+  if (state.viewMode === 'monthly') {
+    const months = state.index?.monthly || [];
+    const topMonths = months.slice(0, 6);
+    els.dateStrip.innerHTML = topMonths
+      .map(
+        (m) => `
+        <button class="date-pill ${m.monthKey === state.currentMonth ? 'active' : ''}" data-month="${escapeHtml(m.monthKey)}" type="button">
+          <span>${escapeHtml(m.label)}</span>
+          <span class="date-count">${m.count}</span>
+        </button>`
+      )
+      .join('');
+
+    els.dateStrip.querySelectorAll('button[data-month]').forEach((btn) => {
+      btn.addEventListener('click', () => loadMonthly(btn.dataset.month));
+    });
+    return;
+  }
+
   if (state.viewMode === 'weekly') {
     const weeks = state.index?.weekly || [];
     const topWeeks = weeks.slice(0, 5);
@@ -177,12 +201,18 @@ function renderDailyFeed() {
   });
 
   const spotlightCount = filtered.filter((i) => i.spotlight).length;
-  const periodLabel = state.viewMode === 'weekly'
-    ? (state.index?.weekly?.find((w) => w.weekKey === state.currentWeek)?.label || state.currentWeek || '-')
-    : (state.currentDate || '-');
+  let periodLabel = state.currentDate || '-';
+  let modeLabel = '日期';
+  if (state.viewMode === 'weekly') {
+    modeLabel = '周报周期';
+    periodLabel = state.index?.weekly?.find((w) => w.weekKey === state.currentWeek)?.label || state.currentWeek || '-';
+  } else if (state.viewMode === 'monthly') {
+    modeLabel = '月度汇总';
+    periodLabel = state.index?.monthly?.find((m) => m.monthKey === state.currentMonth)?.label || state.currentMonth || '-';
+  }
   els.dailySummaryBar.innerHTML = `
-    <span>当前${state.viewMode === 'weekly' ? '周报周期' : '日期'}：<strong>${escapeHtml(periodLabel)}</strong> · 共展示 <strong>${filtered.length}</strong> 条官方升级动态（其中产研核心工具 ${spotlightCount} 条）</span>
-    <span>所有条目均绑定官方 GitHub Release / 官方 RSS / HuggingFace 官方组织信源 · 新增动态自动推送并沉淀至周报</span>
+    <span>当前${modeLabel}：<strong>${escapeHtml(periodLabel)}</strong> · 共展示 <strong>${filtered.length}</strong> 条官方升级动态（其中产研核心工具 ${spotlightCount} 条）</span>
+    <span>所有条目均绑定官方 GitHub Release / 官方 RSS / HuggingFace 官方组织信源 · 新增动态自动推送并沉淀至周/月报</span>
   `;
 
   if (filtered.length === 0) {
@@ -264,6 +294,20 @@ async function loadWeekly(weekKey) {
   showFeedSkeleton();
   try {
     const data = await fetchJson(`./data/weekly/${weekKey}.json`);
+    state.currentItems = data.items || [];
+  } catch {
+    state.currentItems = [];
+  }
+  renderDailyFeed();
+}
+
+async function loadMonthly(monthKey) {
+  state.viewMode = 'monthly';
+  state.currentMonth = monthKey;
+  renderDateStrip();
+  showFeedSkeleton();
+  try {
+    const data = await fetchJson(`./data/monthly/${monthKey}.json`);
     state.currentItems = data.items || [];
   } catch {
     state.currentItems = [];
@@ -517,9 +561,9 @@ async function bootstrap() {
 
   document.querySelectorAll('[data-view-mode]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      document.querySelectorAll('[data-view-mode]').forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
-      if (btn.dataset.viewMode === 'weekly') {
+      if (btn.dataset.viewMode === 'monthly') {
+        loadMonthly(state.currentMonth || index.latestMonth);
+      } else if (btn.dataset.viewMode === 'weekly') {
         loadWeekly(state.currentWeek || index.latestWeek);
       } else {
         loadDaily(state.currentDate || index.latestDate);
