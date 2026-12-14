@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-14T08:06:50.849Z",
+  "updatedAt": "2026-12-14T10:10:31.312Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -43,12 +43,12 @@
       "version": "v2.1.340",
       "title": "Anthropic Claude Code v2.1.340 发布",
       "changeType": "pricing",
-      "summary": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+      "summary": "What's changed",
       "highlights": [
+        "What's changed",
         "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
         "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
-        "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript",
-        "Gateway: Added managed.require_loaded_settings, which refuses requests from people whose Claude Code hasn't loaded your organization's settings"
+        "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript"
       ],
       "rawExcerpt": "## What's changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript\n- Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings\n- Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events\n- Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`\n- Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon\n- Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response\n- Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree\n- Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters\n- Fixed a message you type at startup being taken as your answer to the question about Remote Control\n- Fixed computer use not being available after you sign in until you restart Claude Code\n- Fixed Code Mode sometimes closing questions and permission prompt",
       "previousGen": "Claude Sonnet 4.5",

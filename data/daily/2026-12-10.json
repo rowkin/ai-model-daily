@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-14T08:06:50.848Z",
+  "updatedAt": "2026-12-14T10:10:31.311Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261210-g35ffa2f5c",
@@ -15,12 +15,12 @@
       "version": "v0.75.0-nightly.20261210.g35ffa2f5c",
       "title": "Google Gemini CLI v0.75.0-nightly.20261210.g35ffa2f5c (Release v0.75.0-nightly.20261210.g35ffa2f5c)",
       "changeType": "feature",
-      "summary": "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
+      "summary": "What's Changed",
       "highlights": [
+        "What's Changed",
         "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
         "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
-        "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694",
-        "fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713"
+        "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694"
       ],
       "rawExcerpt": "## What's Changed\n* chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695\n* Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693\n* Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694\n* fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713\n* fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude proxy/TLS env vars from workspace .env loading by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30711\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261209.g47337ee16...v0.75.0-nightly.20261210.g35ffa2f5c",
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
@@ -95,12 +95,12 @@
       "version": "v2.1.341",
       "title": "Anthropic Claude Code v2.1.341 发布",
       "changeType": "feature",
-      "summary": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+      "summary": "What's changed",
       "highlights": [
+        "What's changed",
         "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
         "Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode",
-        "Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code",
-        "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost"
+        "Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code"
       ],
       "rawExcerpt": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost\n- Fixed images sometimes being dropped from the conversation\n- Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"\n- Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted\n- Fixed background sessions sometimes repeating their first prompt or a tool call after a restart\n- Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`\n- Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer\n- Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE\n- Fixed r",
       "previousGen": "Claude Sonnet 4.5",

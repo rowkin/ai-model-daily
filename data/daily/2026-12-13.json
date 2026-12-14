@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updatedAt": "2026-12-14T08:06:50.846Z",
+  "updatedAt": "2026-12-14T10:10:31.308Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261213-g2ecf9dce4",
@@ -15,9 +15,9 @@
       "version": "v0.75.0-nightly.20261213.g2ecf9dce4",
       "title": "Google Gemini CLI v0.75.0-nightly.20261213.g2ecf9dce4 (Release v0.75.0-nightly.20261213.g2ecf9dce4)",
       "changeType": "patch",
-      "summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+      "summary": "Google Gemini CLI 发布 v0.75.0-nightly.20261213.g2ecf9dce4 官方版本更新。",
       "highlights": [
-        "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4"
+        "发布官方版本 v0.75.0-nightly.20261213.g2ecf9dce4，详见 GitHub Release 说明。"
       ],
       "rawExcerpt": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
@@ -64,9 +64,9 @@
       "version": "rust-v0.177.4",
       "title": "OpenAI Codex CLI rust-v0.177.4 (0.177.4)",
       "changeType": "patch",
-      "summary": "## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4",
+      "summary": "OpenAI Codex CLI 发布 rust-v0.177.4 官方版本更新。",
       "highlights": [
-        "## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
+        "发布官方版本 rust-v0.177.4，详见 GitHub Release 说明。"
       ],
       "rawExcerpt": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4\n\n\n\n",
       "previousGen": "GPT-5.2 Codex / GPT-5",

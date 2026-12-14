@@ -43,7 +43,11 @@
             <button class="filter-chip active" data-view-mode="weekly" type="button">按周报汇总</button>
             <button class="filter-chip" data-view-mode="daily" type="button">按天明细</button>
           </div>
-          <div class="date-strip" id="date-strip"></div>
+          <div class="date-strip" id="date-strip">
+            <span class="skeleton skeleton-pill"></span>
+            <span class="skeleton skeleton-pill"></span>
+            <span class="skeleton skeleton-pill"></span>
+          </div>
         </div>
         <div class="search-box">
           <input id="search-input" type="search" placeholder="搜索模型、版本、特性（如 codex, gemini, claude, qwen）..." />
@@ -59,8 +63,42 @@
         <button class="filter-chip" data-cat="global-foundation" type="button">海外基座博客</button>
       </div>
 
-      <div id="daily-summary-bar" class="summary-bar"></div>
-      <div id="daily-feed" class="feed-grid"></div>
+      <div id="daily-summary-bar" class="summary-bar">
+        <span class="skeleton skeleton-line" style="width: 340px;"></span>
+        <span class="skeleton skeleton-line" style="width: 220px;"></span>
+      </div>
+      <div id="daily-feed" class="feed-grid">
+        <div class="card skeleton-card">
+          <div class="card-horizontal-body">
+            <div class="card-left">
+              <div class="skeleton skeleton-line" style="width: 45%;"></div>
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-line" style="width: 90%;"></div>
+              <div class="skeleton skeleton-line" style="width: 72%;"></div>
+            </div>
+            <div class="card-right">
+              <div class="skeleton skeleton-line" style="width: 35%;"></div>
+              <div class="skeleton skeleton-line" style="width: 95%;"></div>
+              <div class="skeleton skeleton-line" style="width: 82%;"></div>
+              <div class="skeleton skeleton-box"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card skeleton-card">
+          <div class="card-horizontal-body">
+            <div class="card-left">
+              <div class="skeleton skeleton-line" style="width: 40%;"></div>
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-line" style="width: 85%;"></div>
+            </div>
+            <div class="card-right">
+              <div class="skeleton skeleton-line" style="width: 30%;"></div>
+              <div class="skeleton skeleton-line" style="width: 88%;"></div>
+              <div class="skeleton skeleton-box"></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Tab 2: 模型能力与国内分类矩阵 -->

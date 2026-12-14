@@ -51,8 +51,13 @@ export function stripMarkdownAndHtml(raw = '') {
   return String(raw)
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
     .replace(/<[^>]+>/g, ' ')
+    .replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1')
     .replace(/`{1,3}([^`]+)`{1,3}/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/__([^_]+)__/g, '$1')
+    .replace(/\*([^*]+)\*/g, '$1')
+    .replace(/^#{1,6}\s+/gm, '')
     .replace(/\r\n/g, '\n')
     .replace(/[ \t]+/g, ' ')
     .trim();
@@ -67,7 +72,12 @@ export function extractHighlightsFromNotes(rawBody = '', maxItems = 5) {
     .map((line) => line.trim())
     .filter((line) => !/^#{1,6}\s+/.test(line))
     .map((line) => line.replace(/^[-*•\d.\s]+/, '').trim())
-    .filter((line) => line.length >= 12 && !line.startsWith('Full Changelog') && !line.startsWith('http'));
+    .filter(
+      (line) =>
+        line.length >= 12 &&
+        !/full changelog/i.test(line) &&
+        !/^https?:\/\/\S+$/i.test(line)
+    );
 
   const unique = [];
   for (const line of lines) {
@@ -78,7 +88,7 @@ export function extractHighlightsFromNotes(rawBody = '', maxItems = 5) {
     if (unique.length >= maxItems) break;
   }
 
-  if (unique.length === 0 && cleaned.length >= 12) {
+  if (unique.length === 0 && cleaned.length >= 12 && !/full changelog/i.test(cleaned)) {
     unique.push(cleaned.slice(0, 180));
   }
   return unique;

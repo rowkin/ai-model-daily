@@ -3,7 +3,7 @@
   "label": "2026 第51周 (12-14 ~ 12-20)",
   "weekStart": "2026-12-14",
   "weekEnd": "2026-12-20",
-  "updatedAt": "2026-12-14T08:06:50.884Z",
+  "updatedAt": "2026-12-14T10:10:31.343Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261214-g1ae374fd5",
@@ -18,8 +18,9 @@
       "version": "v0.75.0-nightly.20261214.g1ae374fd5",
       "title": "Google Gemini CLI v0.75.0-nightly.20261214.g1ae374fd5 (Release v0.75.0-nightly.20261214.g1ae374fd5)",
       "changeType": "patch",
-      "summary": "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748",
+      "summary": "What's Changed",
       "highlights": [
+        "What's Changed",
         "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748"
       ],
       "rawExcerpt": "## What's Changed\n* fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5",
@@ -67,10 +68,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 60904，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 61210，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Instruct",
-        "任务类型：text-generation · 累计下载 60904 · 点赞 506",
+        "任务类型：text-generation · 累计下载 61210 · 点赞 506",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "Doubao-1.5-Pro",
@@ -117,10 +118,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 4005，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 3932，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base",
-        "任务类型：text-generation · 累计下载 4005 · 点赞 69",
+        "任务类型：text-generation · 累计下载 3932 · 点赞 69",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "Doubao-1.5-Pro",
@@ -167,10 +168,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base-woSyn 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 624，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 603，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base-woSyn",
-        "任务类型：text-generation · 累计下载 624 · 点赞 56",
+        "任务类型：text-generation · 累计下载 603 · 点赞 56",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "Doubao-1.5-Pro",

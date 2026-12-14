@@ -1,6 +1,6 @@
 {
-  "crawledAt": "2026-12-14T08:06:50.896Z",
-  "count": 47,
+  "crawledAt": "2026-12-14T10:10:31.349Z",
+  "count": 52,
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261214-g1ae374fd5",
@@ -15,8 +15,9 @@
       "version": "v0.75.0-nightly.20261214.g1ae374fd5",
       "title": "Google Gemini CLI v0.75.0-nightly.20261214.g1ae374fd5 (Release v0.75.0-nightly.20261214.g1ae374fd5)",
       "changeType": "patch",
-      "summary": "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748",
+      "summary": "What's Changed",
       "highlights": [
+        "What's Changed",
         "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748"
       ],
       "rawExcerpt": "## What's Changed\n* fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5",
@@ -64,10 +65,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 60904，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 61210，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Instruct",
-        "任务类型：text-generation · 累计下载 60904 · 点赞 506",
+        "任务类型：text-generation · 累计下载 61210 · 点赞 506",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "Doubao-1.5-Pro",
@@ -114,10 +115,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 4005，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 3932，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base",
-        "任务类型：text-generation · 累计下载 4005 · 点赞 69",
+        "任务类型：text-generation · 累计下载 3932 · 点赞 69",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "Doubao-1.5-Pro",
@@ -164,10 +165,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base-woSyn 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 624，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 603，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base-woSyn",
-        "任务类型：text-generation · 累计下载 624 · 点赞 56",
+        "任务类型：text-generation · 累计下载 603 · 点赞 56",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "Doubao-1.5-Pro",
@@ -214,9 +215,9 @@
       "version": "rust-v0.177.4",
       "title": "OpenAI Codex CLI rust-v0.177.4 (0.177.4)",
       "changeType": "patch",
-      "summary": "## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4",
+      "summary": "OpenAI Codex CLI 发布 rust-v0.177.4 官方版本更新。",
       "highlights": [
-        "## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
+        "发布官方版本 rust-v0.177.4，详见 GitHub Release 说明。"
       ],
       "rawExcerpt": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4\n\n\n\n",
       "previousGen": "GPT-5.2 Codex / GPT-5",
@@ -361,9 +362,9 @@
       "version": "v0.75.0-nightly.20261213.g2ecf9dce4",
       "title": "Google Gemini CLI v0.75.0-nightly.20261213.g2ecf9dce4 (Release v0.75.0-nightly.20261213.g2ecf9dce4)",
       "changeType": "patch",
-      "summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+      "summary": "Google Gemini CLI 发布 v0.75.0-nightly.20261213.g2ecf9dce4 官方版本更新。",
       "highlights": [
-        "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4"
+        "发布官方版本 v0.75.0-nightly.20261213.g2ecf9dce4，详见 GitHub Release 说明。"
       ],
       "rawExcerpt": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
@@ -410,8 +411,9 @@
       "version": "rust-v0.177.3",
       "title": "OpenAI Codex CLI rust-v0.177.3 (0.177.3)",
       "changeType": "feature",
-      "summary": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)",
+      "summary": "New Features",
       "highlights": [
+        "New Features",
         "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)",
         "Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)"
       ],
@@ -460,12 +462,12 @@
       "version": "v0.75.0-nightly.20261212.g2ecf9dce4",
       "title": "Google Gemini CLI v0.75.0-nightly.20261212.g2ecf9dce4 (Release v0.75.0-nightly.20261212.g2ecf9dce4)",
       "changeType": "patch",
-      "summary": "fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731",
+      "summary": "What's Changed",
       "highlights": [
+        "What's Changed",
         "fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731",
         "fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722",
-        "fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750",
-        "fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760"
+        "fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750"
       ],
       "rawExcerpt": "## What's Changed\n* fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731\n* fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722\n* fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750\n* fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261211.g3b93d2ada...v0.75.0-nightly.20261212.g2ecf9dce4",
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
@@ -512,12 +514,12 @@
       "version": "v2.1.346",
       "title": "Anthropic Claude Code v2.1.346 发布",
       "changeType": "pricing",
-      "summary": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+      "summary": "What's changed",
       "highlights": [
+        "What's changed",
         "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
         "Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next",
-        "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default",
-        "Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it"
+        "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
       ],
       "rawExcerpt": "## What's changed\n\n- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it\n- Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out\n- Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command\n- Fixed \"Summarize from here\" in `/rewind` losing part of the conversation when you pick a message that comes before an earlier summary\n- Fixed long conversations failing with \"Prompt is too long\" after a large `CLAUDE.md` changes, and summaries being cut off at the end when the model reaches its output limit\n- Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes\n- Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a `/loop",
       "previousGen": "Claude Sonnet 4.5",
@@ -592,9 +594,9 @@
       "version": "rust-v0.177.1",
       "title": "OpenAI Codex CLI rust-v0.177.1 (0.177.1)",
       "changeType": "patch",
-      "summary": "## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1",
+      "summary": "OpenAI Codex CLI 发布 rust-v0.177.1 官方版本更新。",
       "highlights": [
-        "## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1"
+        "发布官方版本 rust-v0.177.1，详见 GitHub Release 说明。"
       ],
       "rawExcerpt": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1\n\n\n\n",
       "previousGen": "GPT-5.2 Codex / GPT-5",
@@ -641,12 +643,12 @@
       "version": "v0.75.0-nightly.20261211.g3b93d2ada",
       "title": "Google Gemini CLI v0.75.0-nightly.20261211.g3b93d2ada (Release v0.75.0-nightly.20261211.g3b93d2ada)",
       "changeType": "feature",
-      "summary": "fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088",
+      "summary": "What's Changed",
       "highlights": [
+        "What's Changed",
         "fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088",
         "fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30712",
-        "fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737",
-        "@Neal006 made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30088"
+        "fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737"
       ],
       "rawExcerpt": "## What's Changed\n* fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088\n* fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30712\n* fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737\n\n## New Contributors\n* @Neal006 made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30088\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261210.g35ffa2f5c...v0.75.0-nightly.20261211.g3b93d2ada",
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
@@ -693,12 +695,12 @@
       "version": "v2.1.345",
       "title": "Anthropic Claude Code v2.1.345 发布",
       "changeType": "pricing",
-      "summary": "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
+      "summary": "What's changed",
       "highlights": [
+        "What's changed",
         "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
         "Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code",
-        "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast",
-        "Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5"
+        "Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast"
       ],
       "rawExcerpt": "## What's changed\n\n- Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`\n- Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5\n- Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to `/login`, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az\n- Added `permissions.webFetchAllowRulesSkipAsk` to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others\n- Added the managed setting `sandbox.allowManagedExcludedCommandsOnly`: with it, only admins can exclude commands from the sandbox\n- Added `model` and `context_window.context_window_size` to what tool, permission and Stop hooks receive\n- Added to OpenTelemetry: `canonical_model`, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load\n- Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have `[1m]`",
       "previousGen": "Claude Sonnet 4.5",
@@ -801,12 +803,12 @@
       "version": "v0.75.0-nightly.20261210.g35ffa2f5c",
       "title": "Google Gemini CLI v0.75.0-nightly.20261210.g35ffa2f5c (Release v0.75.0-nightly.20261210.g35ffa2f5c)",
       "changeType": "feature",
-      "summary": "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
+      "summary": "What's Changed",
       "highlights": [
+        "What's Changed",
         "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
         "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
-        "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694",
-        "fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713"
+        "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694"
       ],
       "rawExcerpt": "## What's Changed\n* chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695\n* Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693\n* Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694\n* fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713\n* fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude proxy/TLS env vars from workspace .env loading by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30711\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261209.g47337ee16...v0.75.0-nightly.20261210.g35ffa2f5c",
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
@@ -853,12 +855,12 @@
       "version": "v2.1.341",
       "title": "Anthropic Claude Code v2.1.341 发布",
       "changeType": "feature",
-      "summary": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+      "summary": "What's changed",
       "highlights": [
+        "What's changed",
         "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
         "Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode",
-        "Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code",
-        "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost"
+        "Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code"
       ],
       "rawExcerpt": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost\n- Fixed images sometimes being dropped from the conversation\n- Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"\n- Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted\n- Fixed background sessions sometimes repeating their first prompt or a tool call after a restart\n- Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`\n- Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer\n- Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE\n- Fixed r",
       "previousGen": "Claude Sonnet 4.5",
@@ -961,12 +963,12 @@
       "version": "v2.1.340",
       "title": "Anthropic Claude Code v2.1.340 发布",
       "changeType": "pricing",
-      "summary": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+      "summary": "What's changed",
       "highlights": [
+        "What's changed",
         "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
         "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
-        "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript",
-        "Gateway: Added managed.require_loaded_settings, which refuses requests from people whose Claude Code hasn't loaded your organization's settings"
+        "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript"
       ],
       "rawExcerpt": "## What's changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript\n- Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings\n- Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events\n- Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`\n- Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon\n- Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response\n- Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree\n- Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters\n- Fixed a message you type at startup being taken as your answer to the question about Remote Control\n- Fixed computer use not being available after you sign in until you restart Claude Code\n- Fixed Code Mode sometimes closing questions and permission prompt",
       "previousGen": "Claude Sonnet 4.5",
@@ -1041,12 +1043,12 @@
       "version": "v2.1.339",
       "title": "Anthropic Claude Code v2.1.339 发布",
       "changeType": "pricing",
-      "summary": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
+      "summary": "What's changed",
       "highlights": [
+        "What's changed",
         "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
         "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy",
-        "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#11",
-        "Added Remote Control, /background and /fork to Code Mode"
+        "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#11"
       ],
       "rawExcerpt": "## What's changed\n\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)\n- Added Remote Control, `/background` and `/fork` to Code Mode\n- Added View live output to running commands in Remote Control sessions\n- Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it\n- Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway\n- Mods: Added messages, tools and a `from` option to `$.model.complete` and `$.model.stream`; `from` continues a conversation from its cached prefix\n- Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update\n- Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them\n- Fixed Edit rewriting every line ending in files that mix CRLF and LF\n- Fixed a partly shown reply disappearing when the con",
       "previousGen": "Claude Sonnet 4.5",
@@ -1096,7 +1098,7 @@
       "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 196379，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B-FP8",
-        "任务类型：image-text-to-text · 累计下载 196379 · 点赞 1035",
+        "任务类型：image-text-to-text · 累计下载 196379 · 点赞 1036",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "Qwen3-235B / Qwen3.5",
@@ -1146,7 +1148,7 @@
       "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 290818，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B",
-        "任务类型：image-text-to-text · 累计下载 290818 · 点赞 9393",
+        "任务类型：image-text-to-text · 累计下载 290818 · 点赞 9417",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "Qwen3-235B / Qwen3.5",
@@ -1246,7 +1248,7 @@
       "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 368883，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3",
-        "任务类型：image-text-to-text · 累计下载 368883 · 点赞 11943",
+        "任务类型：image-text-to-text · 累计下载 368883 · 点赞 11944",
         "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
       ],
       "previousGen": "Kimi-K2",
@@ -1296,7 +1298,7 @@
       "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 162313，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 162313 · 点赞 2204",
+        "任务类型：image-text-to-text · 累计下载 162313 · 点赞 2206",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",
@@ -1343,10 +1345,10 @@
       "version": "image-text-to-text",
       "title": "Qwen2-VL-2B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen2-VL-2B-Instruct，下载量 896378，标签：transformers / safetensors / qwen2_vl / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen2-VL-2B-Instruct，下载量 908760，标签：transformers / safetensors / qwen2_vl / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen2-VL-2B-Instruct",
-        "任务类型：image-text-to-text · 累计下载 896378 · 点赞 529",
+        "任务类型：image-text-to-text · 累计下载 908760 · 点赞 529",
         "核心特性标签：transformers, safetensors, qwen2_vl, image-text-to-text"
       ],
       "previousGen": "Qwen3-235B / Qwen3.5",
@@ -1443,10 +1445,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K2.5 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K2.5，下载量 260765，标签：transformers / safetensors / kimi_k25 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K2.5，下载量 255047，标签：transformers / safetensors / kimi_k25 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K2.5",
-        "任务类型：image-text-to-text · 累计下载 260765 · 点赞 2580",
+        "任务类型：image-text-to-text · 累计下载 255047 · 点赞 2579",
         "核心特性标签：transformers, safetensors, kimi_k25, feature-extraction"
       ],
       "previousGen": "Kimi-K2",
@@ -1496,7 +1498,7 @@
       "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1017，下载量 508849，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "任务类型：image-text-to-text · 累计下载 508849 · 点赞 5920",
+        "任务类型：image-text-to-text · 累计下载 508849 · 点赞 5926",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",
@@ -1696,7 +1698,7 @@
       "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash，下载量 4667964，标签：transformers / safetensors / glm5_next / image-text-to-text。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.3-Flash",
-        "任务类型：image-text-to-text · 累计下载 4667964 · 点赞 3317",
+        "任务类型：image-text-to-text · 累计下载 4667964 · 点赞 3318",
         "核心特性标签：transformers, safetensors, glm5_next, image-text-to-text"
       ],
       "previousGen": "GLM-Z1 / GLM-4-Plus",
@@ -1746,7 +1748,7 @@
       "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3，下载量 584755，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.3",
-        "任务类型：text-generation · 累计下载 584755 · 点赞 2602",
+        "任务类型：text-generation · 累计下载 584755 · 点赞 2604",
         "核心特性标签：transformers, safetensors, glm_moe_dsa, text-generation"
       ],
       "previousGen": "GLM-Z1 / GLM-4-Plus",
@@ -1928,6 +1930,152 @@
       "sourceName": "HuggingFace · moonshotai",
       "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
       "catalogModelId": "kimi-k3-pro",
+      "verified": true
+    },
+    {
+      "id": "rss-qwen-blog-rss-aHR0cHM6Ly9xd2VubG",
+      "date": "2025-09-23",
+      "publishedAt": "Tue, 23 Sep 2025 04:00:00 +0800",
+      "toolName": "阿里云 通义千问",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
+      "changeType": "patch",
+      "summary": "Tech Report GitHub Hugging Face ModelScope DISCORD\nIntroduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures responsible AI interactions by delivering",
+      "highlights": [
+        "Tech Report GitHub Hugging Face ModelScope DISCORD",
+        "Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specificall"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Qwen Official Blog",
+      "sourceUrl": "https://qwenlm.github.io/blog/qwen3guard/",
+      "verified": true
+    },
+    {
+      "id": "rss-qwen-blog-rss-aHR0cHM6Ly9xd2VubG",
+      "date": "2025-08-19",
+      "publishedAt": "Tue, 19 Aug 2025 01:30:00 +0800",
+      "toolName": "阿里云 通义千问",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
+      "changeType": "patch",
+      "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD\nWe are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image&amp;rsquo;s unique text rendering capabilities to image editing tasks, enabling precise text editing",
+      "highlights": [
+        "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD",
+        "We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image&amp;rsquo"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Qwen Official Blog",
+      "sourceUrl": "https://qwenlm.github.io/blog/qwen-image-edit/",
+      "verified": true
+    },
+    {
+      "id": "rss-qwen-blog-rss-aHR0cHM6Ly9xd2VubG",
+      "date": "2025-08-04",
+      "publishedAt": "Mon, 04 Aug 2025 22:08:30 +0800",
+      "toolName": "阿里云 通义千问",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "Qwen-Image: Crafting with Native Text Rendering",
+      "changeType": "feature",
+      "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nWe are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Generation”.\nThe key features include:\nSup",
+      "highlights": [
+        "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD",
+        "We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest ",
+        "The key features include:"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Qwen Official Blog",
+      "sourceUrl": "https://qwenlm.github.io/blog/qwen-image/",
+      "verified": true
+    },
+    {
+      "id": "rss-qwen-blog-rss-aHR0cHM6Ly9xd2VubG",
+      "date": "2025-07-27",
+      "publishedAt": "Sun, 27 Jul 2025 15:00:00 +0800",
+      "toolName": "阿里云 通义千问",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models",
+      "changeType": "patch",
+      "summary": "PAPER DISCORD\nIntroduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algori",
+      "highlights": [
+        "PAPER DISCORD",
+        "Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Qwen Official Blog",
+      "sourceUrl": "https://qwenlm.github.io/blog/gspo/",
+      "verified": true
+    },
+    {
+      "id": "rss-qwen-blog-rss-aHR0cHM6Ly9xd2VubG",
+      "date": "2025-07-24",
+      "publishedAt": "Thu, 24 Jul 2025 22:00:00 +0800",
+      "toolName": "阿里云 通义千问",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "Qwen-MT: Where Speed Meets Smart Translation",
+      "changeType": "patch",
+      "summary": "DEMO API DISCORD\nIntroduction Here we introduce the latest update of Qwen-MT (qwen-mt-turbo) via Qwen API. This update builds upon the powerful Qwen3, leveraging trillions multilingual and translation tokens to comprehensively enhance the model’s multilingual understanding and translation capabilities. By integrating r",
+      "highlights": [
+        "DEMO API DISCORD",
+        "Introduction Here we introduce the latest update of Qwen-MT (qwen-mt-turbo) via Qwen API. This update builds upon the powerful Qwen3, leveraging trillions multilingual and translat"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Qwen Official Blog",
+      "sourceUrl": "https://qwenlm.github.io/blog/qwen-mt/",
       "verified": true
     },
     {

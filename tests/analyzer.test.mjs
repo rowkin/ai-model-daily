@@ -26,11 +26,11 @@ test('extractHighlightsFromNotes extracts clean bullet points without markdown c
   ## What's Changed
   - Added native **MCP server** support for sandboxed tools
   - Improved prompt caching hit rate by [15%](https://example.com)
-  * Full Changelog: https://github.com/org/repo/compare/v1...v2
+  * **Full Changelog**: https://github.com/org/repo/compare/v1...v2
   `;
   const highlights = extractHighlightsFromNotes(md, 4);
   assert.equal(highlights.length, 2);
-  assert.ok(highlights[0].includes('Added native'));
+  assert.ok(highlights[0].includes('Added native MCP server'));
   assert.ok(highlights[1].includes('Improved prompt caching'));
 });
 

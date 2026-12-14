@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-14T08:06:50.847Z",
+  "updatedAt": "2026-12-14T10:10:31.309Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261212-g2ecf9dce4",
@@ -15,12 +15,12 @@
       "version": "v0.75.0-nightly.20261212.g2ecf9dce4",
       "title": "Google Gemini CLI v0.75.0-nightly.20261212.g2ecf9dce4 (Release v0.75.0-nightly.20261212.g2ecf9dce4)",
       "changeType": "patch",
-      "summary": "fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731",
+      "summary": "What's Changed",
       "highlights": [
+        "What's Changed",
         "fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731",
         "fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722",
-        "fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750",
-        "fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760"
+        "fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750"
       ],
       "rawExcerpt": "## What's Changed\n* fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731\n* fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722\n* fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750\n* fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261211.g3b93d2ada...v0.75.0-nightly.20261212.g2ecf9dce4",
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
@@ -67,8 +67,9 @@
       "version": "rust-v0.177.3",
       "title": "OpenAI Codex CLI rust-v0.177.3 (0.177.3)",
       "changeType": "feature",
-      "summary": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)",
+      "summary": "New Features",
       "highlights": [
+        "New Features",
         "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)",
         "Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)"
       ],
@@ -117,12 +118,12 @@
       "version": "v2.1.346",
       "title": "Anthropic Claude Code v2.1.346 发布",
       "changeType": "pricing",
-      "summary": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
+      "summary": "What's changed",
       "highlights": [
+        "What's changed",
         "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
         "Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next",
-        "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default",
-        "Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it"
+        "Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default"
       ],
       "rawExcerpt": "## What's changed\n\n- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it\n- Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out\n- Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command\n- Fixed \"Summarize from here\" in `/rewind` losing part of the conversation when you pick a message that comes before an earlier summary\n- Fixed long conversations failing with \"Prompt is too long\" after a large `CLAUDE.md` changes, and summaries being cut off at the end when the model reaches its output limit\n- Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes\n- Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a `/loop",
       "previousGen": "Claude Sonnet 4.5",

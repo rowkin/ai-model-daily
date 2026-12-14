@@ -41,6 +41,41 @@ function escapeHtml(str = '') {
     .replace(/"/g, '&quot;');
 }
 
+/**
+ * 安全渲染轻量内联 Markdown（先 HTML 转义防 XSS，再转换标题前缀、加粗、行内代码与链接）
+ */
+function renderInlineMarkdown(str = '') {
+  const cleaned = String(str).replace(/^#{1,6}\s+/, '').trim();
+  let html = escapeHtml(cleaned);
+  html = html.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a class="inline-link" href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+  html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  html = html.replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>');
+  html = html.replace(/(^|[\s(>])(https?:\/\/[^\s<)]+)/g, '$1<a class="inline-link" href="$2" target="_blank" rel="noopener noreferrer">$2</a>');
+  return html;
+}
+
+function showFeedSkeleton() {
+  els.dailyFeed.innerHTML = Array.from({ length: 2 })
+    .map(
+      () => `
+      <div class="card skeleton-card">
+        <div class="card-horizontal-body">
+          <div class="card-left">
+            <div class="skeleton skeleton-line" style="width: 45%;"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-line" style="width: 90%;"></div>
+          </div>
+          <div class="card-right">
+            <div class="skeleton skeleton-line" style="width: 35%;"></div>
+            <div class="skeleton skeleton-line" style="width: 95%;"></div>
+            <div class="skeleton skeleton-box"></div>
+          </div>
+        </div>
+      </div>`
+    )
+    .join('');
+}
+
 function formatMoney(amount, currency = 'CNY') {
   const symbol = currency === 'USD' ? '$' : '¥';
   if (amount < 0.01) return `${symbol}${amount.toFixed(4)}`;
@@ -183,16 +218,16 @@ function renderDailyFeed() {
                 <h3 class="card-title">${escapeHtml(item.title)}</h3>
                 <div class="card-meta">${escapeHtml(item.vendor)} · 发布日期 ${escapeHtml(item.date)}</div>
               </div>
-              <p class="card-summary">${escapeHtml(item.summary)}</p>
+              <p class="card-summary">${renderInlineMarkdown(item.summary)}</p>
               <div class="token-bar">
-                <strong>Token 与效能参考：</strong>${escapeHtml(item.tokenImpact || '详见基准矩阵')}
+                <strong>Token 与效能参考：</strong>${renderInlineMarkdown(item.tokenImpact || '详见基准矩阵')}
               </div>
             </div>
             <div class="card-right">
               <div>
                 <div class="block-title">升级内容要点</div>
                 <ul class="highlights-list">
-                  ${(item.highlights || []).map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
+                  ${(item.highlights || []).map((h) => `<li>${renderInlineMarkdown(h)}</li>`).join('')}
                 </ul>
               </div>
               ${vsHtml}
@@ -212,6 +247,7 @@ async function loadDaily(date) {
   state.viewMode = 'daily';
   state.currentDate = date;
   renderDateStrip();
+  showFeedSkeleton();
   try {
     const data = await fetchJson(`./data/daily/${date}.json`);
     state.currentItems = data.items || [];
@@ -225,6 +261,7 @@ async function loadWeekly(weekKey) {
   state.viewMode = 'weekly';
   state.currentWeek = weekKey;
   renderDateStrip();
+  showFeedSkeleton();
   try {
     const data = await fetchJson(`./data/weekly/${weekKey}.json`);
     state.currentItems = data.items || [];

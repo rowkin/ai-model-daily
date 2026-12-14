@@ -3,7 +3,7 @@
   "label": "2026 第48周 (11-23 ~ 11-29)",
   "weekStart": "2026-11-23",
   "weekEnd": "2026-11-29",
-  "updatedAt": "2026-12-14T08:06:50.889Z",
+  "updatedAt": "2026-12-14T10:10:31.346Z",
   "items": [
     {
       "id": "hf-moonshotai-Kimi-K3-1-Pro",
@@ -21,7 +21,7 @@
       "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 162313，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 162313 · 点赞 2204",
+        "任务类型：image-text-to-text · 累计下载 162313 · 点赞 2206",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",
