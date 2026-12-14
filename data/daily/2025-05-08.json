@@ -1,0 +1,57 @@
+{
+  "date": "2025-05-08",
+  "updatedAt": "2026-12-14T07:44:45.463Z",
+  "items": [
+    {
+      "id": "gh-qwen-agent-v0-0-22",
+      "date": "2025-05-08",
+      "publishedAt": "2025-05-08T13:21:46Z",
+      "toolName": "Qwen-Agent (通义千问智能体)",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-coding",
+      "categoryLabel": "国内 · 代码与 Agent 专用",
+      "spotlight": false,
+      "version": "v0.0.22",
+      "title": "Qwen-Agent (通义千问智能体) v0.0.22 发布",
+      "changeType": "feature",
+      "summary": "add Qwen3 examples and MCP cookbooks",
+      "highlights": [
+        "add Qwen3 examples and MCP cookbooks",
+        "change keygen model in rag",
+        "bugfix: pass reasoning_content to oai interface"
+      ],
+      "rawExcerpt": "- add Qwen3 examples and MCP cookbooks\r\n- change keygen model in rag\r\n- bugfix: pass reasoning_content to oai interface",
+      "previousGen": "Qwen2.5-Coder-32B",
+      "vsPrevious": {
+        "pros": [
+          "针对 Repo 级代码补全、FIM（Fill-in-the-Middle）与浏览器/终端 Agent 专项训练",
+          "兼容 Claude Code / OpenAI 接口协议，可作为国内产研团队低延迟平替底座"
+        ],
+        "cons": [
+          "非代码类通识创意写作不如通用旗舰模型丰富"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.25,
+        "passAt1": 0.83,
+        "avgTurnsPerTask": 1.55
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 16
+      },
+      "contextWindow": "256K (1M 扩展)",
+      "tokenImpact": "基准 ¥4/1M 输入，Pass@1 约 83%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · QwenLM/Qwen-Agent",
+      "sourceUrl": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.22",
+      "catalogModelId": "qwen3-coder",
+      "verified": true
+    }
+  ]
+}

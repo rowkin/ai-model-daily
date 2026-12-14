@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-14T07:44:45.435Z",
+  "items": [
+    {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-09",
+      "publishedAt": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "How much water and electricity does AI use?",
+      "changeType": "feature",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "highlights": [
+        "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "verified": true
+    },
+    {
+      "id": "gh-anthropic-claude-code-v2-1-340",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-08T22:05:51Z",
+      "toolName": "Anthropic Claude Code",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v2.1.340",
+      "title": "Anthropic Claude Code v2.1.340 发布",
+      "changeType": "pricing",
+      "summary": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+      "highlights": [
+        "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+        "Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
+        "Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript",
+        "Gateway: Added managed.require_loaded_settings, which refuses requests from people whose Claude Code hasn't loaded your organization's settings"
+      ],
+      "rawExcerpt": "## What's changed\n\n- Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization\n- Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials\n- Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript\n- Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings\n- Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events\n- Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`\n- Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon\n- Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response\n- Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree\n- Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters\n- Fixed a message you type at startup being taken as your answer to the question about Remote Control\n- Fixed computer use not being available after you sign in until you restart Claude Code\n- Fixed Code Mode sometimes closing questions and permission prompt",
+      "previousGen": "Claude 3.7 Sonnet + 早期 CLI",
+      "vsPrevious": {
+        "pros": [
+          "多文件重构与工具链调用（Bash/Git/Test）一次通过率显著提升，减少返工轮次",
+          "Prompt Caching 缓存命中后输入成本直降 90%（$3.0 -> $0.30/1M），长仓上下文经济性极高",
+          "Subagent 并行委派与 Hook 门禁机制更成熟，适合自动化 CI/CD 与 SDD 流水线"
+        ],
+        "cons": [
+          "未命中缓存时连续多轮全仓扫描输入成本较高，需配合精确检索工具控制上下文",
+          "高复杂度架构推演时仍需切换 Opus 档位，输出单价高（$15/1M）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 850,
+        "tps": 78,
+        "reasoningOverhead": 1.35,
+        "passAt1": 0.86,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 3,
+        "cachedInputPer1M": 0.3,
+        "outputPer1M": 15
+      },
+      "contextWindow": "200K (1M Beta)",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 86%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · anthropics/claude-code",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "catalogModelId": "claude-code-sonnet",
+      "verified": true
+    }
+  ]
+}

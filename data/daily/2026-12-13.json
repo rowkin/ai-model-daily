@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-14T07:44:45.430Z",
+  "items": [
+    {
+      "id": "gh-google-gemini-cli-v0-75-0-nightly-20261213-g2ecf9dce4",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T01:28:47Z",
+      "toolName": "Google Gemini CLI",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v0.75.0-nightly.20261213.g2ecf9dce4",
+      "title": "Google Gemini CLI v0.75.0-nightly.20261213.g2ecf9dce4 (Release v0.75.0-nightly.20261213.g2ecf9dce4)",
+      "changeType": "patch",
+      "summary": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+      "highlights": [
+        "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4"
+      ],
+      "rawExcerpt": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+      "previousGen": "Gemini 1.5 Pro / 2.0 Flash",
+      "vsPrevious": {
+        "pros": [
+          "原生 1M 超长上下文，可直接吞入整仓源码、日志与文档而无需频繁切片",
+          "开源 CLI（google-gemini/gemini-cli）迭代极快，内置 Google Search 接地与 MCP 支持",
+          "前端 UI / 多模态（截图、设计稿、视频）理解与代码生成性价比突出"
+        ],
+        "cons": [
+          "超过 200K 上下文后单价阶梯翻倍，需注意上下文窗口管控",
+          "极长上下文下局部精细编辑（Exact Diff）偶尔出现行号漂移，建议配合小粒度补丁"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 950,
+        "tps": 105,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.82,
+        "avgTurnsPerTask": 1.6
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.25,
+        "cachedInputPer1M": 0.31,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M (2M 可选)",
+      "tokenImpact": "基准 $1.25/1M 输入，Pass@1 约 82%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · google-gemini/gemini-cli",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+      "catalogModelId": "gemini-cli-25pro",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-177-4",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T21:59:07Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.177.4",
+      "title": "OpenAI Codex CLI rust-v0.177.4 (0.177.4)",
+      "changeType": "patch",
+      "summary": "## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4",
+      "highlights": [
+        "## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4"
+      ],
+      "rawExcerpt": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4\n\n\n\n",
+      "previousGen": "GPT-4o / o1-mini",
+      "vsPrevious": {
+        "pros": [
+          "原生沙箱隔离执行（macOS Seatbelt / Linux Landlock），安全边界清晰",
+          "推理深度与指令遵循稳定性大幅优于 GPT-4o，复杂算法与边界条件遗漏率低",
+          "支持 MCP Server 与非交互 exec 模式，易于嵌入后台自动化脚本"
+        ],
+        "cons": [
+          "Reasoning 思考 Token 计入输出计费，疑难问题思考倍率可达 1.8x–3.0x",
+          "极简交互场景下 TTFT 略高于非推理轻量模型"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1100,
+        "tps": 92,
+        "reasoningOverhead": 1.8,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.5,
+        "outputPer1M": 8
+      },
+      "contextWindow": "400K",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 85%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "catalogModelId": "codex-cli-gpt5",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-178-0-alpha-5",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T20:04:12Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.178.0-alpha.5",
+      "title": "OpenAI Codex CLI rust-v0.178.0-alpha.5 (0.178.0-alpha.5)",
+      "changeType": "patch",
+      "summary": "Release 0.178.0-alpha.5",
+      "highlights": [
+        "Release 0.178.0-alpha.5"
+      ],
+      "rawExcerpt": "Release 0.178.0-alpha.5\n\n",
+      "previousGen": "GPT-4o / o1-mini",
+      "vsPrevious": {
+        "pros": [
+          "原生沙箱隔离执行（macOS Seatbelt / Linux Landlock），安全边界清晰",
+          "推理深度与指令遵循稳定性大幅优于 GPT-4o，复杂算法与边界条件遗漏率低",
+          "支持 MCP Server 与非交互 exec 模式，易于嵌入后台自动化脚本"
+        ],
+        "cons": [
+          "Reasoning 思考 Token 计入输出计费，疑难问题思考倍率可达 1.8x–3.0x",
+          "极简交互场景下 TTFT 略高于非推理轻量模型"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1100,
+        "tps": 92,
+        "reasoningOverhead": 1.8,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.5,
+        "outputPer1M": 8
+      },
+      "contextWindow": "400K",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 85%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "catalogModelId": "codex-cli-gpt5",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-178-0-alpha-4",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T17:32:19Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.178.0-alpha.4",
+      "title": "OpenAI Codex CLI rust-v0.178.0-alpha.4 (0.178.0-alpha.4)",
+      "changeType": "patch",
+      "summary": "Release 0.178.0-alpha.4",
+      "highlights": [
+        "Release 0.178.0-alpha.4"
+      ],
+      "rawExcerpt": "Release 0.178.0-alpha.4\n\n",
+      "previousGen": "GPT-4o / o1-mini",
+      "vsPrevious": {
+        "pros": [
+          "原生沙箱隔离执行（macOS Seatbelt / Linux Landlock），安全边界清晰",
+          "推理深度与指令遵循稳定性大幅优于 GPT-4o，复杂算法与边界条件遗漏率低",
+          "支持 MCP Server 与非交互 exec 模式，易于嵌入后台自动化脚本"
+        ],
+        "cons": [
+          "Reasoning 思考 Token 计入输出计费，疑难问题思考倍率可达 1.8x–3.0x",
+          "极简交互场景下 TTFT 略高于非推理轻量模型"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1100,
+        "tps": 92,
+        "reasoningOverhead": 1.8,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.5,
+        "outputPer1M": 8
+      },
+      "contextWindow": "400K",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 85%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "catalogModelId": "codex-cli-gpt5",
+      "verified": true
+    }
+  ]
+}

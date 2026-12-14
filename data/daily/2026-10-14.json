@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-14",
+  "updatedAt": "2026-12-14T07:44:45.457Z",
+  "items": [
+    {
+      "id": "hf-zai-org-GLM-5-3",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T12:22:48.000Z",
+      "toolName": "GLM-5.3",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "text-generation",
+      "title": "GLM-5.3 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3，下载量 584755，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.3",
+        "任务类型：text-generation · 累计下载 584755 · 点赞 2602",
+        "核心特性标签：transformers, safetensors, glm_moe_dsa, text-generation"
+      ],
+      "previousGen": "GLM-4-0520",
+      "vsPrevious": {
+        "pros": [
+          "数理推理与长文逻辑一致性显著增强，GLM-Z1-Air 性价比极高",
+          "中文公文、结构化 JSON Schema 遵循度高"
+        ],
+        "cons": [
+          "旗舰版输出单价相对同级国产模型无明显价格优势，建议区分 Air/Plus 分层使用"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 680,
+        "tps": 90,
+        "reasoningOverhead": 1.8,
+        "passAt1": 0.77,
+        "avgTurnsPerTask": 1.9
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 5,
+        "cachedInputPer1M": 1.25,
+        "outputPer1M": 5
+      },
+      "contextWindow": "128K",
+      "tokenImpact": "参考同系 API 单价：¥5/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3",
+      "catalogModelId": "glm-z1-plus",
+      "verified": true
+    }
+  ]
+}

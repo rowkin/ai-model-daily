@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-14T07:44:45.434Z",
+  "items": [
+    {
+      "id": "gh-google-gemini-cli-v0-75-0-nightly-20261210-g35ffa2f5c",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T01:25:41Z",
+      "toolName": "Google Gemini CLI",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v0.75.0-nightly.20261210.g35ffa2f5c",
+      "title": "Google Gemini CLI v0.75.0-nightly.20261210.g35ffa2f5c (Release v0.75.0-nightly.20261210.g35ffa2f5c)",
+      "changeType": "feature",
+      "summary": "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
+      "highlights": [
+        "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
+        "Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693",
+        "Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694",
+        "fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713"
+      ],
+      "rawExcerpt": "## What's Changed\n* chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695\n* Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693\n* Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694\n* fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713\n* fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude proxy/TLS env vars from workspace .env loading by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30711\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261209.g47337ee16...v0.75.0-nightly.20261210.g35ffa2f5c",
+      "previousGen": "Gemini 1.5 Pro / 2.0 Flash",
+      "vsPrevious": {
+        "pros": [
+          "原生 1M 超长上下文，可直接吞入整仓源码、日志与文档而无需频繁切片",
+          "开源 CLI（google-gemini/gemini-cli）迭代极快，内置 Google Search 接地与 MCP 支持",
+          "前端 UI / 多模态（截图、设计稿、视频）理解与代码生成性价比突出"
+        ],
+        "cons": [
+          "超过 200K 上下文后单价阶梯翻倍，需注意上下文窗口管控",
+          "极长上下文下局部精细编辑（Exact Diff）偶尔出现行号漂移，建议配合小粒度补丁"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 950,
+        "tps": 105,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.82,
+        "avgTurnsPerTask": 1.6
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.25,
+        "cachedInputPer1M": 0.31,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M (2M 可选)",
+      "tokenImpact": "基准 $1.25/1M 输入，Pass@1 约 82%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · google-gemini/gemini-cli",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+      "catalogModelId": "gemini-cli-25pro",
+      "verified": true
+    },
+    {
+      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
+      "date": "2026-12-10",
+      "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
+      "toolName": "Google",
+      "vendor": "Google",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "changeType": "patch",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"&gt;Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "highlights": [
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"&gt;Use your Google AI Ultra plan "
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Google AI Official Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "verified": true
+    },
+    {
+      "id": "gh-anthropic-claude-code-v2-1-341",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-09T20:25:55Z",
+      "toolName": "Anthropic Claude Code",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v2.1.341",
+      "title": "Anthropic Claude Code v2.1.341 发布",
+      "changeType": "feature",
+      "summary": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+      "highlights": [
+        "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+        "Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode",
+        "Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or DO_NOT_TRACK is set, or when your editor's telemetry is off in VS Code",
+        "Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost"
+      ],
+      "rawExcerpt": "## What's changed\n\n- Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token\n- Fixed sessions starting in auto mode when `\"defaultMode\": \"default\"` is at the top level of your managed or user settings; they now start in manual mode\n- Fixed plugins and skills from your claude.ai account not syncing when `DISABLE_TELEMETRY` or `DO_NOT_TRACK` is set, or when your editor's telemetry is off in VS Code\n- Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question sometimes being lost\n- Fixed images sometimes being dropped from the conversation\n- Fixed compaction failing in conversations with many large images, and some turns that read many large files ending with \"Autocompact is thrashing\"\n- Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted\n- Fixed background sessions sometimes repeating their first prompt or a tool call after a restart\n- Fixed background sessions on macOS losing their sign-in and network access after you log out of your Mac; they now restart the next time you open `claude agents`\n- Fixed auto mode denying some actions on models such as Sonnet 5.5 and Haiku 5.5; its notice about billed safety checks now waits for your answer\n- Fixed \"Always allow\" rules being asked for again after you accept a plan in the desktop app or an IDE\n- Fixed r",
+      "previousGen": "Claude 3.7 Sonnet + 早期 CLI",
+      "vsPrevious": {
+        "pros": [
+          "多文件重构与工具链调用（Bash/Git/Test）一次通过率显著提升，减少返工轮次",
+          "Prompt Caching 缓存命中后输入成本直降 90%（$3.0 -> $0.30/1M），长仓上下文经济性极高",
+          "Subagent 并行委派与 Hook 门禁机制更成熟，适合自动化 CI/CD 与 SDD 流水线"
+        ],
+        "cons": [
+          "未命中缓存时连续多轮全仓扫描输入成本较高，需配合精确检索工具控制上下文",
+          "高复杂度架构推演时仍需切换 Opus 档位，输出单价高（$15/1M）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 850,
+        "tps": 78,
+        "reasoningOverhead": 1.35,
+        "passAt1": 0.86,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 3,
+        "cachedInputPer1M": 0.3,
+        "outputPer1M": 15
+      },
+      "contextWindow": "200K (1M Beta)",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 86%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · anthropics/claude-code",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "catalogModelId": "claude-code-sonnet",
+      "verified": true
+    },
+    {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-10",
+      "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "changeType": "patch",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "highlights": [
+        "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "verified": true
+    }
+  ]
+}

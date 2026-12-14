@@ -1,0 +1,376 @@
+{
+  "lastCrawlAt": "2026-12-14T07:44:45.464Z",
+  "latestDate": "2026-12-14",
+  "totalDays": 31,
+  "totalItems": 52,
+  "dates": [
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "count": 4,
+      "spotlightCount": 4,
+      "categories": [
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "count": 4,
+      "spotlightCount": 3,
+      "categories": [
+        "coding-agent",
+        "global-foundation"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "count": 5,
+      "spotlightCount": 3,
+      "categories": [
+        "coding-agent",
+        "global-foundation"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "count": 4,
+      "spotlightCount": 3,
+      "categories": [
+        "coding-agent",
+        "global-foundation"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "count": 2,
+      "spotlightCount": 2,
+      "categories": [
+        "global-foundation",
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "count": 3,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent",
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "count": 3,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-multimodal",
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "count": 2,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "count": 3,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-06-15",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-coding"
+      ]
+    },
+    {
+      "date": "2025-09-23",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-08-19",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-08-04",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-07-27",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-07-24",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-06-27",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-05-29",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-coding"
+      ]
+    },
+    {
+      "date": "2025-05-22",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-coding"
+      ]
+    },
+    {
+      "date": "2025-05-19",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-coding"
+      ]
+    },
+    {
+      "date": "2025-05-16",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-coding"
+      ]
+    },
+    {
+      "date": "2025-05-08",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-coding"
+      ]
+    }
+  ],
+  "sourceHealth": [
+    {
+      "id": "openai-news-rss",
+      "label": "OpenAI Official News",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "id": "hf-deepseek",
+      "label": "HuggingFace (deepseek-ai)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/deepseek-ai"
+    },
+    {
+      "id": "hf-qwen",
+      "label": "HuggingFace (Qwen)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/Qwen"
+    },
+    {
+      "id": "hf-zai",
+      "label": "HuggingFace (zai-org)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/zai-org"
+    },
+    {
+      "id": "openai-codex",
+      "label": "OpenAI Codex CLI (openai/codex)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/openai/codex/releases"
+    },
+    {
+      "id": "hf-moonshot",
+      "label": "HuggingFace (moonshotai)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/moonshotai"
+    },
+    {
+      "id": "hf-bytedance-seed",
+      "label": "HuggingFace (ByteDance-Seed)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/ByteDance-Seed"
+    },
+    {
+      "id": "google-gemini-cli",
+      "label": "Google Gemini CLI (google-gemini/gemini-cli)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/google-gemini/gemini-cli/releases"
+    },
+    {
+      "id": "google-ai-rss",
+      "label": "Google AI Official Blog",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://blog.google/technology/ai/rss/"
+    },
+    {
+      "id": "anthropic-claude-code",
+      "label": "Anthropic Claude Code (anthropics/claude-code)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/anthropics/claude-code/releases"
+    },
+    {
+      "id": "qwen-agent",
+      "label": "Qwen-Agent (通义千问智能体) (QwenLM/Qwen-Agent)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/QwenLM/Qwen-Agent/releases"
+    },
+    {
+      "id": "qwen-blog-rss",
+      "label": "Qwen Official Blog",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://qwenlm.github.io/blog/index.xml"
+    },
+    {
+      "id": "qwen3-coder-repo",
+      "label": "Qwen3-Coder (QwenLM/Qwen3-Coder)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 0,
+      "url": "https://github.com/QwenLM/Qwen3-Coder/releases"
+    },
+    {
+      "id": "deepseek-v3-repo",
+      "label": "DeepSeek-V3 (deepseek-ai/DeepSeek-V3)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 1,
+      "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases"
+    }
+  ]
+}

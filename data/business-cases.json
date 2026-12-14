@@ -1,0 +1,101 @@
+{
+  "updatedAt": "2026-12-14",
+  "standardMetrics": [
+    {
+      "id": "effective-task-cost",
+      "name": "单任务有效成本 (Effective Cost / Task)",
+      "formula": "(输入Token × (1 - 缓存命中率) × 输入单价 + 输入Token × 缓存命中率 × 缓存单价 + 输出Token × 思考倍率 × 输出单价) × 平均返工轮次",
+      "why": "只看标牌单价极具误导性：低价模型若因 Pass@1 偏低导致返工 3 轮，实际总 Token 消耗与人力等待时间反而高于高单价旗舰模型。"
+    },
+    {
+      "id": "reasoning-overhead",
+      "name": "思考 Token 膨胀率 (Reasoning Overhead)",
+      "formula": "总输出计费 Token / 最终可见有效输出 Token",
+      "why": "推理模型（o3 / R1 / Thinking）的内部思考链按输出单价计费，膨胀率通常在 1.5x–3.5x，高并发场景必须将此倍率计入预算。"
+    },
+    {
+      "id": "cache-hit-rate",
+      "name": "上下文缓存命中率 (Prompt Cache Hit Rate)",
+      "formula": "命中缓存的 Prefix Token / 总输入 Token",
+      "why": "在 Claude Code / Codex / Gemini CLI 等多轮 Agent 循环中，系统提示词与仓库上下文重复率高达 75%–90%，开启缓存可降低 70%+ 输入费用。"
+    },
+    {
+      "id": "pass-at-1",
+      "name": "产研一次通过率 (Pass@1 & Fix-Loop Turns)",
+      "formula": "首次生成即通过单测/Lint/编译的任务占比",
+      "why": "直接决定 Agent 循环轮次与工程师 Review 介入频次，是衡量编码模型 ROI 的核心效能指标。"
+    }
+  ],
+  "cases": [
+    {
+      "id": "repo-refactor",
+      "name": "大型存量仓重构 / 跨文件 PR Review",
+      "badge": "高上下文 · 多轮 Agent",
+      "description": "阅读 15–30 个关联源码文件并执行多文件修改、跑单测自愈，典型单任务 6–10 轮 Tool Call。",
+      "profile": {
+        "inputTokensPerTurn": 85000,
+        "outputTokensPerTurn": 3500,
+        "cacheHitRate": 0.82,
+        "turnsBase": 6
+      },
+      "recommendedIds": ["claude-code-sonnet", "codex-cli-gpt5", "gemini-cli-25pro"],
+      "keyInsight": "必须依赖 Prompt Caching！82% 缓存命中下，Claude Sonnet 输入成本可压低至未缓存的 1/4；若无缓存，长仓多轮调用成本会线性暴涨。"
+    },
+    {
+      "id": "daily-crud-tdd",
+      "name": "日常业务 CRUD + 单测生成 (TDD 闭环)",
+      "badge": "高频刚需 · 性价比核心",
+      "description": "给定接口契约与数据表结构，生成 Controller/Service/单测并修复编译报错，单任务约 3 轮对话。",
+      "profile": {
+        "inputTokensPerTurn": 22000,
+        "outputTokensPerTurn": 4500,
+        "cacheHitRate": 0.65,
+        "turnsBase": 3
+      },
+      "recommendedIds": ["qwen3-coder", "deepseek-r1-v3", "claude-code-sonnet"],
+      "keyInsight": "国内开发团队主力高频场景：Qwen3-Coder / DeepSeek-V3 单次成本不足海外旗舰 1/5，且 Pass@1 已达 80%+。"
+    },
+    {
+      "id": "bug-root-cause",
+      "name": "疑难 Bug 根因定位 / 跨服务链路排查",
+      "badge": "深度推理 · 思考链密集",
+      "description": "结合堆栈日志、并发时序与多服务调用链推演根因，对模型逻辑深度要求极高，容错率低。",
+      "profile": {
+        "inputTokensPerTurn": 60000,
+        "outputTokensPerTurn": 5000,
+        "cacheHitRate": 0.55,
+        "turnsBase": 4
+      },
+      "recommendedIds": ["codex-cli-gpt5", "claude-code-sonnet", "deepseek-r1-v3"],
+      "keyInsight": "优先看重 Pass@1 与推理深度而非单价；o3/GPT-5 与 DeepSeek-R1 虽思考倍率达 1.8x–2.6x，但能避免盲目试错改坏代码。"
+    },
+    {
+      "id": "ui-from-design",
+      "name": "前端页面从设计稿 / 截图生成与调优",
+      "badge": "多模态 · 视觉对齐",
+      "description": "传入 Figma 截图或页面录屏帧 + 组件库规范，生成响应式 React/Vue 代码并微调样式。",
+      "profile": {
+        "inputTokensPerTurn": 30000,
+        "outputTokensPerTurn": 7500,
+        "cacheHitRate": 0.50,
+        "turnsBase": 3
+      },
+      "recommendedIds": ["gemini-cli-25pro", "claude-code-sonnet", "qwen25-vl-omni"],
+      "keyInsight": "视觉空间理解与前端审美是关键，Gemini 2.5 Pro 与 Claude Sonnet 在布局还原度上返工最少。"
+    },
+    {
+      "id": "enterprise-rag",
+      "name": "企业知识库 RAG 问答 / 日志高频摘要",
+      "badge": "高并发 · 低延迟敏感",
+      "description": "每日数万次调用，单次检索 4K–8K 文档片段输出简洁结构化结论，对 TTFT 与单价极度敏感。",
+      "profile": {
+        "inputTokensPerTurn": 6000,
+        "outputTokensPerTurn": 650,
+        "cacheHitRate": 0.30,
+        "turnsBase": 1
+      },
+      "recommendedIds": ["doubao-seed-thinking", "gemini-25-flash", "qwen3-235b"],
+      "keyInsight": "非推理轻量档（Doubao / Gemini Flash / Qwen 非思考模式）可将 TTFT 压在 600ms 内，单次成本低至千分之一元级别。"
+    }
+  ]
+}

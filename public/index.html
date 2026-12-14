@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 模型咨询日报 · 产研升级雷达与 Token 效能评估</title>
+  <meta name="description" content="按天聚合 Codex、Gemini、Claude Code 及国内主流大模型升级动态，提供代际优劣对比、业务 Case Token 消耗计算与标准衡量指标。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">AI</div>
+        <div>
+          <h1>AI 模型咨询日报 <span class="brand-sub">R&amp;D Radar</span></h1>
+          <p class="brand-desc">按天聚合主流模型与 Codex / Gemini / Claude Code 升级 · 代际优劣 · Token 业务 Case 测算</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="last-crawl-badge" class="meta-pill">同步中...</span>
+        <button id="btn-sources" class="btn btn-ghost" type="button">信源健康度</button>
+        <button id="btn-theme" class="btn btn-ghost" type="button" aria-label="切换主题">深色模式</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-tabs">
+    <div class="container nav-tabs-inner">
+      <button class="tab-btn active" data-tab="daily" type="button">每日升级日报</button>
+      <button class="tab-btn" data-tab="matrix" type="button">模型能力与国内分类矩阵</button>
+      <button class="tab-btn" data-tab="calculator" type="button">Token 消耗与业务 Case 测算</button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- Tab 1: 每日升级日报 -->
+    <section id="tab-daily" class="tab-panel active">
+      <div class="toolbar">
+        <div class="date-strip" id="date-strip"></div>
+        <div class="search-box">
+          <input id="search-input" type="search" placeholder="搜索模型、版本、特性（如 codex, gemini, claude, qwen）..." />
+        </div>
+      </div>
+
+      <div class="filter-bar" id="category-filters">
+        <button class="filter-chip active" data-cat="all" type="button">全部动态</button>
+        <button class="filter-chip" data-cat="coding-agent" type="button">产研核心 (Codex / Gemini / Claude Code)</button>
+        <button class="filter-chip" data-cat="domestic-reasoning" type="button">国内 · 通用推理</button>
+        <button class="filter-chip" data-cat="domestic-coding" type="button">国内 · 代码专用</button>
+        <button class="filter-chip" data-cat="domestic-multimodal" type="button">国内 · 多模态</button>
+        <button class="filter-chip" data-cat="global-foundation" type="button">海外基座博客</button>
+      </div>
+
+      <div id="daily-summary-bar" class="summary-bar"></div>
+      <div id="daily-feed" class="feed-grid"></div>
+    </section>
+
+    <!-- Tab 2: 模型能力与国内分类矩阵 -->
+    <section id="tab-matrix" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>主流模型与国内多类型模型能力矩阵</h2>
+          <p class="section-sub">覆盖产研三大核心编码工具及国内通用推理、代码专用、多模态模型，包含代际优劣对比与官方定价基准。</p>
+        </div>
+        <div class="currency-toggle">
+          <button class="filter-chip active" data-currency="CNY" type="button">折合人民币 (¥)</button>
+          <button class="filter-chip" data-currency="USD" type="button">折合美元 ($)</button>
+        </div>
+      </div>
+      <div id="matrix-container" class="matrix-sections"></div>
+    </section>
+
+    <!-- Tab 3: Token 消耗与业务 Case 测算 -->
+    <section id="tab-calculator" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>产研标准衡量指标与业务 Case Token 测算</h2>
+          <p class="section-sub">结合 Prompt Caching 命中率、思考 Token 膨胀倍率与 Pass@1 返工轮次，计算真实单任务有效成本。</p>
+        </div>
+      </div>
+
+      <div id="standard-metrics-grid" class="metrics-grid"></div>
+
+      <div class="calc-panel">
+        <div class="calc-controls">
+          <div class="control-group">
+            <label for="case-select">选择产研业务 Case</label>
+            <select id="case-select"></select>
+          </div>
+          <div class="control-group">
+            <label for="tasks-per-day">每日任务量 (Tasks / Day)</label>
+            <input id="tasks-per-day" type="number" min="1" max="100000" value="100" />
+          </div>
+          <div class="control-group">
+            <label for="cache-rate-slider">上下文缓存命中率: <strong id="cache-rate-val">80%</strong></label>
+            <input id="cache-rate-slider" type="range" min="0" max="95" step="5" value="80" />
+          </div>
+        </div>
+        <div id="case-detail-banner" class="case-banner"></div>
+        <div class="table-wrap">
+          <table class="calc-table">
+            <thead>
+              <tr>
+                <th>模型 / 工具</th>
+                <th>单价 (输入 / 缓存 / 输出 per 1M)</th>
+                <th>思考倍率 &amp; 返工轮次</th>
+                <th>单任务有效成本</th>
+                <th>月度总成本 (30天)</th>
+                <th>单次预计耗时</th>
+                <th>场景适配建议</th>
+              </tr>
+            </thead>
+            <tbody id="calc-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 信源健康度弹窗 -->
+  <dialog id="sources-dialog" class="sources-dialog">
+    <div class="dialog-header">
+      <h3>权威信源溯源与抓取健康度</h3>
+      <button id="btn-close-sources" class="btn btn-ghost" type="button">关闭</button>
+    </div>
+    <p class="dialog-desc">本站仅采集官方 GitHub Releases、官方博客 RSS 与 HuggingFace 官方组织仓库，每条动态均保留原始链接以供核验。</p>
+    <div id="sources-list" class="sources-list"></div>
+  </dialog>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>79team · AI 模型咨询日报 · 每日 UTC 22:00（北京时间 06:00）自动巡检更新</span>
+      <span>信源：GitHub Official Releases · OpenAI / Google / Qwen Official RSS · HuggingFace Official Orgs</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

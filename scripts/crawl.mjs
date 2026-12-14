@@ -1,0 +1,400 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import {
+  GITHUB_RELEASE_SOURCES,
+  OFFICIAL_RSS_SOURCES,
+  HUGGINGFACE_ORG_SOURCES
+} from './sources.mjs';
+import {
+  toBeijingDateString,
+  extractHighlightsFromNotes,
+  inferDomesticCategory,
+  detectChangeType,
+  parseRssItems,
+  summarizeWithAiIfAvailable
+} from './analyzer.mjs';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT_DIR = path.resolve(__dirname, '..');
+const DATA_DIR = path.join(ROOT_DIR, 'data');
+const DAILY_DIR = path.join(DATA_DIR, 'daily');
+const CATALOG_PATH = path.join(DATA_DIR, 'models-catalog.json');
+const INDEX_PATH = path.join(DATA_DIR, 'index.json');
+
+const USER_AGENT = '79team-ai-model-daily/1.0 (+https://github.com/rowkin/ai-model-daily)';
+
+async function fetchJson(url, extraHeaders = {}) {
+  const res = await fetch(url, {
+    headers: {
+      'User-Agent': USER_AGENT,
+      Accept: 'application/json',
+      ...extraHeaders
+    },
+    signal: AbortSignal.timeout(15000)
+  });
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status} for ${url}`);
+  }
+  return res.json();
+}
+
+async function fetchText(url) {
+  const res = await fetch(url, {
+    headers: {
+      'User-Agent': USER_AGENT,
+      Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*'
+    },
+    signal: AbortSignal.timeout(15000)
+  });
+  if (!res.ok) {
+    throw new Error(`HTTP ${res.status} for ${url}`);
+  }
+  return res.text();
+}
+
+function buildCatalogMap(catalog) {
+  const map = new Map();
+  for (const model of catalog.models || []) {
+    map.set(model.id, model);
+  }
+  return map;
+}
+
+function createGithubHeaders() {
+  const headers = { Accept: 'application/vnd.github+json' };
+  const token = process.env.GH_PAT || process.env.GITHUB_TOKEN;
+  if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+  return headers;
+}
+
+async function crawlGithubReleases(catalogMap, sourceHealth) {
+  const entries = [];
+  const ghHeaders = createGithubHeaders();
+
+  for (const src of GITHUB_RELEASE_SOURCES) {
+    try {
+      const releases = await fetchJson(
+        `https://api.github.com/repos/${src.repo}/releases?per_page=5`,
+        ghHeaders
+      );
+      let count = 0;
+
+      for (const rel of releases) {
+        if (rel.draft) continue;
+        const publishedAt = rel.published_at || rel.created_at;
+        if (!publishedAt) continue;
+
+        const date = toBeijingDateString(publishedAt);
+        const version = rel.tag_name || rel.name || 'latest';
+        const body = rel.body || '';
+        const highlights = extractHighlightsFromNotes(body, 4);
+        const catalogModel = catalogMap.get(src.catalogModelId);
+
+        const rawEntry = {
+          id: `gh-${src.id}-${version}`.replace(/[^a-zA-Z0-9_-]/g, '-'),
+          date,
+          publishedAt,
+          toolName: src.toolName,
+          vendor: src.vendor,
+          region: src.region,
+          category: src.category,
+          categoryLabel: src.categoryLabel,
+          spotlight: src.spotlight,
+          version,
+          title: rel.name && rel.name !== version ? `${src.toolName} ${version} (${rel.name})` : `${src.toolName} ${version} 发布`,
+          changeType: detectChangeType(version, body),
+          summary: highlights[0] || `${src.toolName} 发布 ${version} 官方版本更新。`,
+          highlights: highlights.length > 0 ? highlights : [`发布官方版本 ${version}，详见 GitHub Release 说明。`],
+          rawExcerpt: body.slice(0, 1500),
+          previousGen: catalogModel?.previousGen || src.previousGen,
+          vsPrevious: catalogModel?.vsPrevious || null,
+          metrics: catalogModel?.metrics || null,
+          pricing: catalogModel?.pricing || null,
+          contextWindow: catalogModel?.contextWindow || null,
+          tokenImpact: catalogModel
+            ? `基准 ${catalogModel.pricing.currency === 'USD' ? '$' : '¥'}${catalogModel.pricing.inputPer1M}/1M 输入，Pass@1 约 ${Math.round(catalogModel.metrics.passAt1 * 100)}%`
+            : '请结合具体调用上下文长度与缓存命中率评估。',
+          sourceType: 'github_release',
+          sourceName: `GitHub · ${src.repo}`,
+          sourceUrl: rel.html_url,
+          catalogModelId: src.catalogModelId,
+          verified: true
+        };
+
+        entries.push(await summarizeWithAiIfAvailable(rawEntry));
+        count += 1;
+      }
+
+      sourceHealth.push({
+        id: src.id,
+        label: `${src.toolName} (${src.repo})`,
+        type: 'GitHub Releases',
+        status: 'ok',
+        itemCount: count,
+        url: `https://github.com/${src.repo}/releases`
+      });
+    } catch (err) {
+      sourceHealth.push({
+        id: src.id,
+        label: `${src.toolName} (${src.repo})`,
+        type: 'GitHub Releases',
+        status: 'error',
+        error: err.message,
+        itemCount: 0,
+        url: `https://github.com/${src.repo}/releases`
+      });
+    }
+  }
+
+  return entries;
+}
+
+async function crawlOfficialRss(sourceHealth) {
+  const entries = [];
+
+  for (const src of OFFICIAL_RSS_SOURCES) {
+    try {
+      const xml = await fetchText(src.url);
+      const items = parseRssItems(xml);
+      let count = 0;
+
+      for (const item of items) {
+        const haystack = `${item.title} ${item.summary}`.toLowerCase();
+        const matched = src.keywords.some((kw) => haystack.includes(kw));
+        if (!matched) continue;
+
+        const date = toBeijingDateString(item.publishedAt || new Date());
+        entries.push({
+          id: `rss-${src.id}-${Buffer.from(item.url).toString('base64url').slice(0, 18)}`,
+          date,
+          publishedAt: item.publishedAt || new Date().toISOString(),
+          toolName: src.vendor,
+          vendor: src.vendor,
+          region: src.region,
+          category: src.category,
+          categoryLabel: src.categoryLabel,
+          spotlight: haystack.includes('codex') || haystack.includes('gemini') || haystack.includes('claude'),
+          version: 'Official Post',
+          title: item.title,
+          changeType: detectChangeType(item.title, item.summary),
+          summary: item.summary || item.title,
+          highlights: extractHighlightsFromNotes(item.summary || item.title, 3),
+          previousGen: '上一代官方版本',
+          vsPrevious: null,
+          metrics: null,
+          pricing: null,
+          contextWindow: null,
+          tokenImpact: '官方公告发布，建议点击原文核对新模型定价与上下文配额细节。',
+          sourceType: 'official_blog',
+          sourceName: src.sourceName,
+          sourceUrl: item.url,
+          verified: true
+        });
+        count += 1;
+        if (count >= 5) break;
+      }
+
+      sourceHealth.push({
+        id: src.id,
+        label: src.sourceName,
+        type: 'Official RSS',
+        status: 'ok',
+        itemCount: count,
+        url: src.url
+      });
+    } catch (err) {
+      sourceHealth.push({
+        id: src.id,
+        label: src.sourceName,
+        type: 'Official RSS',
+        status: 'error',
+        error: err.message,
+        itemCount: 0,
+        url: src.url
+      });
+    }
+  }
+
+  return entries;
+}
+
+async function crawlHuggingFaceOrgs(catalogMap, sourceHealth) {
+  const entries = [];
+
+  for (const src of HUGGINGFACE_ORG_SOURCES) {
+    try {
+      const models = await fetchJson(
+        `https://huggingface.co/api/models?author=${encodeURIComponent(src.org)}&sort=lastModified&direction=-1&limit=4`
+      );
+      let count = 0;
+
+      for (const m of models) {
+        if (!m.id || !m.lastModified) continue;
+        const date = toBeijingDateString(m.lastModified);
+        const shortName = m.id.split('/')[1] || m.id;
+        const cat = inferDomesticCategory(shortName, src.defaultCategory, src.defaultCategoryLabel);
+        const catalogModel = catalogMap.get(src.catalogModelId);
+        const tags = (m.tags || []).filter((t) => !t.startsWith('region:') && !t.startsWith('license:')).slice(0, 4);
+
+        entries.push({
+          id: `hf-${m.id}`.replace(/[^a-zA-Z0-9_-]/g, '-'),
+          date,
+          publishedAt: m.lastModified,
+          toolName: shortName,
+          vendor: src.vendor,
+          region: src.region,
+          category: cat.category,
+          categoryLabel: cat.categoryLabel,
+          spotlight: false,
+          version: m.pipeline_tag || 'Model Release',
+          title: `${shortName} 官方权重 / Model Card 更新`,
+          changeType: 'feature',
+          summary: `${src.vendor} 在 HuggingFace 官方组织 (${src.org}) 更新了 ${shortName}，下载量 ${m.downloads ?? 0}，标签：${tags.join(' / ') || 'LLM'}。`,
+          highlights: [
+            `官方开源仓库：${m.id}`,
+            `任务类型：${m.pipeline_tag || 'text-generation'} · 累计下载 ${m.downloads ?? 0} · 点赞 ${m.likes ?? 0}`,
+            tags.length > 0 ? `核心特性标签：${tags.join(', ')}` : '支持开源权重下载与私有化推理部署'
+          ],
+          previousGen: catalogModel?.previousGen || '上一代同系列开源权重',
+          vsPrevious: catalogModel?.vsPrevious || null,
+          metrics: catalogModel?.metrics || null,
+          pricing: catalogModel?.pricing || null,
+          contextWindow: catalogModel?.contextWindow || null,
+          tokenImpact: catalogModel
+            ? `参考同系 API 单价：¥${catalogModel.pricing.inputPer1M}/1M 输入，支持私有化部署控本`
+            : '开源权重可私有化部署，边际 Token 成本取决于并发 GPU 利用率。',
+          sourceType: 'huggingface_org',
+          sourceName: `HuggingFace · ${src.org}`,
+          sourceUrl: `https://huggingface.co/${m.id}`,
+          catalogModelId: src.catalogModelId,
+          verified: true
+        });
+        count += 1;
+      }
+
+      sourceHealth.push({
+        id: src.id,
+        label: `HuggingFace (${src.org})`,
+        type: 'HuggingFace Official Org',
+        status: 'ok',
+        itemCount: count,
+        url: `https://huggingface.co/${src.org}`
+      });
+    } catch (err) {
+      sourceHealth.push({
+        id: src.id,
+        label: `HuggingFace (${src.org})`,
+        type: 'HuggingFace Official Org',
+        status: 'error',
+        error: err.message,
+        itemCount: 0,
+        url: `https://huggingface.co/${src.org}`
+      });
+    }
+  }
+
+  return entries;
+}
+
+async function loadExistingDaily(date) {
+  const filePath = path.join(DAILY_DIR, `${date}.json`);
+  try {
+    const raw = await fs.readFile(filePath, 'utf8');
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed.items) ? parsed.items : [];
+  } catch {
+    return [];
+  }
+}
+
+async function runCrawl() {
+  await fs.mkdir(DAILY_DIR, { recursive: true });
+  const catalogRaw = await fs.readFile(CATALOG_PATH, 'utf8');
+  const catalog = JSON.parse(catalogRaw);
+  const catalogMap = buildCatalogMap(catalog);
+  const sourceHealth = [];
+
+  console.log('开始抓取权威信源 (GitHub Releases / 官方 RSS / HuggingFace 官方组织)...');
+  const [ghItems, rssItems, hfItems] = await Promise.all([
+    crawlGithubReleases(catalogMap, sourceHealth),
+    crawlOfficialRss(sourceHealth),
+    crawlHuggingFaceOrgs(catalogMap, sourceHealth)
+  ]);
+
+  const allFetched = [...ghItems, ...rssItems, ...hfItems];
+  console.log(`抓取完成：GitHub ${ghItems.length} 条，官方 RSS ${rssItems.length} 条，HuggingFace ${hfItems.length} 条。`);
+
+  // 按天聚合，并与历史归档合并去重
+  const byDate = new Map();
+  for (const item of allFetched) {
+    if (!byDate.has(item.date)) {
+      byDate.set(item.date, []);
+    }
+    byDate.get(item.date).push(item);
+  }
+
+  // 读取已有全部日期文件以保证历史归档完整
+  const existingFiles = (await fs.readdir(DAILY_DIR)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f));
+  for (const file of existingFiles) {
+    const date = file.replace('.json', '');
+    if (!byDate.has(date)) {
+      byDate.set(date, []);
+    }
+  }
+
+  const indexDates = [];
+  const sortedDates = [...byDate.keys()].sort((a, b) => b.localeCompare(a));
+
+  for (const date of sortedDates) {
+    const existingItems = await loadExistingDaily(date);
+    const mergedMap = new Map();
+    for (const oldItem of existingItems) {
+      mergedMap.set(oldItem.id, oldItem);
+    }
+    for (const newItem of byDate.get(date)) {
+      mergedMap.set(newItem.id, newItem);
+    }
+
+    const items = [...mergedMap.values()].sort((a, b) => {
+      if (Boolean(a.spotlight) !== Boolean(b.spotlight)) {
+        return a.spotlight ? -1 : 1;
+      }
+      return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+    });
+
+    if (items.length === 0) continue;
+
+    await fs.writeFile(
+      path.join(DAILY_DIR, `${date}.json`),
+      JSON.stringify({ date, updatedAt: new Date().toISOString(), items }, null, 2)
+    );
+
+    const categories = [...new Set(items.map((i) => i.category))];
+    indexDates.push({
+      date,
+      count: items.length,
+      spotlightCount: items.filter((i) => i.spotlight).length,
+      categories
+    });
+  }
+
+  const indexData = {
+    lastCrawlAt: new Date().toISOString(),
+    latestDate: indexDates[0]?.date || toBeijingDateString(new Date()),
+    totalDays: indexDates.length,
+    totalItems: indexDates.reduce((sum, d) => sum + d.count, 0),
+    dates: indexDates,
+    sourceHealth
+  };
+
+  await fs.writeFile(INDEX_PATH, JSON.stringify(indexData, null, 2));
+  console.log(`已更新 ${indexDates.length} 天归档数据，最新日期：${indexData.latestDate}。`);
+}
+
+runCrawl().catch((err) => {
+  console.error('Crawl failed:', err);
+  process.exit(1);
+});

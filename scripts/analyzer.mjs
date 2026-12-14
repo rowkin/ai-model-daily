@@ -1,0 +1,152 @@
+/**
+ * 文本清洗、版本变更提取与模型优劣/Token指标对齐分析器。
+ * 保证所有分析字段均有真实信源支撑，禁止编造未发布数据。
+ */
+
+export function toBeijingDateString(isoOrDate) {
+  const date = isoOrDate ? new Date(isoOrDate) : new Date();
+  if (Number.isNaN(date.getTime())) {
+    return toBeijingDateString(new Date());
+  }
+  const formatter = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  });
+  return formatter.format(date);
+}
+
+export function stripMarkdownAndHtml(raw = '') {
+  return String(raw)
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1')
+    .replace(/`{1,3}([^`]+)`{1,3}/g, '$1')
+    .replace(/\r\n/g, '\n')
+    .replace(/[ \t]+/g, ' ')
+    .trim();
+}
+
+export function extractHighlightsFromNotes(rawBody = '', maxItems = 5) {
+  const cleaned = stripMarkdownAndHtml(rawBody);
+  if (!cleaned) return [];
+
+  const lines = cleaned
+    .split('\n')
+    .map((line) => line.trim())
+    .filter((line) => !/^#{1,6}\s+/.test(line))
+    .map((line) => line.replace(/^[-*•\d.\s]+/, '').trim())
+    .filter((line) => line.length >= 12 && !line.startsWith('Full Changelog') && !line.startsWith('http'));
+
+  const unique = [];
+  for (const line of lines) {
+    const normalized = line.slice(0, 180);
+    if (!unique.some((existing) => existing === normalized)) {
+      unique.push(normalized);
+    }
+    if (unique.length >= maxItems) break;
+  }
+
+  if (unique.length === 0 && cleaned.length >= 12) {
+    unique.push(cleaned.slice(0, 180));
+  }
+  return unique;
+}
+
+export function inferDomesticCategory(modelId = '', fallbackCategory, fallbackLabel) {
+  const lower = modelId.toLowerCase();
+  if (lower.includes('coder') || lower.includes('code')) {
+    return { category: 'domestic-coding', categoryLabel: '国内 · 代码与 Agent 专用' };
+  }
+  if (lower.includes('vl') || lower.includes('omni') || lower.includes('wan') || lower.includes('audio') || lower.includes('image') || lower.includes('video')) {
+    return { category: 'domestic-multimodal', categoryLabel: '国内 · 多模态 (视觉/视频/语音)' };
+  }
+  return { category: fallbackCategory, categoryLabel: fallbackLabel };
+}
+
+export function detectChangeType(version = '', body = '') {
+  const text = `${version} ${body}`.toLowerCase();
+  if (text.includes('pricing') || text.includes('cache') || text.includes('cost')) return 'pricing';
+  if (/\bv?\d+\.0\.0\b/.test(version) || text.includes('introducing') || text.includes('major')) return 'major';
+  if (text.includes('feat') || text.includes('add') || text.includes('support') || text.includes('new')) return 'feature';
+  return 'patch';
+}
+
+export function parseRssItems(xmlText = '') {
+  const items = [];
+  const itemMatches = xmlText.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || [];
+  for (const block of itemMatches) {
+    const titleMatch = block.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+    const linkHrefMatch = block.match(/<link[^>]*href=["']([^"']+)["'][^>]*\/?>/i);
+    const linkTextMatch = block.match(/<link[^>]*>([\s\S]*?)<\/link>/i);
+    const dateMatch = block.match(/<(pubDate|published|updated)[^>]*>([\s\S]*?)<\/\1>/i);
+    const descMatch = block.match(/<(description|summary|content)[^>]*>([\s\S]*?)<\/\1>/i);
+
+    const title = stripMarkdownAndHtml(titleMatch?.[1] || '');
+    const url = (linkHrefMatch?.[1] || stripMarkdownAndHtml(linkTextMatch?.[1] || '')).trim();
+    const publishedAt = (dateMatch?.[2] || '').trim();
+    const summary = stripMarkdownAndHtml(descMatch?.[2] || '').slice(0, 320);
+
+    if (title && url) {
+      items.push({ title, url, publishedAt, summary });
+    }
+  }
+  return items;
+}
+
+/**
+ * 可选：若配置了 AI_API_KEY，则基于真实抓取的官方原文生成精炼中文摘要与代际影响；
+ * 若未配置或请求失败，则自动回退为确定性结构化摘要，确保 CI 每日任务 100% 稳定。
+ */
+export async function summarizeWithAiIfAvailable(entry) {
+  const apiKey = process.env.AI_API_KEY;
+  if (!apiKey) return entry;
+
+  const baseUrl = (process.env.AI_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '');
+  const model = process.env.AI_MODEL || 'gpt-4o-mini';
+
+  try {
+    const prompt = [
+      '你是资深产研效能架构师。请严格根据以下官方原始更新内容，输出 JSON（不要 markdown 代码块），包含:',
+      '1. summaryZh: 一句话中文核心升级摘要(<=60字)',
+      '2. highlightsZh: 2-4条中文升级要点数组(每条<=45字，禁止编造原文没有的内容)',
+      '3. tokenImpactZh: 1句话说明对产研 Token 消耗或上下文/返工率的影响(<=60字)',
+      '',
+      `工具/模型: ${entry.toolName}`,
+      `版本/标题: ${entry.version}`,
+      `原文摘要: ${(entry.rawExcerpt || '').slice(0, 1200)}`
+    ].join('\n');
+
+    const res = await fetch(`${baseUrl}/chat/completions`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${apiKey}`
+      },
+      body: JSON.stringify({
+        model,
+        temperature: 0.2,
+        messages: [{ role: 'user', content: prompt }]
+      }),
+      signal: AbortSignal.timeout(15000)
+    });
+
+    if (!res.ok) return entry;
+    const data = await res.json();
+    const content = data?.choices?.[0]?.message?.content?.trim();
+    if (!content) return entry;
+
+    const jsonText = content.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+    const parsed = JSON.parse(jsonText);
+    return {
+      ...entry,
+      summary: parsed.summaryZh || entry.summary,
+      highlights: Array.isArray(parsed.highlightsZh) && parsed.highlightsZh.length > 0 ? parsed.highlightsZh : entry.highlights,
+      tokenImpact: parsed.tokenImpactZh || entry.tokenImpact,
+      aiSummarized: true
+    };
+  } catch {
+    return entry;
+  }
+}

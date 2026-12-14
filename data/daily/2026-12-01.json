@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-14T07:44:45.442Z",
+  "items": [
+    {
+      "id": "hf-moonshotai-Kimi-K3",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T13:24:46.000Z",
+      "toolName": "Kimi-K3",
+      "vendor": "月之暗面 Moonshot",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "Kimi-K3 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 368883，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
+      "highlights": [
+        "官方开源仓库：moonshotai/Kimi-K3",
+        "任务类型：image-text-to-text · 累计下载 368883 · 点赞 11943",
+        "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
+      ],
+      "previousGen": "Moonshot-v1-128k",
+      "vsPrevious": {
+        "pros": [
+          "1T 总参数（32B 激活）开源 MoE 基座，专为工具调用与 Agentic 编码任务优化",
+          "非思考模式即可达到高水平代码与工具执行准确率，输出 Token 冗余低"
+        ],
+        "cons": [
+          "输出单价（¥16/1M）高于 DeepSeek/Qwen 同级开源模型"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 780,
+        "tps": 72,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.82,
+        "avgTurnsPerTask": 1.6
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 16
+      },
+      "contextWindow": "128K (256K 扩展)",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · moonshotai",
+      "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3",
+      "catalogModelId": "kimi-k2",
+      "verified": true
+    }
+  ]
+}

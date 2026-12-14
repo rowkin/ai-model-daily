@@ -1,0 +1,27 @@
+{
+  "name": "ai-model-daily",
+  "version": "1.0.0",
+  "description": "AI 模型升级与产研效能日报：按天聚合主流模型及 Codex / Gemini / Claude Code 升级动态、代际优劣对比、国内多类型模型矩阵与 Token 消耗业务 Case 评估",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "crawl": "node scripts/crawl.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "npx wrangler pages dev dist --compatibility-date=2025-01-01",
+    "test": "node --test tests/*.test.mjs",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name=ai-model-daily"
+  },
+  "keywords": [
+    "ai-daily",
+    "llm-benchmark",
+    "codex",
+    "gemini",
+    "claude-code",
+    "token-economics",
+    "cloudflare-pages"
+  ],
+  "author": "79team",
+  "license": "MIT"
+}

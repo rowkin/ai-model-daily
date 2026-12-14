@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T07:44:45.424Z",
+  "items": [
+    {
+      "id": "gh-google-gemini-cli-v0-75-0-nightly-20261214-g1ae374fd5",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T01:16:10Z",
+      "toolName": "Google Gemini CLI",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v0.75.0-nightly.20261214.g1ae374fd5",
+      "title": "Google Gemini CLI v0.75.0-nightly.20261214.g1ae374fd5 (Release v0.75.0-nightly.20261214.g1ae374fd5)",
+      "changeType": "patch",
+      "summary": "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748",
+      "highlights": [
+        "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748"
+      ],
+      "rawExcerpt": "## What's Changed\n* fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5",
+      "previousGen": "Gemini 1.5 Pro / 2.0 Flash",
+      "vsPrevious": {
+        "pros": [
+          "原生 1M 超长上下文，可直接吞入整仓源码、日志与文档而无需频繁切片",
+          "开源 CLI（google-gemini/gemini-cli）迭代极快，内置 Google Search 接地与 MCP 支持",
+          "前端 UI / 多模态（截图、设计稿、视频）理解与代码生成性价比突出"
+        ],
+        "cons": [
+          "超过 200K 上下文后单价阶梯翻倍，需注意上下文窗口管控",
+          "极长上下文下局部精细编辑（Exact Diff）偶尔出现行号漂移，建议配合小粒度补丁"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 950,
+        "tps": 105,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.82,
+        "avgTurnsPerTask": 1.6
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.25,
+        "cachedInputPer1M": 0.31,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M (2M 可选)",
+      "tokenImpact": "基准 $1.25/1M 输入，Pass@1 约 82%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · google-gemini/gemini-cli",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+      "catalogModelId": "gemini-cli-25pro",
+      "verified": true
+    }
+  ]
+}
