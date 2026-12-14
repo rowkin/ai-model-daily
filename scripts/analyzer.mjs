@@ -17,6 +17,36 @@ export function toBeijingDateString(isoOrDate) {
   return formatter.format(date);
 }
 
+/**
+ * 将 YYYY-MM-DD 转换为 ISO 周维度信息（周报聚合用）
+ */
+export function getIsoWeekInfo(dateStr) {
+  const [y, m, d] = String(dateStr).split('-').map(Number);
+  const utcDate = new Date(Date.UTC(y, (m || 1) - 1, d || 1));
+  const dayNum = utcDate.getUTCDay() || 7;
+  const monday = new Date(utcDate);
+  monday.setUTCDate(utcDate.getUTCDate() - dayNum + 1);
+  const sunday = new Date(monday);
+  sunday.setUTCDate(monday.getUTCDate() + 6);
+
+  const thursday = new Date(utcDate);
+  thursday.setUTCDate(utcDate.getUTCDate() + 4 - dayNum);
+  const isoYear = thursday.getUTCFullYear();
+  const yearStart = new Date(Date.UTC(isoYear, 0, 1));
+  const weekNo = Math.ceil(((thursday - yearStart) / 86400000 + 1) / 7);
+
+  const fmt = (dt) => dt.toISOString().slice(0, 10);
+  const weekKey = `${isoYear}-W${String(weekNo).padStart(2, '0')}`;
+  const weekStart = fmt(monday);
+  const weekEnd = fmt(sunday);
+  return {
+    weekKey,
+    weekStart,
+    weekEnd,
+    label: `${isoYear} 第${String(weekNo).padStart(2, '0')}周 (${weekStart.slice(5)} ~ ${weekEnd.slice(5)})`
+  };
+}
+
 export function stripMarkdownAndHtml(raw = '') {
   return String(raw)
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')

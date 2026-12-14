@@ -8,6 +8,7 @@ import {
 } from './sources.mjs';
 import {
   toBeijingDateString,
+  getIsoWeekInfo,
   extractHighlightsFromNotes,
   inferDomesticCategory,
   detectChangeType,
@@ -19,8 +20,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'data');
 const DAILY_DIR = path.join(DATA_DIR, 'daily');
+const WEEKLY_DIR = path.join(DATA_DIR, 'weekly');
 const CATALOG_PATH = path.join(DATA_DIR, 'models-catalog.json');
 const INDEX_PATH = path.join(DATA_DIR, 'index.json');
+const LATEST_NEW_PATH = path.join(DATA_DIR, 'latest-new.json');
 
 const USER_AGENT = '79team-ai-model-daily/1.0 (+https://github.com/rowkin/ai-model-daily)';
 
@@ -312,6 +315,7 @@ async function loadExistingDaily(date) {
 
 async function runCrawl() {
   await fs.mkdir(DAILY_DIR, { recursive: true });
+  await fs.mkdir(WEEKLY_DIR, { recursive: true });
   const catalogRaw = await fs.readFile(CATALOG_PATH, 'utf8');
   const catalog = JSON.parse(catalogRaw);
   const catalogMap = buildCatalogMap(catalog);
@@ -346,6 +350,8 @@ async function runCrawl() {
   }
 
   const indexDates = [];
+  const weeklyBuckets = new Map();
+  const newlyAddedItems = [];
   const sortedDates = [...byDate.keys()].sort((a, b) => b.localeCompare(a));
 
   for (const date of sortedDates) {
@@ -355,6 +361,9 @@ async function runCrawl() {
       mergedMap.set(oldItem.id, oldItem);
     }
     for (const newItem of byDate.get(date)) {
+      if (!mergedMap.has(newItem.id)) {
+        newlyAddedItems.push(newItem);
+      }
       mergedMap.set(newItem.id, newItem);
     }
 
@@ -379,19 +388,67 @@ async function runCrawl() {
       spotlightCount: items.filter((i) => i.spotlight).length,
       categories
     });
+
+    const weekInfo = getIsoWeekInfo(date);
+    if (!weeklyBuckets.has(weekInfo.weekKey)) {
+      weeklyBuckets.set(weekInfo.weekKey, { ...weekInfo, items: [] });
+    }
+    weeklyBuckets.get(weekInfo.weekKey).items.push(...items);
   }
+
+  const indexWeeks = [];
+  const sortedWeeks = [...weeklyBuckets.values()].sort((a, b) => b.weekKey.localeCompare(a.weekKey));
+  for (const bucket of sortedWeeks) {
+    const weekItems = bucket.items.sort((a, b) => {
+      if (Boolean(a.spotlight) !== Boolean(b.spotlight)) {
+        return a.spotlight ? -1 : 1;
+      }
+      return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
+    });
+    await fs.writeFile(
+      path.join(WEEKLY_DIR, `${bucket.weekKey}.json`),
+      JSON.stringify(
+        {
+          weekKey: bucket.weekKey,
+          label: bucket.label,
+          weekStart: bucket.weekStart,
+          weekEnd: bucket.weekEnd,
+          updatedAt: new Date().toISOString(),
+          items: weekItems
+        },
+        null,
+        2
+      )
+    );
+    indexWeeks.push({
+      weekKey: bucket.weekKey,
+      label: bucket.label,
+      weekStart: bucket.weekStart,
+      weekEnd: bucket.weekEnd,
+      count: weekItems.length,
+      spotlightCount: weekItems.filter((i) => i.spotlight).length
+    });
+  }
+
+  await fs.writeFile(
+    LATEST_NEW_PATH,
+    JSON.stringify({ crawledAt: new Date().toISOString(), count: newlyAddedItems.length, items: newlyAddedItems }, null, 2)
+  );
 
   const indexData = {
     lastCrawlAt: new Date().toISOString(),
     latestDate: indexDates[0]?.date || toBeijingDateString(new Date()),
+    latestWeek: indexWeeks[0]?.weekKey || null,
     totalDays: indexDates.length,
+    totalWeeks: indexWeeks.length,
     totalItems: indexDates.reduce((sum, d) => sum + d.count, 0),
     dates: indexDates,
+    weekly: indexWeeks,
     sourceHealth
   };
 
   await fs.writeFile(INDEX_PATH, JSON.stringify(indexData, null, 2));
-  console.log(`已更新 ${indexDates.length} 天归档数据，最新日期：${indexData.latestDate}。`);
+  console.log(`已更新 ${indexDates.length} 天归档、${indexWeeks.length} 周周报，新增 ${newlyAddedItems.length} 条。`);
 }
 
 runCrawl().catch((err) => {

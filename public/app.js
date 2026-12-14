@@ -2,7 +2,9 @@ const state = {
   index: null,
   catalog: null,
   businessCases: null,
+  viewMode: 'weekly',
   currentDate: null,
+  currentWeek: null,
   currentItems: [],
   category: 'all',
   search: '',
@@ -84,8 +86,27 @@ function initTabs() {
 }
 
 function renderDateStrip() {
+  if (state.viewMode === 'weekly') {
+    const weeks = state.index?.weekly || [];
+    const topWeeks = weeks.slice(0, 5);
+    els.dateStrip.innerHTML = topWeeks
+      .map(
+        (w) => `
+        <button class="date-pill ${w.weekKey === state.currentWeek ? 'active' : ''}" data-week="${escapeHtml(w.weekKey)}" type="button">
+          <span>${escapeHtml(w.label)}</span>
+          <span class="date-count">${w.count}</span>
+        </button>`
+      )
+      .join('');
+
+    els.dateStrip.querySelectorAll('button[data-week]').forEach((btn) => {
+      btn.addEventListener('click', () => loadWeekly(btn.dataset.week));
+    });
+    return;
+  }
+
   const dates = state.index?.dates || [];
-  const topDates = dates.slice(0, 7);
+  const topDates = dates.slice(0, 6);
   els.dateStrip.innerHTML = topDates
     .map(
       (d) => `
@@ -96,10 +117,10 @@ function renderDateStrip() {
     )
     .join('');
 
-  if (dates.length > 7) {
+  if (dates.length > 6) {
     const select = document.createElement('select');
     select.className = 'date-pill';
-    select.innerHTML = `<option value="">更多历史日期...</option>` + dates.slice(7).map((d) => `<option value="${escapeHtml(d.date)}">${escapeHtml(d.date)} (${d.count})</option>`).join('');
+    select.innerHTML = `<option value="">更多历史日期...</option>` + dates.slice(6).map((d) => `<option value="${escapeHtml(d.date)}">${escapeHtml(d.date)} (${d.count})</option>`).join('');
     select.addEventListener('change', (e) => {
       if (e.target.value) loadDaily(e.target.value);
     });
@@ -121,13 +142,16 @@ function renderDailyFeed() {
   });
 
   const spotlightCount = filtered.filter((i) => i.spotlight).length;
+  const periodLabel = state.viewMode === 'weekly'
+    ? (state.index?.weekly?.find((w) => w.weekKey === state.currentWeek)?.label || state.currentWeek || '-')
+    : (state.currentDate || '-');
   els.dailySummaryBar.innerHTML = `
-    <span>当前日期：<strong>${escapeHtml(state.currentDate || '-')}</strong> · 共展示 <strong>${filtered.length}</strong> 条官方升级动态（其中产研核心工具 ${spotlightCount} 条）</span>
-    <span>所有条目均绑定官方 GitHub Release / 官方 RSS / HuggingFace 官方组织信源</span>
+    <span>当前${state.viewMode === 'weekly' ? '周报周期' : '日期'}：<strong>${escapeHtml(periodLabel)}</strong> · 共展示 <strong>${filtered.length}</strong> 条官方升级动态（其中产研核心工具 ${spotlightCount} 条）</span>
+    <span>所有条目均绑定官方 GitHub Release / 官方 RSS / HuggingFace 官方组织信源 · 新增动态自动推送并沉淀至周报</span>
   `;
 
   if (filtered.length === 0) {
-    els.dailyFeed.innerHTML = `<div class="card"><p class="card-summary">当前筛选条件下暂无更新动态，可切换日期或放宽筛选条件。</p></div>`;
+    els.dailyFeed.innerHTML = `<div class="card"><p class="card-summary">当前筛选条件下暂无更新动态，可切换周期或放宽筛选条件。</p></div>`;
     return;
   }
 
@@ -148,27 +172,31 @@ function renderDailyFeed() {
 
       return `
         <article class="card ${item.spotlight ? 'spotlight' : ''}">
-          <div class="card-head">
-            <div>
-              <div class="card-badges">
-                ${item.spotlight ? '<span class="badge badge-primary">产研核心</span>' : ''}
-                <span class="badge">${escapeHtml(item.categoryLabel || item.category)}</span>
-                <span class="badge badge-success">${escapeHtml(item.version)}</span>
+          <div class="card-horizontal-body">
+            <div class="card-left">
+              <div>
+                <div class="card-badges">
+                  ${item.spotlight ? '<span class="badge badge-primary">产研核心</span>' : ''}
+                  <span class="badge">${escapeHtml(item.categoryLabel || item.category)}</span>
+                  <span class="badge badge-success">${escapeHtml(item.version)}</span>
+                </div>
+                <h3 class="card-title">${escapeHtml(item.title)}</h3>
+                <div class="card-meta">${escapeHtml(item.vendor)} · 发布日期 ${escapeHtml(item.date)}</div>
               </div>
-              <h3 class="card-title">${escapeHtml(item.title)}</h3>
-              <div class="card-meta">${escapeHtml(item.vendor)} · 发布日期 ${escapeHtml(item.date)}</div>
+              <p class="card-summary">${escapeHtml(item.summary)}</p>
+              <div class="token-bar">
+                <strong>Token 与效能参考：</strong>${escapeHtml(item.tokenImpact || '详见基准矩阵')}
+              </div>
             </div>
-          </div>
-          <p class="card-summary">${escapeHtml(item.summary)}</p>
-          <div>
-            <div class="block-title">升级内容要点</div>
-            <ul class="highlights-list">
-              ${(item.highlights || []).map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
-            </ul>
-          </div>
-          ${vsHtml}
-          <div class="token-bar">
-            <strong>Token 与效能参考：</strong>${escapeHtml(item.tokenImpact || '详见基准矩阵')}
+            <div class="card-right">
+              <div>
+                <div class="block-title">升级内容要点</div>
+                <ul class="highlights-list">
+                  ${(item.highlights || []).map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
+                </ul>
+              </div>
+              ${vsHtml}
+            </div>
           </div>
           <div class="card-foot">
             <span class="badge">${escapeHtml(item.sourceName)}</span>
@@ -181,10 +209,24 @@ function renderDailyFeed() {
 }
 
 async function loadDaily(date) {
+  state.viewMode = 'daily';
   state.currentDate = date;
   renderDateStrip();
   try {
     const data = await fetchJson(`./data/daily/${date}.json`);
+    state.currentItems = data.items || [];
+  } catch {
+    state.currentItems = [];
+  }
+  renderDailyFeed();
+}
+
+async function loadWeekly(weekKey) {
+  state.viewMode = 'weekly';
+  state.currentWeek = weekKey;
+  renderDateStrip();
+  try {
+    const data = await fetchJson(`./data/weekly/${weekKey}.json`);
     state.currentItems = data.items || [];
   } catch {
     state.currentItems = [];
@@ -219,32 +261,36 @@ function renderMatrix() {
 
                 return `
                   <article class="card">
-                    <div class="card-head">
-                      <div>
-                        <div class="card-badges">
-                          <span class="badge badge-primary">${escapeHtml(m.vendor)}</span>
-                          <span class="badge">上下文 ${escapeHtml(m.contextWindow)}</span>
+                    <div class="card-horizontal-body">
+                      <div class="card-left">
+                        <div>
+                          <div class="card-badges">
+                            <span class="badge badge-primary">${escapeHtml(m.vendor)}</span>
+                            <span class="badge">上下文 ${escapeHtml(m.contextWindow)}</span>
+                          </div>
+                          <h4 class="card-title">${escapeHtml(m.name)}</h4>
+                          <div class="card-meta">对标上一代：${escapeHtml(m.previousGen)}</div>
                         </div>
-                        <h4 class="card-title">${escapeHtml(m.name)}</h4>
-                        <div class="card-meta">对标上一代：${escapeHtml(m.previousGen)}</div>
+                        <div class="token-bar">
+                          <strong>标准指标：</strong>TTFT ${m.metrics.ttftMs}ms · ${m.metrics.tps} tok/s · 思考倍率 ${m.metrics.reasoningOverhead}x · Pass@1 ${Math.round(m.metrics.passAt1 * 100)}%
+                          <br/><strong>官方参考价：</strong>${escapeHtml(priceLine)}
+                        </div>
                       </div>
-                    </div>
-                    <div class="token-bar">
-                      <strong>标准指标：</strong>TTFT ${m.metrics.ttftMs}ms · ${m.metrics.tps} tok/s · 思考倍率 ${m.metrics.reasoningOverhead}x · Pass@1 ${Math.round(m.metrics.passAt1 * 100)}%
-                      <br/><strong>官方参考价：</strong>${escapeHtml(priceLine)}
-                    </div>
-                    <div class="vs-grid">
-                      <div class="vs-col">
-                        <div class="vs-pros">+ 相比上代优势</div>
-                        <ul>${m.vsPrevious.pros.map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul>
-                      </div>
-                      <div class="vs-col">
-                        <div class="vs-cons">- 局限与注意</div>
-                        <ul>${m.vsPrevious.cons.map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul>
+                      <div class="card-right">
+                        <div class="vs-grid">
+                          <div class="vs-col">
+                            <div class="vs-pros">+ 相比上代优势</div>
+                            <ul>${m.vsPrevious.pros.map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul>
+                          </div>
+                          <div class="vs-col">
+                            <div class="vs-cons">- 局限与注意</div>
+                            <ul>${m.vsPrevious.cons.map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul>
+                          </div>
+                        </div>
                       </div>
                     </div>
                     <div class="card-foot">
-                      <span>适用：${escapeHtml((m.recommendedScenarios || []).slice(0, 2).join(' / '))}</span>
+                      <span>适用：${escapeHtml((m.recommendedScenarios || []).join(' / '))}</span>
                       <a class="source-link" href="${escapeHtml(m.pricingUrl || m.officialUrl)}" target="_blank" rel="noopener noreferrer">官方定价/文档 →</a>
                     </div>
                   </article>
@@ -432,7 +478,23 @@ async function bootstrap() {
     els.sourcesDialog.close();
   });
 
-  await loadDaily(index.latestDate);
+  document.querySelectorAll('[data-view-mode]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-view-mode]').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      if (btn.dataset.viewMode === 'weekly') {
+        loadWeekly(state.currentWeek || index.latestWeek);
+      } else {
+        loadDaily(state.currentDate || index.latestDate);
+      }
+    });
+  });
+
+  if (index.latestWeek) {
+    await loadWeekly(index.latestWeek);
+  } else {
+    await loadDaily(index.latestDate);
+  }
   renderMatrix();
   renderStandardMetrics();
   renderCalculator();

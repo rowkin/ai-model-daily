@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-14T07:44:45.439Z",
+  "updatedAt": "2026-12-14T08:06:50.851Z",
   "items": [
     {
       "id": "hf-ByteDance-Seed-GenFirst",
@@ -24,19 +24,19 @@
       "previousGen": "Doubao-1.5-Pro",
       "vsPrevious": {
         "pros": [
-          "输入单价极具竞争力（¥0.8/1M），支持 256K 上下文与多模态原生理解",
+          "输入单价极具竞争力（¥0.8/1M），原生支持 256K 上下文与多模态理解",
           "火山方舟高并发吞吐与限流配额充足，适合大规模在线业务调用"
         ],
         "cons": [
-          "深度代码重构复杂边界场景下稳定性略逊于专精代码模型"
+          "超复杂多文件架构重构场景稳定性略逊于专精编码模型"
         ]
       },
       "metrics": {
-        "ttftMs": 550,
-        "tps": 115,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.78,
-        "avgTurnsPerTask": 1.8
+        "ttftMs": 520,
+        "tps": 120,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.8,
+        "avgTurnsPerTask": 1.7
       },
       "pricing": {
         "currency": "CNY",
@@ -49,7 +49,7 @@
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · ByteDance-Seed",
       "sourceUrl": "https://huggingface.co/ByteDance-Seed/GenFirst",
-      "catalogModelId": "doubao-seed-thinking",
+      "catalogModelId": "doubao-seed-16",
       "verified": true
     }
   ]

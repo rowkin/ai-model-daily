@@ -19,6 +19,7 @@
       </div>
       <div class="topbar-actions">
         <span id="last-crawl-badge" class="meta-pill">同步中...</span>
+        <a class="btn btn-ghost" href="./feed.xml" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">RSS 订阅推送</a>
         <button id="btn-sources" class="btn btn-ghost" type="button">信源健康度</button>
         <button id="btn-theme" class="btn btn-ghost" type="button" aria-label="切换主题">深色模式</button>
       </div>
@@ -34,10 +35,16 @@
   </nav>
 
   <main class="container main-content">
-    <!-- Tab 1: 每日升级日报 -->
+    <!-- Tab 1: 升级周报与日报 -->
     <section id="tab-daily" class="tab-panel active">
       <div class="toolbar">
-        <div class="date-strip" id="date-strip"></div>
+        <div class="toolbar-left">
+          <div class="view-mode-toggle">
+            <button class="filter-chip active" data-view-mode="weekly" type="button">按周报汇总</button>
+            <button class="filter-chip" data-view-mode="daily" type="button">按天明细</button>
+          </div>
+          <div class="date-strip" id="date-strip"></div>
+        </div>
         <div class="search-box">
           <input id="search-input" type="search" placeholder="搜索模型、版本、特性（如 codex, gemini, claude, qwen）..." />
         </div>

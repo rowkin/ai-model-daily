@@ -1,6 +1,6 @@
 {
   "date": "2025-05-22",
-  "updatedAt": "2026-12-14T07:44:45.462Z",
+  "updatedAt": "2026-12-14T08:06:50.879Z",
   "items": [
     {
       "id": "gh-qwen-agent-v0-0-25",
@@ -24,28 +24,28 @@
       "previousGen": "Qwen2.5-Coder-32B",
       "vsPrevious": {
         "pros": [
-          "针对 Repo 级代码补全、FIM（Fill-in-the-Middle）与浏览器/终端 Agent 专项训练",
-          "兼容 Claude Code / OpenAI 接口协议，可作为国内产研团队低延迟平替底座"
+          "针对 Repo 级代码补全、FIM 与终端/浏览器 Agent 专项训练，兼容 Claude Code / OpenAI 接口协议",
+          "思考冗余低，日常 CRUD 与单测生成平均轮次少、响应快"
         ],
         "cons": [
-          "非代码类通识创意写作不如通用旗舰模型丰富"
+          "非代码类通识写作不如通用旗舰模型丰富"
         ]
       },
       "metrics": {
-        "ttftMs": 620,
-        "tps": 98,
+        "ttftMs": 590,
+        "tps": 105,
         "reasoningOverhead": 1.25,
-        "passAt1": 0.83,
-        "avgTurnsPerTask": 1.55
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "pricing": {
         "currency": "CNY",
         "inputPer1M": 4,
-        "cachedInputPer1M": 1,
+        "cachedInputPer1M": 0.8,
         "outputPer1M": 16
       },
       "contextWindow": "256K (1M 扩展)",
-      "tokenImpact": "基准 ¥4/1M 输入，Pass@1 约 83%",
+      "tokenImpact": "基准 ¥4/1M 输入，Pass@1 约 85%",
       "sourceType": "github_release",
       "sourceName": "GitHub · QwenLM/Qwen-Agent",
       "sourceUrl": "https://github.com/QwenLM/Qwen-Agent/releases/tag/v0.0.25",

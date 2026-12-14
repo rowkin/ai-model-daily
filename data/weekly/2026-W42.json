@@ -1,0 +1,259 @@
+{
+  "weekKey": "2026-W42",
+  "label": "2026 第42周 (10-12 ~ 10-18)",
+  "weekStart": "2026-10-12",
+  "weekEnd": "2026-10-18",
+  "updatedAt": "2026-12-14T08:06:50.890Z",
+  "items": [
+    {
+      "id": "hf-deepseek-ai-DeepSeek-V4-1-Flash",
+      "date": "2026-10-16",
+      "publishedAt": "2026-10-16T09:27:28.000Z",
+      "toolName": "DeepSeek-V4.1-Flash",
+      "vendor": "深度求索 DeepSeek",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "DeepSeek-V4.1-Flash 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash，下载量 480395，标签：transformers / safetensors / deepseek_v41 / text-generation。",
+      "highlights": [
+        "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash",
+        "任务类型：image-text-to-text · 累计下载 480395 · 点赞 5005",
+        "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
+      ],
+      "previousGen": "DeepSeek-V3 / R1",
+      "vsPrevious": {
+        "pros": [
+          "升级至 1.6T MoE（约 49B 激活）+ 原生 1M 稀疏注意力上下文，KV-Cache 显存占用大幅降低",
+          "MIT 开源协议 + 极低 API 单价，逻辑推理与复杂后端编码能力逼近海外旗舰"
+        ],
+        "cons": [
+          "深度思考链输出占比约 2.1x，交互型强实时场景建议选用 V4.1 Flash 档位"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 950,
+        "tps": 72,
+        "reasoningOverhead": 2.1,
+        "passAt1": 0.86,
+        "avgTurnsPerTask": 1.45
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 8
+      },
+      "contextWindow": "1M (稀疏注意力)",
+      "tokenImpact": "参考同系 API 单价：¥2/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · deepseek-ai",
+      "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+      "catalogModelId": "deepseek-v4-pro",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-3-Flash-BF16",
+      "date": "2026-10-15",
+      "publishedAt": "2026-10-15T06:53:11.000Z",
+      "toolName": "GLM-5.3-Flash-BF16",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "GLM-5.3-Flash-BF16 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash-BF16，下载量 57992，标签：transformers / safetensors / glm5_next / image-text-to-text。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.3-Flash-BF16",
+        "任务类型：image-text-to-text · 累计下载 57992 · 点赞 94",
+        "核心特性标签：transformers, safetensors, glm5_next, image-text-to-text"
+      ],
+      "previousGen": "GLM-Z1 / GLM-4-Plus",
+      "vsPrevious": {
+        "pros": [
+          "GLM-5.3 在 SWE-bench 与多轮终端 Tool-Use 基准中表现优异，长程代码修改结构一致性强",
+          "结构化 JSON Schema 遵循度与中文政企合规场景适配度高"
+        ],
+        "cons": [
+          "旗舰版输出单价高于 DeepSeek-V4，日常轻量任务建议分流至 GLM-5 Flash"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 660,
+        "tps": 92,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 12
+      },
+      "contextWindow": "256K",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16",
+      "catalogModelId": "glm-53",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-3-BF16",
+      "date": "2026-10-15",
+      "publishedAt": "2026-10-15T06:53:07.000Z",
+      "toolName": "GLM-5.3-BF16",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "text-generation",
+      "title": "GLM-5.3-BF16 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-BF16，下载量 11345，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.3-BF16",
+        "任务类型：text-generation · 累计下载 11345 · 点赞 72",
+        "核心特性标签：transformers, safetensors, glm_moe_dsa, text-generation"
+      ],
+      "previousGen": "GLM-Z1 / GLM-4-Plus",
+      "vsPrevious": {
+        "pros": [
+          "GLM-5.3 在 SWE-bench 与多轮终端 Tool-Use 基准中表现优异，长程代码修改结构一致性强",
+          "结构化 JSON Schema 遵循度与中文政企合规场景适配度高"
+        ],
+        "cons": [
+          "旗舰版输出单价高于 DeepSeek-V4，日常轻量任务建议分流至 GLM-5 Flash"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 660,
+        "tps": 92,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 12
+      },
+      "contextWindow": "256K",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-BF16",
+      "catalogModelId": "glm-53",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-3-Flash",
+      "date": "2026-10-15",
+      "publishedAt": "2026-10-15T06:32:52.000Z",
+      "toolName": "GLM-5.3-Flash",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "GLM-5.3-Flash 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash，下载量 4667964，标签：transformers / safetensors / glm5_next / image-text-to-text。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.3-Flash",
+        "任务类型：image-text-to-text · 累计下载 4667964 · 点赞 3317",
+        "核心特性标签：transformers, safetensors, glm5_next, image-text-to-text"
+      ],
+      "previousGen": "GLM-Z1 / GLM-4-Plus",
+      "vsPrevious": {
+        "pros": [
+          "GLM-5.3 在 SWE-bench 与多轮终端 Tool-Use 基准中表现优异，长程代码修改结构一致性强",
+          "结构化 JSON Schema 遵循度与中文政企合规场景适配度高"
+        ],
+        "cons": [
+          "旗舰版输出单价高于 DeepSeek-V4，日常轻量任务建议分流至 GLM-5 Flash"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 660,
+        "tps": 92,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 12
+      },
+      "contextWindow": "256K",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "catalogModelId": "glm-53",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-3",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T12:22:48.000Z",
+      "toolName": "GLM-5.3",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "text-generation",
+      "title": "GLM-5.3 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3，下载量 584755，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.3",
+        "任务类型：text-generation · 累计下载 584755 · 点赞 2602",
+        "核心特性标签：transformers, safetensors, glm_moe_dsa, text-generation"
+      ],
+      "previousGen": "GLM-Z1 / GLM-4-Plus",
+      "vsPrevious": {
+        "pros": [
+          "GLM-5.3 在 SWE-bench 与多轮终端 Tool-Use 基准中表现优异，长程代码修改结构一致性强",
+          "结构化 JSON Schema 遵循度与中文政企合规场景适配度高"
+        ],
+        "cons": [
+          "旗舰版输出单价高于 DeepSeek-V4，日常轻量任务建议分流至 GLM-5 Flash"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 660,
+        "tps": 92,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 12
+      },
+      "contextWindow": "256K",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3",
+      "catalogModelId": "glm-53",
+      "verified": true
+    }
+  ]
+}

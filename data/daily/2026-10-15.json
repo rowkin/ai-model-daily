@@ -1,6 +1,6 @@
 {
   "date": "2026-10-15",
-  "updatedAt": "2026-12-14T07:44:45.457Z",
+  "updatedAt": "2026-12-14T08:06:50.872Z",
   "items": [
     {
       "id": "hf-zai-org-GLM-5-3-Flash-BF16",
@@ -21,35 +21,35 @@
         "任务类型：image-text-to-text · 累计下载 57992 · 点赞 94",
         "核心特性标签：transformers, safetensors, glm5_next, image-text-to-text"
       ],
-      "previousGen": "GLM-4-0520",
+      "previousGen": "GLM-Z1 / GLM-4-Plus",
       "vsPrevious": {
         "pros": [
-          "数理推理与长文逻辑一致性显著增强，GLM-Z1-Air 性价比极高",
-          "中文公文、结构化 JSON Schema 遵循度高"
+          "GLM-5.3 在 SWE-bench 与多轮终端 Tool-Use 基准中表现优异，长程代码修改结构一致性强",
+          "结构化 JSON Schema 遵循度与中文政企合规场景适配度高"
         ],
         "cons": [
-          "旗舰版输出单价相对同级国产模型无明显价格优势，建议区分 Air/Plus 分层使用"
+          "旗舰版输出单价高于 DeepSeek-V4，日常轻量任务建议分流至 GLM-5 Flash"
         ]
       },
       "metrics": {
-        "ttftMs": 680,
-        "tps": 90,
-        "reasoningOverhead": 1.8,
-        "passAt1": 0.77,
-        "avgTurnsPerTask": 1.9
+        "ttftMs": 660,
+        "tps": 92,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "pricing": {
         "currency": "CNY",
-        "inputPer1M": 5,
-        "cachedInputPer1M": 1.25,
-        "outputPer1M": 5
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 12
       },
-      "contextWindow": "128K",
-      "tokenImpact": "参考同系 API 单价：¥5/1M 输入，支持私有化部署控本",
+      "contextWindow": "256K",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · zai-org",
       "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16",
-      "catalogModelId": "glm-z1-plus",
+      "catalogModelId": "glm-53",
       "verified": true
     },
     {
@@ -71,35 +71,35 @@
         "任务类型：text-generation · 累计下载 11345 · 点赞 72",
         "核心特性标签：transformers, safetensors, glm_moe_dsa, text-generation"
       ],
-      "previousGen": "GLM-4-0520",
+      "previousGen": "GLM-Z1 / GLM-4-Plus",
       "vsPrevious": {
         "pros": [
-          "数理推理与长文逻辑一致性显著增强，GLM-Z1-Air 性价比极高",
-          "中文公文、结构化 JSON Schema 遵循度高"
+          "GLM-5.3 在 SWE-bench 与多轮终端 Tool-Use 基准中表现优异，长程代码修改结构一致性强",
+          "结构化 JSON Schema 遵循度与中文政企合规场景适配度高"
         ],
         "cons": [
-          "旗舰版输出单价相对同级国产模型无明显价格优势，建议区分 Air/Plus 分层使用"
+          "旗舰版输出单价高于 DeepSeek-V4，日常轻量任务建议分流至 GLM-5 Flash"
         ]
       },
       "metrics": {
-        "ttftMs": 680,
-        "tps": 90,
-        "reasoningOverhead": 1.8,
-        "passAt1": 0.77,
-        "avgTurnsPerTask": 1.9
+        "ttftMs": 660,
+        "tps": 92,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "pricing": {
         "currency": "CNY",
-        "inputPer1M": 5,
-        "cachedInputPer1M": 1.25,
-        "outputPer1M": 5
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 12
       },
-      "contextWindow": "128K",
-      "tokenImpact": "参考同系 API 单价：¥5/1M 输入，支持私有化部署控本",
+      "contextWindow": "256K",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · zai-org",
       "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-BF16",
-      "catalogModelId": "glm-z1-plus",
+      "catalogModelId": "glm-53",
       "verified": true
     },
     {
@@ -121,35 +121,35 @@
         "任务类型：image-text-to-text · 累计下载 4667964 · 点赞 3317",
         "核心特性标签：transformers, safetensors, glm5_next, image-text-to-text"
       ],
-      "previousGen": "GLM-4-0520",
+      "previousGen": "GLM-Z1 / GLM-4-Plus",
       "vsPrevious": {
         "pros": [
-          "数理推理与长文逻辑一致性显著增强，GLM-Z1-Air 性价比极高",
-          "中文公文、结构化 JSON Schema 遵循度高"
+          "GLM-5.3 在 SWE-bench 与多轮终端 Tool-Use 基准中表现优异，长程代码修改结构一致性强",
+          "结构化 JSON Schema 遵循度与中文政企合规场景适配度高"
         ],
         "cons": [
-          "旗舰版输出单价相对同级国产模型无明显价格优势，建议区分 Air/Plus 分层使用"
+          "旗舰版输出单价高于 DeepSeek-V4，日常轻量任务建议分流至 GLM-5 Flash"
         ]
       },
       "metrics": {
-        "ttftMs": 680,
-        "tps": 90,
-        "reasoningOverhead": 1.8,
-        "passAt1": 0.77,
-        "avgTurnsPerTask": 1.9
+        "ttftMs": 660,
+        "tps": 92,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "pricing": {
         "currency": "CNY",
-        "inputPer1M": 5,
-        "cachedInputPer1M": 1.25,
-        "outputPer1M": 5
+        "inputPer1M": 4,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 12
       },
-      "contextWindow": "128K",
-      "tokenImpact": "参考同系 API 单价：¥5/1M 输入，支持私有化部署控本",
+      "contextWindow": "256K",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · zai-org",
       "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-      "catalogModelId": "glm-z1-plus",
+      "catalogModelId": "glm-53",
       "verified": true
     }
   ]

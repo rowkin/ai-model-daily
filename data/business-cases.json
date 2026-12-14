@@ -38,7 +38,7 @@
         "cacheHitRate": 0.82,
         "turnsBase": 6
       },
-      "recommendedIds": ["claude-code-sonnet", "codex-cli-gpt5", "gemini-cli-25pro"],
+      "recommendedIds": ["claude-code-sonnet55", "claude-code-opus55", "codex-cli-gpt53", "gemini-4-neon"],
       "keyInsight": "必须依赖 Prompt Caching！82% 缓存命中下，Claude Sonnet 输入成本可压低至未缓存的 1/4；若无缓存，长仓多轮调用成本会线性暴涨。"
     },
     {
@@ -52,7 +52,7 @@
         "cacheHitRate": 0.65,
         "turnsBase": 3
       },
-      "recommendedIds": ["qwen3-coder", "deepseek-r1-v3", "claude-code-sonnet"],
+      "recommendedIds": ["qwen3-coder", "deepseek-v4-pro", "claude-code-sonnet55", "glm-53"],
       "keyInsight": "国内开发团队主力高频场景：Qwen3-Coder / DeepSeek-V3 单次成本不足海外旗舰 1/5，且 Pass@1 已达 80%+。"
     },
     {
@@ -66,7 +66,7 @@
         "cacheHitRate": 0.55,
         "turnsBase": 4
       },
-      "recommendedIds": ["codex-cli-gpt5", "claude-code-sonnet", "deepseek-r1-v3"],
+      "recommendedIds": ["claude-code-opus55", "codex-cli-gpt53", "deepseek-v4-pro"],
       "keyInsight": "优先看重 Pass@1 与推理深度而非单价；o3/GPT-5 与 DeepSeek-R1 虽思考倍率达 1.8x–2.6x，但能避免盲目试错改坏代码。"
     },
     {
@@ -80,7 +80,7 @@
         "cacheHitRate": 0.50,
         "turnsBase": 3
       },
-      "recommendedIds": ["gemini-cli-25pro", "claude-code-sonnet", "qwen25-vl-omni"],
+      "recommendedIds": ["gemini-4-neon", "claude-code-sonnet55", "qwen25-vl-omni"],
       "keyInsight": "视觉空间理解与前端审美是关键，Gemini 2.5 Pro 与 Claude Sonnet 在布局还原度上返工最少。"
     },
     {
@@ -94,7 +94,7 @@
         "cacheHitRate": 0.30,
         "turnsBase": 1
       },
-      "recommendedIds": ["doubao-seed-thinking", "gemini-25-flash", "qwen3-235b"],
+      "recommendedIds": ["doubao-seed-16", "gemini-4-hydrogen", "qwen38-max"],
       "keyInsight": "非推理轻量档（Doubao / Gemini Flash / Qwen 非思考模式）可将 TTFT 压在 600ms 内，单次成本低至千分之一元级别。"
     }
   ]

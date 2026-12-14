@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-14T07:44:45.432Z",
+  "updatedAt": "2026-12-14T08:06:50.847Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261212-g2ecf9dce4",
@@ -23,37 +23,35 @@
         "fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760"
       ],
       "rawExcerpt": "## What's Changed\n* fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731\n* fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722\n* fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750\n* fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261211.g3b93d2ada...v0.75.0-nightly.20261212.g2ecf9dce4",
-      "previousGen": "Gemini 1.5 Pro / 2.0 Flash",
+      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
       "vsPrevious": {
         "pros": [
-          "原生 1M 超长上下文，可直接吞入整仓源码、日志与文档而无需频繁切片",
-          "开源 CLI（google-gemini/gemini-cli）迭代极快，内置 Google Search 接地与 MCP 支持",
-          "前端 UI / 多模态（截图、设计稿、视频）理解与代码生成性价比突出"
+          "Gemini 4 世代在端到端响应速度与多模态前端代码还原度上大幅超越 2.5/3.x 系列",
+          "配合 Gemini CLI（需付费 API Key）与 Antigravity CLI，全仓上下文吞吐体验极佳"
         ],
         "cons": [
-          "超过 200K 上下文后单价阶梯翻倍，需注意上下文窗口管控",
-          "极长上下文下局部精细编辑（Exact Diff）偶尔出现行号漂移，建议配合小粒度补丁"
+          "经典开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或切换 Antigravity CLI"
         ]
       },
       "metrics": {
-        "ttftMs": 950,
-        "tps": 105,
-        "reasoningOverhead": 1.5,
-        "passAt1": 0.82,
-        "avgTurnsPerTask": 1.6
+        "ttftMs": 820,
+        "tps": 112,
+        "reasoningOverhead": 1.45,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 1.25,
-        "cachedInputPer1M": 0.31,
-        "outputPer1M": 10
+        "inputPer1M": 3,
+        "cachedInputPer1M": 0.3,
+        "outputPer1M": 15
       },
       "contextWindow": "1M (2M 可选)",
-      "tokenImpact": "基准 $1.25/1M 输入，Pass@1 约 82%",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 87%",
       "sourceType": "github_release",
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
-      "catalogModelId": "gemini-cli-25pro",
+      "catalogModelId": "gemini-4-neon",
       "verified": true
     },
     {
@@ -75,37 +73,35 @@
         "Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)"
       ],
       "rawExcerpt": "## New Features\n\n- GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)\n\n## Bug Fixes\n\n- Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3\n\n\n",
-      "previousGen": "GPT-4o / o1-mini",
+      "previousGen": "GPT-5.2 Codex / GPT-5",
       "vsPrevious": {
         "pros": [
-          "原生沙箱隔离执行（macOS Seatbelt / Linux Landlock），安全边界清晰",
-          "推理深度与指令遵循稳定性大幅优于 GPT-4o，复杂算法与边界条件遗漏率低",
-          "支持 MCP Server 与非交互 exec 模式，易于嵌入后台自动化脚本"
+          "上下文从 5.2 的 272K 扩展至 400K，长终端会话与多轮 IDE 工具链执行稳定性显著增强",
+          "原生沙箱隔离（macOS Seatbelt / Linux Landlock）+ 90% Prompt Cache 折扣（$0.175/1M）"
         ],
         "cons": [
-          "Reasoning 思考 Token 计入输出计费，疑难问题思考倍率可达 1.8x–3.0x",
-          "极简交互场景下 TTFT 略高于非推理轻量模型"
+          "深度推理思考 Token 计入 $14/1M 输出计费，复杂任务思考倍率约 1.7x–2.5x"
         ]
       },
       "metrics": {
-        "ttftMs": 1100,
-        "tps": 92,
-        "reasoningOverhead": 1.8,
-        "passAt1": 0.85,
-        "avgTurnsPerTask": 1.5
+        "ttftMs": 980,
+        "tps": 96,
+        "reasoningOverhead": 1.7,
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 2,
-        "cachedInputPer1M": 0.5,
-        "outputPer1M": 8
+        "inputPer1M": 1.75,
+        "cachedInputPer1M": 0.175,
+        "outputPer1M": 14
       },
       "contextWindow": "400K",
-      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 85%",
+      "tokenImpact": "基准 $1.75/1M 输入，Pass@1 约 88%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "catalogModelId": "codex-cli-gpt5",
+      "catalogModelId": "codex-cli-gpt53",
       "verified": true
     },
     {
@@ -129,37 +125,35 @@
         "Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it"
       ],
       "rawExcerpt": "## What's changed\n\n- Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it\n- Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out\n- Fixed Claude often ignoring your next message after you press Esc on `/compact` or a `!` command, or `/rewind` to a command\n- Fixed \"Summarize from here\" in `/rewind` losing part of the conversation when you pick a message that comes before an earlier summary\n- Fixed long conversations failing with \"Prompt is too long\" after a large `CLAUDE.md` changes, and summaries being cut off at the end when the model reaches its output limit\n- Fixed deleting a background session in `claude agents` also deleting a worktree that another session uses, with its uncommitted changes\n- Fixed cloud and self-hosted sessions sometimes running an old message again after you press Stop, and Stop not ending a `/loop",
-      "previousGen": "Claude 3.7 Sonnet + 早期 CLI",
+      "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "多文件重构与工具链调用（Bash/Git/Test）一次通过率显著提升，减少返工轮次",
-          "Prompt Caching 缓存命中后输入成本直降 90%（$3.0 -> $0.30/1M），长仓上下文经济性极高",
-          "Subagent 并行委派与 Hook 门禁机制更成熟，适合自动化 CI/CD 与 SDD 流水线"
+          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "未命中缓存时连续多轮全仓扫描输入成本较高，需配合精确检索工具控制上下文",
-          "高复杂度架构推演时仍需切换 Opus 档位，输出单价高（$15/1M）"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
         ]
       },
       "metrics": {
-        "ttftMs": 850,
-        "tps": 78,
-        "reasoningOverhead": 1.35,
-        "passAt1": 0.86,
-        "avgTurnsPerTask": 1.4
+        "ttftMs": 720,
+        "tps": 95,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.89,
+        "avgTurnsPerTask": 1.3
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 3,
-        "cachedInputPer1M": 0.3,
-        "outputPer1M": 15
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10
       },
-      "contextWindow": "200K (1M Beta)",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 86%",
+      "contextWindow": "1M",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 89%",
       "sourceType": "github_release",
       "sourceName": "GitHub · anthropics/claude-code",
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "catalogModelId": "claude-code-sonnet",
+      "catalogModelId": "claude-code-sonnet55",
       "verified": true
     },
     {

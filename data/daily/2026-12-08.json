@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-14T07:44:45.436Z",
+  "updatedAt": "2026-12-14T08:06:50.849Z",
   "items": [
     {
       "id": "gh-anthropic-claude-code-v2-1-339",
@@ -23,37 +23,35 @@
         "Added Remote Control, /background and /fork to Code Mode"
       ],
       "rawExcerpt": "## What's changed\n\n- Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)\n- Added Remote Control, `/background` and `/fork` to Code Mode\n- Added View live output to running commands in Remote Control sessions\n- Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it\n- Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway\n- Mods: Added messages, tools and a `from` option to `$.model.complete` and `$.model.stream`; `from` continues a conversation from its cached prefix\n- Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update\n- Fixed worktrees being removed although work had just been saved in them, a workflow was running in them, or the session was launched in them\n- Fixed Edit rewriting every line ending in files that mix CRLF and LF\n- Fixed a partly shown reply disappearing when the con",
-      "previousGen": "Claude 3.7 Sonnet + 早期 CLI",
+      "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "多文件重构与工具链调用（Bash/Git/Test）一次通过率显著提升，减少返工轮次",
-          "Prompt Caching 缓存命中后输入成本直降 90%（$3.0 -> $0.30/1M），长仓上下文经济性极高",
-          "Subagent 并行委派与 Hook 门禁机制更成熟，适合自动化 CI/CD 与 SDD 流水线"
+          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "未命中缓存时连续多轮全仓扫描输入成本较高，需配合精确检索工具控制上下文",
-          "高复杂度架构推演时仍需切换 Opus 档位，输出单价高（$15/1M）"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
         ]
       },
       "metrics": {
-        "ttftMs": 850,
-        "tps": 78,
-        "reasoningOverhead": 1.35,
-        "passAt1": 0.86,
-        "avgTurnsPerTask": 1.4
+        "ttftMs": 720,
+        "tps": 95,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.89,
+        "avgTurnsPerTask": 1.3
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 3,
-        "cachedInputPer1M": 0.3,
-        "outputPer1M": 15
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10
       },
-      "contextWindow": "200K (1M Beta)",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 86%",
+      "contextWindow": "1M",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 89%",
       "sourceType": "github_release",
       "sourceName": "GitHub · anthropics/claude-code",
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "catalogModelId": "claude-code-sonnet",
+      "catalogModelId": "claude-code-sonnet55",
       "verified": true
     },
     {
@@ -75,36 +73,35 @@
         "任务类型：image-text-to-text · 累计下载 196379 · 点赞 1035",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
-      "previousGen": "Qwen2.5-72B / Qwen2.5-Max",
+      "previousGen": "Qwen3-235B / Qwen3.5",
       "vsPrevious": {
         "pros": [
-          "首创同一模型内「思考模式 / 非思考模式」无缝切换，按任务难度动态控制 Token 消耗",
-          "MoE 激活参数仅 22B，推理吞吐与延迟表现优于上一代 72B 稠密模型",
-          "中文语义理解、企业级 MCP/Agent 工具调用生态完善"
+          "Qwen3.8 家族引入 n-gram / Flash-Next 加速层，吞吐与前端代码生成稳定性显著优于 Qwen3 初代",
+          "27B 稠密版保留 Apache 2.0 协议，适合单卡/工作站本地微调部署"
         ],
         "cons": [
-          "开启深度思考模式后输出耗时会明显上升，需在网关层按场景透传 enable_thinking 参数"
+          "旗舰 MoE 版开启深度思考后输出延迟略升，网关层需按场景动态开关 thinking"
         ]
       },
       "metrics": {
-        "ttftMs": 720,
-        "tps": 85,
-        "reasoningOverhead": 1.9,
-        "passAt1": 0.8,
-        "avgTurnsPerTask": 1.7
+        "ttftMs": 620,
+        "tps": 102,
+        "reasoningOverhead": 1.7,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "pricing": {
         "currency": "CNY",
         "inputPer1M": 2.4,
-        "cachedInputPer1M": 0.6,
+        "cachedInputPer1M": 0.5,
         "outputPer1M": 9.6
       },
-      "contextWindow": "128K (1M 长文本版)",
+      "contextWindow": "256K (1M 长文本版)",
       "tokenImpact": "参考同系 API 单价：¥2.4/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · Qwen",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "catalogModelId": "qwen3-235b",
+      "catalogModelId": "qwen38-max",
       "verified": true
     },
     {
@@ -123,39 +120,38 @@
       "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 290818，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B",
-        "任务类型：image-text-to-text · 累计下载 290818 · 点赞 9387",
+        "任务类型：image-text-to-text · 累计下载 290818 · 点赞 9393",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
-      "previousGen": "Qwen2.5-72B / Qwen2.5-Max",
+      "previousGen": "Qwen3-235B / Qwen3.5",
       "vsPrevious": {
         "pros": [
-          "首创同一模型内「思考模式 / 非思考模式」无缝切换，按任务难度动态控制 Token 消耗",
-          "MoE 激活参数仅 22B，推理吞吐与延迟表现优于上一代 72B 稠密模型",
-          "中文语义理解、企业级 MCP/Agent 工具调用生态完善"
+          "Qwen3.8 家族引入 n-gram / Flash-Next 加速层，吞吐与前端代码生成稳定性显著优于 Qwen3 初代",
+          "27B 稠密版保留 Apache 2.0 协议，适合单卡/工作站本地微调部署"
         ],
         "cons": [
-          "开启深度思考模式后输出耗时会明显上升，需在网关层按场景透传 enable_thinking 参数"
+          "旗舰 MoE 版开启深度思考后输出延迟略升，网关层需按场景动态开关 thinking"
         ]
       },
       "metrics": {
-        "ttftMs": 720,
-        "tps": 85,
-        "reasoningOverhead": 1.9,
-        "passAt1": 0.8,
-        "avgTurnsPerTask": 1.7
+        "ttftMs": 620,
+        "tps": 102,
+        "reasoningOverhead": 1.7,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "pricing": {
         "currency": "CNY",
         "inputPer1M": 2.4,
-        "cachedInputPer1M": 0.6,
+        "cachedInputPer1M": 0.5,
         "outputPer1M": 9.6
       },
-      "contextWindow": "128K (1M 长文本版)",
+      "contextWindow": "256K (1M 长文本版)",
       "tokenImpact": "参考同系 API 单价：¥2.4/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · Qwen",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "catalogModelId": "qwen3-235b",
+      "catalogModelId": "qwen38-max",
       "verified": true
     }
   ]

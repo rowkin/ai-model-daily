@@ -244,21 +244,48 @@ body {
   color: var(--text-muted);
 }
 
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.view-mode-toggle {
+  display: inline-flex;
+  gap: 4px;
+  background: var(--surface-alt);
+  padding: 3px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
 .feed-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
-  gap: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
 
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 18px;
+  padding: 18px 22px;
   box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
   gap: 12px;
+  width: 100%;
+}
+.card-horizontal-body {
+  display: grid;
+  grid-template-columns: minmax(280px, 1.05fr) minmax(320px, 1.35fr);
+  gap: 18px;
+  align-items: start;
+}
+.card-left, .card-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
 }
 .card.spotlight {
   border-color: var(--primary);
@@ -509,7 +536,9 @@ body {
   gap: 8px;
 }
 
+@media (max-width: 900px) {
+  .card-horizontal-body { grid-template-columns: 1fr; }
+}
 @media (max-width: 640px) {
-  .feed-grid { grid-template-columns: 1fr; }
   .vs-grid { grid-template-columns: 1fr; }
 }

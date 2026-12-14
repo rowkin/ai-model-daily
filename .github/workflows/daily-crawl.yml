@@ -42,6 +42,11 @@ jobs:
           npm test
           npm run build
 
+      - name: Send immediate notification for new releases
+        env:
+          NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
+        run: npm run notify
+
       - name: Commit & push daily archive
         run: |
           git config user.name "github-actions[bot]"

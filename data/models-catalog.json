@@ -3,15 +3,123 @@
   "usdToCny": 7.25,
   "models": [
     {
-      "id": "claude-code-sonnet",
-      "name": "Claude Code (Claude Sonnet 4 / 4.5)",
+      "id": "claude-code-sonnet55",
+      "name": "Claude Code (Claude Sonnet 5.5)",
       "vendor": "Anthropic",
       "region": "global",
       "category": "coding-agent",
       "categoryLabel": "产研编码工具",
-      "previousGen": "Claude 3.7 Sonnet + 早期 CLI",
-      "contextWindow": "200K (1M Beta)",
-      "maxOutput": "64K",
+      "previousGen": "Claude Sonnet 4.5",
+      "contextWindow": "1M",
+      "maxOutput": "128K",
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2.0,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10.0
+      },
+      "metrics": {
+        "ttftMs": 720,
+        "tps": 95,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.89,
+        "avgTurnsPerTask": 1.3
+      },
+      "vsPrevious": {
+        "pros": [
+          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+        ],
+        "cons": [
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
+        ]
+      },
+      "recommendedScenarios": ["日常主力多文件重构", "TDD 测试闭环自愈", "PR 静态与语义 Review"],
+      "officialUrl": "https://github.com/anthropics/claude-code",
+      "pricingUrl": "https://www.anthropic.com/pricing"
+    },
+    {
+      "id": "claude-code-opus55",
+      "name": "Claude Opus 5.5 (Heavy Agent)",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "previousGen": "Claude Opus 4.5",
+      "contextWindow": "1M",
+      "maxOutput": "128K",
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 4.0,
+        "cachedInputPer1M": 0.2,
+        "outputPer1M": 20.0
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 68,
+        "reasoningOverhead": 1.65,
+        "passAt1": 0.93,
+        "avgTurnsPerTask": 1.15
+      },
+      "vsPrevious": {
+        "pros": [
+          "长程 Agent 规划与复杂架构重构准确率行业领跑（Pass@1 ~93%），大幅减少人工接管",
+          "Cache Read 仅 $0.20/1M，配合 Fast Mode 可兼顾旗舰智商与响应速度"
+        ],
+        "cons": [
+          "输出单价 $20/1M（Fast Mode 约 $40/1M），不建议用于简单 CRUD 或高频摘要任务"
+        ]
+      },
+      "recommendedScenarios": ["疑难架构重构", "跨微服务根因定位", "核心算法与安全审计"],
+      "officialUrl": "https://github.com/anthropics/claude-code",
+      "pricingUrl": "https://www.anthropic.com/pricing"
+    },
+    {
+      "id": "codex-cli-gpt53",
+      "name": "OpenAI Codex CLI (GPT-5.3 Codex)",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "previousGen": "GPT-5.2 Codex / GPT-5",
+      "contextWindow": "400K",
+      "maxOutput": "128K",
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.75,
+        "cachedInputPer1M": 0.175,
+        "outputPer1M": 14.0
+      },
+      "metrics": {
+        "ttftMs": 980,
+        "tps": 96,
+        "reasoningOverhead": 1.7,
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
+      },
+      "vsPrevious": {
+        "pros": [
+          "上下文从 5.2 的 272K 扩展至 400K，长终端会话与多轮 IDE 工具链执行稳定性显著增强",
+          "原生沙箱隔离（macOS Seatbelt / Linux Landlock）+ 90% Prompt Cache 折扣（$0.175/1M）"
+        ],
+        "cons": [
+          "深度推理思考 Token 计入 $14/1M 输出计费，复杂任务思考倍率约 1.7x–2.5x"
+        ]
+      },
+      "recommendedScenarios": ["沙箱隔离自动化修复", "复杂状态机与算法实现", "CI/CD 非交互式编码"],
+      "officialUrl": "https://github.com/openai/codex",
+      "pricingUrl": "https://openai.com/api/pricing/"
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon / Gemini CLI",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
+      "contextWindow": "1M (2M 可选)",
+      "maxOutput": "65K",
       "pricing": {
         "currency": "USD",
         "inputPer1M": 3.0,
@@ -19,216 +127,207 @@
         "outputPer1M": 15.0
       },
       "metrics": {
-        "ttftMs": 850,
-        "tps": 78,
-        "reasoningOverhead": 1.35,
-        "passAt1": 0.86,
+        "ttftMs": 820,
+        "tps": 112,
+        "reasoningOverhead": 1.45,
+        "passAt1": 0.87,
         "avgTurnsPerTask": 1.4
       },
       "vsPrevious": {
         "pros": [
-          "多文件重构与工具链调用（Bash/Git/Test）一次通过率显著提升，减少返工轮次",
-          "Prompt Caching 缓存命中后输入成本直降 90%（$3.0 -> $0.30/1M），长仓上下文经济性极高",
-          "Subagent 并行委派与 Hook 门禁机制更成熟，适合自动化 CI/CD 与 SDD 流水线"
+          "Gemini 4 世代在端到端响应速度与多模态前端代码还原度上大幅超越 2.5/3.x 系列",
+          "配合 Gemini CLI（需付费 API Key）与 Antigravity CLI，全仓上下文吞吐体验极佳"
         ],
         "cons": [
-          "未命中缓存时连续多轮全仓扫描输入成本较高，需配合精确检索工具控制上下文",
-          "高复杂度架构推演时仍需切换 Opus 档位，输出单价高（$15/1M）"
+          "经典开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或切换 Antigravity CLI"
         ]
       },
-      "recommendedScenarios": ["大型存量仓多文件重构", "TDD 测试闭环自愈", "PR 静态与语义 Review"],
-      "officialUrl": "https://github.com/anthropics/claude-code",
-      "pricingUrl": "https://www.anthropic.com/pricing"
+      "recommendedScenarios": ["全仓架构级阅读与梳理", "前端设计稿/截图转代码", "多模态长上下文排查"],
+      "officialUrl": "https://github.com/google-gemini/gemini-cli",
+      "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing"
     },
     {
-      "id": "codex-cli-gpt5",
-      "name": "OpenAI Codex CLI (GPT-5 / o3-codex)",
-      "vendor": "OpenAI",
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen (日常主力高速档)",
+      "vendor": "Google",
       "region": "global",
       "category": "coding-agent",
       "categoryLabel": "产研编码工具",
-      "previousGen": "GPT-4o / o1-mini",
-      "contextWindow": "400K",
-      "maxOutput": "128K",
+      "previousGen": "Gemini 3.8 Flash / 2.5 Flash",
+      "contextWindow": "1M",
+      "maxOutput": "65K",
       "pricing": {
         "currency": "USD",
+        "inputPer1M": 1.5,
+        "cachedInputPer1M": 0.15,
+        "outputPer1M": 7.5
+      },
+      "metrics": {
+        "ttftMs": 450,
+        "tps": 165,
+        "reasoningOverhead": 1.25,
+        "passAt1": 0.83,
+        "avgTurnsPerTask": 1.55
+      },
+      "vsPrevious": {
+        "pros": [
+          "取代传统 Flash 命名成为日常高速主力档，TPS 高达 165 tok/s，兼顾推理质量与低延迟",
+          "单价仅为 Carbon 旗舰档（$4/$20）的 37.5%，适合高频开发与自动化工作流"
+        ],
+        "cons": [
+          "Thinking Tokens 仍按输出单价计费，超深推理场景建议路由至 Gemini 4 Carbon"
+        ]
+      },
+      "recommendedScenarios": ["高频日常编码与单测", "CI/CD PR 自动摘要", "高并发 RAG 与结构化抽取"],
+      "officialUrl": "https://ai.google.dev/gemini-api/docs/changelog",
+      "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek-V4 / V4.1 Pro & Flash",
+      "vendor": "深度求索 DeepSeek",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "previousGen": "DeepSeek-V3 / R1",
+      "contextWindow": "1M (稀疏注意力)",
+      "maxOutput": "64K",
+      "pricing": {
+        "currency": "CNY",
         "inputPer1M": 2.0,
-        "cachedInputPer1M": 0.5,
+        "cachedInputPer1M": 0.4,
         "outputPer1M": 8.0
       },
       "metrics": {
-        "ttftMs": 1100,
-        "tps": 92,
-        "reasoningOverhead": 1.8,
+        "ttftMs": 950,
+        "tps": 72,
+        "reasoningOverhead": 2.1,
+        "passAt1": 0.86,
+        "avgTurnsPerTask": 1.45
+      },
+      "vsPrevious": {
+        "pros": [
+          "升级至 1.6T MoE（约 49B 激活）+ 原生 1M 稀疏注意力上下文，KV-Cache 显存占用大幅降低",
+          "MIT 开源协议 + 极低 API 单价，逻辑推理与复杂后端编码能力逼近海外旗舰"
+        ],
+        "cons": [
+          "深度思考链输出占比约 2.1x，交互型强实时场景建议选用 V4.1 Flash 档位"
+        ]
+      },
+      "recommendedScenarios": ["复杂后端逻辑与 SQL 调优", "私有化 1M 长仓推理底座", "高性价比日常研发助手"],
+      "officialUrl": "https://github.com/deepseek-ai/DeepSeek-V3",
+      "pricingUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing"
+    },
+    {
+      "id": "qwen38-max",
+      "name": "Qwen3.8-Max / Qwen3.8-Flash-Next",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "previousGen": "Qwen3-235B / Qwen3.5",
+      "contextWindow": "256K (1M 长文本版)",
+      "maxOutput": "64K",
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 2.4,
+        "cachedInputPer1M": 0.5,
+        "outputPer1M": 9.6
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 102,
+        "reasoningOverhead": 1.7,
         "passAt1": 0.85,
         "avgTurnsPerTask": 1.5
       },
       "vsPrevious": {
         "pros": [
-          "原生沙箱隔离执行（macOS Seatbelt / Linux Landlock），安全边界清晰",
-          "推理深度与指令遵循稳定性大幅优于 GPT-4o，复杂算法与边界条件遗漏率低",
-          "支持 MCP Server 与非交互 exec 模式，易于嵌入后台自动化脚本"
+          "Qwen3.8 家族引入 n-gram / Flash-Next 加速层，吞吐与前端代码生成稳定性显著优于 Qwen3 初代",
+          "27B 稠密版保留 Apache 2.0 协议，适合单卡/工作站本地微调部署"
         ],
         "cons": [
-          "Reasoning 思考 Token 计入输出计费，疑难问题思考倍率可达 1.8x–3.0x",
-          "极简交互场景下 TTFT 略高于非推理轻量模型"
+          "旗舰 MoE 版开启深度思考后输出延迟略升，网关层需按场景动态开关 thinking"
         ]
       },
-      "recommendedScenarios": ["算法与复杂状态机实现", "沙箱隔离自动化修复", "跨模块接口设计"],
-      "officialUrl": "https://github.com/openai/codex",
-      "pricingUrl": "https://openai.com/api/pricing/"
-    },
-    {
-      "id": "gemini-cli-25pro",
-      "name": "Gemini CLI (Gemini 2.5 Pro)",
-      "vendor": "Google",
-      "region": "global",
-      "category": "coding-agent",
-      "categoryLabel": "产研编码工具",
-      "previousGen": "Gemini 1.5 Pro / 2.0 Flash",
-      "contextWindow": "1M (2M 可选)",
-      "maxOutput": "65K",
-      "pricing": {
-        "currency": "USD",
-        "inputPer1M": 1.25,
-        "cachedInputPer1M": 0.31,
-        "outputPer1M": 10.0
-      },
-      "metrics": {
-        "ttftMs": 950,
-        "tps": 105,
-        "reasoningOverhead": 1.5,
-        "passAt1": 0.82,
-        "avgTurnsPerTask": 1.6
-      },
-      "vsPrevious": {
-        "pros": [
-          "原生 1M 超长上下文，可直接吞入整仓源码、日志与文档而无需频繁切片",
-          "开源 CLI（google-gemini/gemini-cli）迭代极快，内置 Google Search 接地与 MCP 支持",
-          "前端 UI / 多模态（截图、设计稿、视频）理解与代码生成性价比突出"
-        ],
-        "cons": [
-          "超过 200K 上下文后单价阶梯翻倍，需注意上下文窗口管控",
-          "极长上下文下局部精细编辑（Exact Diff）偶尔出现行号漂移，建议配合小粒度补丁"
-        ]
-      },
-      "recommendedScenarios": ["全仓架构级阅读与梳理", "前端设计稿/截图转代码", "长日志跨链路排查"],
-      "officialUrl": "https://github.com/google-gemini/gemini-cli",
-      "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "id": "gemini-25-flash",
-      "name": "Gemini 2.5 Flash",
-      "vendor": "Google",
-      "region": "global",
-      "category": "coding-agent",
-      "categoryLabel": "产研编码工具",
-      "previousGen": "Gemini 2.0 Flash",
-      "contextWindow": "1M",
-      "maxOutput": "65K",
-      "pricing": {
-        "currency": "USD",
-        "inputPer1M": 0.15,
-        "cachedInputPer1M": 0.0375,
-        "outputPer1M": 0.60
-      },
-      "metrics": {
-        "ttftMs": 380,
-        "tps": 195,
-        "reasoningOverhead": 1.2,
-        "passAt1": 0.72,
-        "avgTurnsPerTask": 2.1
-      },
-      "vsPrevious": {
-        "pros": [
-          "新增可控 Thinking Budget（思考预算开关），在极低成本下兼顾轻量推理",
-          "高并发批处理与 CI 静态摘要任务单价仅为 Pro 的 1/10 左右，TPS 近 200"
-        ],
-        "cons": [
-          "复杂多文件重构一次通过率低于 Pro/Sonnet，多轮返工可能抵消单价优势"
-        ]
-      },
-      "recommendedScenarios": ["高并发代码摘要/PR 预筛", "日常轻量脚手架", "高频 RAG 检索重排"],
-      "officialUrl": "https://ai.google.dev/gemini-api/docs/changelog",
-      "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "id": "deepseek-r1-v3",
-      "name": "DeepSeek-R1 / V3-0324",
-      "vendor": "深度求索 DeepSeek",
-      "region": "domestic",
-      "category": "domestic-reasoning",
-      "categoryLabel": "国内 · 通用推理与对话",
-      "previousGen": "DeepSeek-V2.5 / R1 初代",
-      "contextWindow": "128K",
-      "maxOutput": "64K",
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 2.0,
-        "cachedInputPer1M": 0.5,
-        "outputPer1M": 8.0
-      },
-      "metrics": {
-        "ttftMs": 1200,
-        "tps": 55,
-        "reasoningOverhead": 2.6,
-        "passAt1": 0.81,
-        "avgTurnsPerTask": 1.7
-      },
-      "vsPrevious": {
-        "pros": [
-          "开源权重 + 极低 API 单价，复杂数学、逻辑与后端架构推演能力对齐海外第一梯队",
-          "支持硬盘/内存自动上下文缓存，命中缓存输入低至 ¥0.5/1M Tokens",
-          "V3-0324 版本显著增强前端页面美观度与 Function Calling 稳定性"
-        ],
-        "cons": [
-          "R1 深度思考链（<think>）较长，思考 Token 膨胀率约 2.6x，交互型业务需评估首字与总耗时",
-          "128K 上下文在超大型 Monorepo 全量吞吐场景下略显吃紧"
-        ]
-      },
-      "recommendedScenarios": ["复杂后端逻辑与 SQL 调优", "私有化部署推理底座", "高性价比日常研发助手"],
-      "officialUrl": "https://github.com/deepseek-ai/DeepSeek-R1",
-      "pricingUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing"
-    },
-    {
-      "id": "qwen3-235b",
-      "name": "Qwen3-235B-A22B / Qwen-Max",
-      "vendor": "阿里云 通义千问",
-      "region": "domestic",
-      "category": "domestic-reasoning",
-      "categoryLabel": "国内 · 通用推理与对话",
-      "previousGen": "Qwen2.5-72B / Qwen2.5-Max",
-      "contextWindow": "128K (1M 长文本版)",
-      "maxOutput": "32K",
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 2.4,
-        "cachedInputPer1M": 0.6,
-        "outputPer1M": 9.6
-      },
-      "metrics": {
-        "ttftMs": 720,
-        "tps": 85,
-        "reasoningOverhead": 1.9,
-        "passAt1": 0.80,
-        "avgTurnsPerTask": 1.7
-      },
-      "vsPrevious": {
-        "pros": [
-          "首创同一模型内「思考模式 / 非思考模式」无缝切换，按任务难度动态控制 Token 消耗",
-          "MoE 激活参数仅 22B，推理吞吐与延迟表现优于上一代 72B 稠密模型",
-          "中文语义理解、企业级 MCP/Agent 工具调用生态完善"
-        ],
-        "cons": [
-          "开启深度思考模式后输出耗时会明显上升，需在网关层按场景透传 enable_thinking 参数"
-        ]
-      },
-      "recommendedScenarios": ["企业级中文 Agent 编排", "混合难度研发问答网关", "私有化 MoE 部署"],
+      "recommendedScenarios": ["企业级中文 Agent 编排", "混合难度研发问答网关", "本地工作站私有化部署"],
       "officialUrl": "https://github.com/QwenLM/Qwen3",
       "pricingUrl": "https://help.aliyun.com/zh/model-studio/getting-started/models"
     },
     {
-      "id": "doubao-seed-thinking",
+      "id": "glm-53",
+      "name": "GLM-5 / GLM-5.3",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "previousGen": "GLM-Z1 / GLM-4-Plus",
+      "contextWindow": "256K",
+      "maxOutput": "32K",
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4.0,
+        "cachedInputPer1M": 1.0,
+        "outputPer1M": 12.0
+      },
+      "metrics": {
+        "ttftMs": 660,
+        "tps": 92,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
+      },
+      "vsPrevious": {
+        "pros": [
+          "GLM-5.3 在 SWE-bench 与多轮终端 Tool-Use 基准中表现优异，长程代码修改结构一致性强",
+          "结构化 JSON Schema 遵循度与中文政企合规场景适配度高"
+        ],
+        "cons": [
+          "旗舰版输出单价高于 DeepSeek-V4，日常轻量任务建议分流至 GLM-5 Flash"
+        ]
+      },
+      "recommendedScenarios": ["多文件 Agentic Coding", "终端自动化工具调用", "国内合规政企问答"],
+      "officialUrl": "https://github.com/zai-org/GLM-4",
+      "pricingUrl": "https://open.bigmodel.cn/pricing"
+    },
+    {
+      "id": "kimi-k3-pro",
+      "name": "Kimi K3 / K3.1 Pro",
+      "vendor": "月之暗面 Moonshot",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "previousGen": "Kimi-K2",
+      "contextWindow": "256K (1M 扩展)",
+      "maxOutput": "64K",
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4.0,
+        "cachedInputPer1M": 0.8,
+        "outputPer1M": 16.0
+      },
+      "metrics": {
+        "ttftMs": 740,
+        "tps": 78,
+        "reasoningOverhead": 1.4,
+        "passAt1": 0.86,
+        "avgTurnsPerTask": 1.45
+      },
+      "vsPrevious": {
+        "pros": [
+          "K3 世代进一步放大 MoE 参数规模与超长上下文综合召回率，Multi-Agent 协同执行更稳",
+          "工具调用准确率高且非思考模式输出冗余低"
+        ],
+        "cons": [
+          "私有化部署集群门槛极高，更适合直接调用官方 API"
+        ]
+      },
+      "recommendedScenarios": ["超长文档与跨仓分析", "多工具协同 Agent", "自动化研发脚本"],
+      "officialUrl": "https://github.com/MoonshotAI/Kimi-K2",
+      "pricingUrl": "https://platform.moonshot.cn/docs/pricing/chat"
+    },
+    {
+      "id": "doubao-seed-16",
       "name": "Doubao-Seed-1.6 (豆包主力大模型)",
       "vendor": "字节跳动 火山引擎",
       "region": "domestic",
@@ -244,19 +343,19 @@
         "outputPer1M": 8.0
       },
       "metrics": {
-        "ttftMs": 550,
-        "tps": 115,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.78,
-        "avgTurnsPerTask": 1.8
+        "ttftMs": 520,
+        "tps": 120,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.80,
+        "avgTurnsPerTask": 1.7
       },
       "vsPrevious": {
         "pros": [
-          "输入单价极具竞争力（¥0.8/1M），支持 256K 上下文与多模态原生理解",
+          "输入单价极具竞争力（¥0.8/1M），原生支持 256K 上下文与多模态理解",
           "火山方舟高并发吞吐与限流配额充足，适合大规模在线业务调用"
         ],
         "cons": [
-          "深度代码重构复杂边界场景下稳定性略逊于专精代码模型"
+          "超复杂多文件架构重构场景稳定性略逊于专精编码模型"
         ]
       },
       "recommendedScenarios": ["高并发业务 RAG 与客服", "多模态内容审校与摘要", "低成本批处理流水线"],
@@ -264,80 +363,8 @@
       "pricingUrl": "https://www.volcengine.com/docs/82379/1099320"
     },
     {
-      "id": "glm-z1-plus",
-      "name": "GLM-Z1 / GLM-4-Plus",
-      "vendor": "智谱 AI",
-      "region": "domestic",
-      "category": "domestic-reasoning",
-      "categoryLabel": "国内 · 通用推理与对话",
-      "previousGen": "GLM-4-0520",
-      "contextWindow": "128K",
-      "maxOutput": "16K",
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 5.0,
-        "cachedInputPer1M": 1.25,
-        "outputPer1M": 5.0
-      },
-      "metrics": {
-        "ttftMs": 680,
-        "tps": 90,
-        "reasoningOverhead": 1.8,
-        "passAt1": 0.77,
-        "avgTurnsPerTask": 1.9
-      },
-      "vsPrevious": {
-        "pros": [
-          "数理推理与长文逻辑一致性显著增强，GLM-Z1-Air 性价比极高",
-          "中文公文、结构化 JSON Schema 遵循度高"
-        ],
-        "cons": [
-          "旗舰版输出单价相对同级国产模型无明显价格优势，建议区分 Air/Plus 分层使用"
-        ]
-      },
-      "recommendedScenarios": ["结构化信息抽取", "国内合规政企问答", "轻量推理服务"],
-      "officialUrl": "https://github.com/zai-org/GLM-4",
-      "pricingUrl": "https://open.bigmodel.cn/pricing"
-    },
-    {
-      "id": "kimi-k2",
-      "name": "Kimi-K2 (MoE 1T Agentic)",
-      "vendor": "月之暗面 Moonshot",
-      "region": "domestic",
-      "category": "domestic-reasoning",
-      "categoryLabel": "国内 · 通用推理与对话",
-      "previousGen": "Moonshot-v1-128k",
-      "contextWindow": "128K (256K 扩展)",
-      "maxOutput": "32K",
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 4.0,
-        "cachedInputPer1M": 1.0,
-        "outputPer1M": 16.0
-      },
-      "metrics": {
-        "ttftMs": 780,
-        "tps": 72,
-        "reasoningOverhead": 1.3,
-        "passAt1": 0.82,
-        "avgTurnsPerTask": 1.6
-      },
-      "vsPrevious": {
-        "pros": [
-          "1T 总参数（32B 激活）开源 MoE 基座，专为工具调用与 Agentic 编码任务优化",
-          "非思考模式即可达到高水平代码与工具执行准确率，输出 Token 冗余低"
-        ],
-        "cons": [
-          "输出单价（¥16/1M）高于 DeepSeek/Qwen 同级开源模型"
-        ]
-      },
-      "recommendedScenarios": ["多工具协同 Agent", "自动化脚本与终端任务", "长文档深度分析"],
-      "officialUrl": "https://github.com/MoonshotAI/Kimi-K2",
-      "pricingUrl": "https://platform.moonshot.cn/docs/pricing/chat"
-    },
-    {
       "id": "qwen3-coder",
-      "name": "Qwen3-Coder / Qwen2.5-Coder-32B",
+      "name": "Qwen3-Coder (代码与 Agent 专用)",
       "vendor": "阿里云 通义千问",
       "region": "domestic",
       "category": "domestic-coding",
@@ -348,37 +375,37 @@
       "pricing": {
         "currency": "CNY",
         "inputPer1M": 4.0,
-        "cachedInputPer1M": 1.0,
+        "cachedInputPer1M": 0.8,
         "outputPer1M": 16.0
       },
       "metrics": {
-        "ttftMs": 620,
-        "tps": 98,
+        "ttftMs": 590,
+        "tps": 105,
         "reasoningOverhead": 1.25,
-        "passAt1": 0.83,
-        "avgTurnsPerTask": 1.55
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "vsPrevious": {
         "pros": [
-          "针对 Repo 级代码补全、FIM（Fill-in-the-Middle）与浏览器/终端 Agent 专项训练",
-          "兼容 Claude Code / OpenAI 接口协议，可作为国内产研团队低延迟平替底座"
+          "针对 Repo 级代码补全、FIM 与终端/浏览器 Agent 专项训练，兼容 Claude Code / OpenAI 接口协议",
+          "思考冗余低，日常 CRUD 与单测生成平均轮次少、响应快"
         ],
         "cons": [
-          "非代码类通识创意写作不如通用旗舰模型丰富"
+          "非代码类通识写作不如通用旗舰模型丰富"
         ]
       },
-      "recommendedScenarios": ["IDE 代码补全与局部重构", "国内环境 Claude Code/Cline 后端替换", "自动化单测生成"],
+      "recommendedScenarios": ["IDE 代码补全与局部重构", "国内环境 Claude Code/Cline 后端平替", "自动化单测生成"],
       "officialUrl": "https://github.com/QwenLM/Qwen3-Coder",
       "pricingUrl": "https://help.aliyun.com/zh/model-studio/getting-started/models"
     },
     {
       "id": "qwen25-vl-omni",
-      "name": "Qwen2.5-VL / Qwen-Omni",
+      "name": "Qwen3-VL / Qwen-Omni (视觉与全模态)",
       "vendor": "阿里云 通义千问",
       "region": "domestic",
       "category": "domestic-multimodal",
       "categoryLabel": "国内 · 多模态 (视觉/视频/语音)",
-      "previousGen": "Qwen2-VL",
+      "previousGen": "Qwen2.5-VL",
       "contextWindow": "128K",
       "maxOutput": "16K",
       "pricing": {
@@ -388,11 +415,11 @@
         "outputPer1M": 9.0
       },
       "metrics": {
-        "ttftMs": 690,
-        "tps": 80,
+        "ttftMs": 650,
+        "tps": 85,
         "reasoningOverhead": 1.15,
-        "passAt1": 0.79,
-        "avgTurnsPerTask": 1.6
+        "passAt1": 0.82,
+        "avgTurnsPerTask": 1.55
       },
       "vsPrevious": {
         "pros": [
@@ -404,12 +431,12 @@
         ]
       },
       "recommendedScenarios": ["UI 自动化测试与 GUI Agent", "票据/合同/截图结构化解析", "视频内容打标"],
-      "officialUrl": "https://github.com/QwenLM/Qwen2.5-VL",
+      "officialUrl": "https://github.com/QwenLM/Qwen3-VL",
       "pricingUrl": "https://help.aliyun.com/zh/model-studio/getting-started/models"
     },
     {
       "id": "seedance-wan-kling",
-      "name": "Seedance / Wan 2.1 / Kling 2.0 (视频多模态)",
+      "name": "Seedance / Wan 2.1 / Kling 2.0 (视频生成)",
       "vendor": "字节 / 阿里 / 快手",
       "region": "domestic",
       "category": "domestic-multimodal",

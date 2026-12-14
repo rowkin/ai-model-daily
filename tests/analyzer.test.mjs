@@ -2,11 +2,19 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   toBeijingDateString,
+  getIsoWeekInfo,
   extractHighlightsFromNotes,
   inferDomesticCategory,
   detectChangeType,
   parseRssItems
 } from '../scripts/analyzer.mjs';
+
+test('getIsoWeekInfo computes ISO week key and Monday-Sunday bounds', () => {
+  const info = getIsoWeekInfo('2026-12-14');
+  assert.equal(info.weekKey, '2026-W51');
+  assert.equal(info.weekStart, '2026-12-14');
+  assert.equal(info.weekEnd, '2026-12-20');
+});
 
 test('toBeijingDateString converts UTC ISO timestamp to Asia/Shanghai YYYY-MM-DD', () => {
   assert.equal(toBeijingDateString('2026-12-14T20:30:00Z'), '2026-12-15');

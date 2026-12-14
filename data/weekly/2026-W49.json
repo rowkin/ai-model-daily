@@ -1,0 +1,109 @@
+{
+  "weekKey": "2026-W49",
+  "label": "2026 第49周 (11-30 ~ 12-06)",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-06",
+  "updatedAt": "2026-12-14T08:06:50.889Z",
+  "items": [
+    {
+      "id": "hf-ByteDance-Seed-GenFirst",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T05:27:30.000Z",
+      "toolName": "GenFirst",
+      "vendor": "字节跳动 Seed",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "text-to-image",
+      "title": "GenFirst 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 GenFirst，下载量 0，标签：pytorch / diffusers / safetensors / diffusion。",
+      "highlights": [
+        "官方开源仓库：ByteDance-Seed/GenFirst",
+        "任务类型：text-to-image · 累计下载 0 · 点赞 8",
+        "核心特性标签：pytorch, diffusers, safetensors, diffusion"
+      ],
+      "previousGen": "Doubao-1.5-Pro",
+      "vsPrevious": {
+        "pros": [
+          "输入单价极具竞争力（¥0.8/1M），原生支持 256K 上下文与多模态理解",
+          "火山方舟高并发吞吐与限流配额充足，适合大规模在线业务调用"
+        ],
+        "cons": [
+          "超复杂多文件架构重构场景稳定性略逊于专精编码模型"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 520,
+        "tps": 120,
+        "reasoningOverhead": 1.6,
+        "passAt1": 0.8,
+        "avgTurnsPerTask": 1.7
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 0.8,
+        "cachedInputPer1M": 0.16,
+        "outputPer1M": 8
+      },
+      "contextWindow": "256K",
+      "tokenImpact": "参考同系 API 单价：¥0.8/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · ByteDance-Seed",
+      "sourceUrl": "https://huggingface.co/ByteDance-Seed/GenFirst",
+      "catalogModelId": "doubao-seed-16",
+      "verified": true
+    },
+    {
+      "id": "hf-moonshotai-Kimi-K3",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T13:24:46.000Z",
+      "toolName": "Kimi-K3",
+      "vendor": "月之暗面 Moonshot",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "Kimi-K3 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 368883，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
+      "highlights": [
+        "官方开源仓库：moonshotai/Kimi-K3",
+        "任务类型：image-text-to-text · 累计下载 368883 · 点赞 11943",
+        "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
+      ],
+      "previousGen": "Kimi-K2",
+      "vsPrevious": {
+        "pros": [
+          "K3 世代进一步放大 MoE 参数规模与超长上下文综合召回率，Multi-Agent 协同执行更稳",
+          "工具调用准确率高且非思考模式输出冗余低"
+        ],
+        "cons": [
+          "私有化部署集群门槛极高，更适合直接调用官方 API"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 740,
+        "tps": 78,
+        "reasoningOverhead": 1.4,
+        "passAt1": 0.86,
+        "avgTurnsPerTask": 1.45
+      },
+      "pricing": {
+        "currency": "CNY",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 0.8,
+        "outputPer1M": 16
+      },
+      "contextWindow": "256K (1M 扩展)",
+      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · moonshotai",
+      "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3",
+      "catalogModelId": "kimi-k3-pro",
+      "verified": true
+    }
+  ]
+}

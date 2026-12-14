@@ -13,8 +13,8 @@ export const GITHUB_RELEASE_SOURCES = [
     category: 'coding-agent',
     categoryLabel: '产研编码工具',
     spotlight: true,
-    previousGen: 'Codex CLI 早期版 / GPT-4o',
-    catalogModelId: 'codex-cli-gpt5'
+    previousGen: 'Codex CLI 早期版 / GPT-5.2 Codex',
+    catalogModelId: 'codex-cli-gpt53'
   },
   {
     id: 'google-gemini-cli',
@@ -25,8 +25,8 @@ export const GITHUB_RELEASE_SOURCES = [
     category: 'coding-agent',
     categoryLabel: '产研编码工具',
     spotlight: true,
-    previousGen: 'Gemini CLI 早期预览版',
-    catalogModelId: 'gemini-cli-25pro'
+    previousGen: 'Gemini 3.x CLI',
+    catalogModelId: 'gemini-4-neon'
   },
   {
     id: 'anthropic-claude-code',
@@ -37,8 +37,8 @@ export const GITHUB_RELEASE_SOURCES = [
     category: 'coding-agent',
     categoryLabel: '产研编码工具',
     spotlight: true,
-    previousGen: 'Claude Code 早期版本',
-    catalogModelId: 'claude-code-sonnet'
+    previousGen: 'Claude Code (Sonnet 4.5)',
+    catalogModelId: 'claude-code-sonnet55'
   },
   {
     id: 'qwen-agent',
@@ -73,8 +73,8 @@ export const GITHUB_RELEASE_SOURCES = [
     category: 'domestic-reasoning',
     categoryLabel: '国内 · 通用推理与对话',
     spotlight: false,
-    previousGen: 'DeepSeek-V2.5',
-    catalogModelId: 'deepseek-r1-v3'
+    previousGen: 'DeepSeek-V3 / R1',
+    catalogModelId: 'deepseek-v4-pro'
   }
 ];
 
@@ -119,7 +119,7 @@ export const HUGGINGFACE_ORG_SOURCES = [
     region: 'domestic',
     defaultCategory: 'domestic-reasoning',
     defaultCategoryLabel: '国内 · 通用推理与对话',
-    catalogModelId: 'deepseek-r1-v3'
+    catalogModelId: 'deepseek-v4-pro'
   },
   {
     id: 'hf-qwen',
@@ -128,7 +128,7 @@ export const HUGGINGFACE_ORG_SOURCES = [
     region: 'domestic',
     defaultCategory: 'domestic-reasoning',
     defaultCategoryLabel: '国内 · 通用推理与对话',
-    catalogModelId: 'qwen3-235b'
+    catalogModelId: 'qwen38-max'
   },
   {
     id: 'hf-zai',
@@ -137,7 +137,7 @@ export const HUGGINGFACE_ORG_SOURCES = [
     region: 'domestic',
     defaultCategory: 'domestic-reasoning',
     defaultCategoryLabel: '国内 · 通用推理与对话',
-    catalogModelId: 'glm-z1-plus'
+    catalogModelId: 'glm-53'
   },
   {
     id: 'hf-moonshot',
@@ -146,7 +146,7 @@ export const HUGGINGFACE_ORG_SOURCES = [
     region: 'domestic',
     defaultCategory: 'domestic-reasoning',
     defaultCategoryLabel: '国内 · 通用推理与对话',
-    catalogModelId: 'kimi-k2'
+    catalogModelId: 'kimi-k3-pro'
   },
   {
     id: 'hf-bytedance-seed',
@@ -155,6 +155,6 @@ export const HUGGINGFACE_ORG_SOURCES = [
     region: 'domestic',
     defaultCategory: 'domestic-reasoning',
     defaultCategoryLabel: '国内 · 通用推理与对话',
-    catalogModelId: 'doubao-seed-thinking'
+    catalogModelId: 'doubao-seed-16'
   }
 ];

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-20",
-  "updatedAt": "2026-12-14T07:44:45.448Z",
+  "updatedAt": "2026-12-14T08:06:50.867Z",
   "items": [
     {
       "id": "hf-Qwen-Qwen2-VL-2B-Instruct",
@@ -21,36 +21,35 @@
         "任务类型：image-text-to-text · 累计下载 896378 · 点赞 529",
         "核心特性标签：transformers, safetensors, qwen2_vl, image-text-to-text"
       ],
-      "previousGen": "Qwen2.5-72B / Qwen2.5-Max",
+      "previousGen": "Qwen3-235B / Qwen3.5",
       "vsPrevious": {
         "pros": [
-          "首创同一模型内「思考模式 / 非思考模式」无缝切换，按任务难度动态控制 Token 消耗",
-          "MoE 激活参数仅 22B，推理吞吐与延迟表现优于上一代 72B 稠密模型",
-          "中文语义理解、企业级 MCP/Agent 工具调用生态完善"
+          "Qwen3.8 家族引入 n-gram / Flash-Next 加速层，吞吐与前端代码生成稳定性显著优于 Qwen3 初代",
+          "27B 稠密版保留 Apache 2.0 协议，适合单卡/工作站本地微调部署"
         ],
         "cons": [
-          "开启深度思考模式后输出耗时会明显上升，需在网关层按场景透传 enable_thinking 参数"
+          "旗舰 MoE 版开启深度思考后输出延迟略升，网关层需按场景动态开关 thinking"
         ]
       },
       "metrics": {
-        "ttftMs": 720,
-        "tps": 85,
-        "reasoningOverhead": 1.9,
-        "passAt1": 0.8,
-        "avgTurnsPerTask": 1.7
+        "ttftMs": 620,
+        "tps": 102,
+        "reasoningOverhead": 1.7,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "pricing": {
         "currency": "CNY",
         "inputPer1M": 2.4,
-        "cachedInputPer1M": 0.6,
+        "cachedInputPer1M": 0.5,
         "outputPer1M": 9.6
       },
-      "contextWindow": "128K (1M 长文本版)",
+      "contextWindow": "256K (1M 长文本版)",
       "tokenImpact": "参考同系 API 单价：¥2.4/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · Qwen",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct",
-      "catalogModelId": "qwen3-235b",
+      "catalogModelId": "qwen38-max",
       "verified": true
     },
     {
@@ -72,36 +71,35 @@
         "任务类型：image-text-to-text · 累计下载 1593521 · 点赞 2350",
         "核心特性标签：transformers, safetensors, qwen3_5, image-text-to-text"
       ],
-      "previousGen": "Qwen2.5-72B / Qwen2.5-Max",
+      "previousGen": "Qwen3-235B / Qwen3.5",
       "vsPrevious": {
         "pros": [
-          "首创同一模型内「思考模式 / 非思考模式」无缝切换，按任务难度动态控制 Token 消耗",
-          "MoE 激活参数仅 22B，推理吞吐与延迟表现优于上一代 72B 稠密模型",
-          "中文语义理解、企业级 MCP/Agent 工具调用生态完善"
+          "Qwen3.8 家族引入 n-gram / Flash-Next 加速层，吞吐与前端代码生成稳定性显著优于 Qwen3 初代",
+          "27B 稠密版保留 Apache 2.0 协议，适合单卡/工作站本地微调部署"
         ],
         "cons": [
-          "开启深度思考模式后输出耗时会明显上升，需在网关层按场景透传 enable_thinking 参数"
+          "旗舰 MoE 版开启深度思考后输出延迟略升，网关层需按场景动态开关 thinking"
         ]
       },
       "metrics": {
-        "ttftMs": 720,
-        "tps": 85,
-        "reasoningOverhead": 1.9,
-        "passAt1": 0.8,
-        "avgTurnsPerTask": 1.7
+        "ttftMs": 620,
+        "tps": 102,
+        "reasoningOverhead": 1.7,
+        "passAt1": 0.85,
+        "avgTurnsPerTask": 1.5
       },
       "pricing": {
         "currency": "CNY",
         "inputPer1M": 2.4,
-        "cachedInputPer1M": 0.6,
+        "cachedInputPer1M": 0.5,
         "outputPer1M": 9.6
       },
-      "contextWindow": "128K (1M 长文本版)",
+      "contextWindow": "256K (1M 长文本版)",
       "tokenImpact": "参考同系 API 单价：¥2.4/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · Qwen",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen3.6-27B",
-      "catalogModelId": "qwen3-235b",
+      "catalogModelId": "qwen38-max",
       "verified": true
     },
     {
@@ -123,35 +121,35 @@
         "任务类型：image-text-to-text · 累计下载 260765 · 点赞 2580",
         "核心特性标签：transformers, safetensors, kimi_k25, feature-extraction"
       ],
-      "previousGen": "Moonshot-v1-128k",
+      "previousGen": "Kimi-K2",
       "vsPrevious": {
         "pros": [
-          "1T 总参数（32B 激活）开源 MoE 基座，专为工具调用与 Agentic 编码任务优化",
-          "非思考模式即可达到高水平代码与工具执行准确率，输出 Token 冗余低"
+          "K3 世代进一步放大 MoE 参数规模与超长上下文综合召回率，Multi-Agent 协同执行更稳",
+          "工具调用准确率高且非思考模式输出冗余低"
         ],
         "cons": [
-          "输出单价（¥16/1M）高于 DeepSeek/Qwen 同级开源模型"
+          "私有化部署集群门槛极高，更适合直接调用官方 API"
         ]
       },
       "metrics": {
-        "ttftMs": 780,
-        "tps": 72,
-        "reasoningOverhead": 1.3,
-        "passAt1": 0.82,
-        "avgTurnsPerTask": 1.6
+        "ttftMs": 740,
+        "tps": 78,
+        "reasoningOverhead": 1.4,
+        "passAt1": 0.86,
+        "avgTurnsPerTask": 1.45
       },
       "pricing": {
         "currency": "CNY",
         "inputPer1M": 4,
-        "cachedInputPer1M": 1,
+        "cachedInputPer1M": 0.8,
         "outputPer1M": 16
       },
-      "contextWindow": "128K (256K 扩展)",
+      "contextWindow": "256K (1M 扩展)",
       "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · moonshotai",
       "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K2.5",
-      "catalogModelId": "kimi-k2",
+      "catalogModelId": "kimi-k3-pro",
       "verified": true
     }
   ]
