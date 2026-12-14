@@ -1,12 +1,12 @@
 {
-  "lastCrawlAt": "2026-12-14T11:49:15.323Z",
+  "lastCrawlAt": "2026-12-14T12:04:31.709Z",
   "latestDate": "2026-12-14",
   "latestWeek": "2026-W51",
   "latestMonth": "2026-12",
-  "totalDays": 38,
-  "totalWeeks": 17,
-  "totalMonths": 8,
-  "totalItems": 71,
+  "totalDays": 55,
+  "totalWeeks": 24,
+  "totalMonths": 13,
+  "totalItems": 104,
   "dates": [
     {
       "date": "2026-12-14",
@@ -37,7 +37,7 @@
     {
       "date": "2026-12-11",
       "count": 6,
-      "spotlightCount": 4,
+      "spotlightCount": 5,
       "categories": [
         "coding-agent",
         "global-foundation"
@@ -46,7 +46,7 @@
     {
       "date": "2026-12-10",
       "count": 4,
-      "spotlightCount": 3,
+      "spotlightCount": 2,
       "categories": [
         "coding-agent",
         "global-foundation"
@@ -54,44 +54,57 @@
     },
     {
       "date": "2026-12-09",
-      "count": 3,
-      "spotlightCount": 3,
+      "count": 5,
+      "spotlightCount": 5,
       "categories": [
-        "global-foundation",
-        "coding-agent"
+        "coding-agent",
+        "global-foundation"
       ]
     },
     {
       "date": "2026-12-08",
-      "count": 3,
-      "spotlightCount": 1,
+      "count": 5,
+      "spotlightCount": 2,
       "categories": [
+        "global-foundation",
         "coding-agent",
         "domestic-reasoning"
       ]
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "count": 1,
       "spotlightCount": 0,
       "categories": [
+        "global-foundation"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "count": 4,
+      "spotlightCount": 2,
+      "categories": [
+        "global-foundation",
+        "coding-agent",
         "domestic-reasoning"
       ]
     },
     {
       "date": "2026-12-03",
-      "count": 1,
-      "spotlightCount": 0,
+      "count": 3,
+      "spotlightCount": 1,
       "categories": [
+        "global-foundation",
         "domestic-reasoning"
       ]
     },
     {
       "date": "2026-12-02",
-      "count": 2,
+      "count": 3,
       "spotlightCount": 0,
       "categories": [
-        "domestic-reasoning"
+        "domestic-reasoning",
+        "global-foundation"
       ]
     },
     {
@@ -112,17 +125,19 @@
     },
     {
       "date": "2026-11-25",
-      "count": 1,
-      "spotlightCount": 0,
+      "count": 2,
+      "spotlightCount": 1,
       "categories": [
+        "coding-agent",
         "domestic-reasoning"
       ]
     },
     {
       "date": "2026-11-24",
-      "count": 1,
-      "spotlightCount": 0,
+      "count": 2,
+      "spotlightCount": 1,
       "categories": [
+        "coding-agent",
         "domestic-reasoning"
       ]
     },
@@ -137,8 +152,8 @@
     },
     {
       "date": "2026-11-18",
-      "count": 5,
-      "spotlightCount": 5,
+      "count": 6,
+      "spotlightCount": 6,
       "categories": [
         "coding-agent"
       ]
@@ -160,6 +175,14 @@
       ]
     },
     {
+      "date": "2026-11-12",
+      "count": 1,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent"
+      ]
+    },
+    {
       "date": "2026-11-11",
       "count": 1,
       "spotlightCount": 1,
@@ -169,8 +192,8 @@
     },
     {
       "date": "2026-11-10",
-      "count": 2,
-      "spotlightCount": 1,
+      "count": 3,
+      "spotlightCount": 2,
       "categories": [
         "coding-agent",
         "domestic-reasoning"
@@ -178,6 +201,14 @@
     },
     {
       "date": "2026-11-09",
+      "count": 2,
+      "spotlightCount": 2,
+      "categories": [
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-11-07",
       "count": 1,
       "spotlightCount": 1,
       "categories": [
@@ -201,11 +232,27 @@
       ]
     },
     {
+      "date": "2026-11-03",
+      "count": 1,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent"
+      ]
+    },
+    {
       "date": "2026-11-02",
       "count": 1,
       "spotlightCount": 0,
       "categories": [
         "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "count": 1,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent"
       ]
     },
     {
@@ -218,6 +265,14 @@
     },
     {
       "date": "2026-10-27",
+      "count": 1,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-10-26",
       "count": 1,
       "spotlightCount": 1,
       "categories": [
@@ -273,7 +328,71 @@
       ]
     },
     {
+      "date": "2025-09-23",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-08-19",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-08-04",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-07-27",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-07-24",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-07-22",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
       "date": "2025-06-27",
+      "count": 2,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-06-26",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-06-05",
       "count": 1,
       "spotlightCount": 0,
       "categories": [
@@ -319,6 +438,30 @@
       "categories": [
         "domestic-coding"
       ]
+    },
+    {
+      "date": "2025-04-29",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-03-28",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
+    },
+    {
+      "date": "2025-03-27",
+      "count": 1,
+      "spotlightCount": 0,
+      "categories": [
+        "domestic-reasoning"
+      ]
     }
   ],
   "weekly": [
@@ -335,56 +478,56 @@
       "label": "2026 第50周 (12-07 ~ 12-13)",
       "weekStart": "2026-12-07",
       "weekEnd": "2026-12-13",
-      "count": 24,
-      "spotlightCount": 18
+      "count": 28,
+      "spotlightCount": 21
     },
     {
       "weekKey": "2026-W49",
       "label": "2026 第49周 (11-30 ~ 12-06)",
       "weekStart": "2026-11-30",
       "weekEnd": "2026-12-06",
-      "count": 6,
-      "spotlightCount": 0
+      "count": 13,
+      "spotlightCount": 3
     },
     {
       "weekKey": "2026-W48",
       "label": "2026 第48周 (11-23 ~ 11-29)",
       "weekStart": "2026-11-23",
       "weekEnd": "2026-11-29",
-      "count": 2,
-      "spotlightCount": 0
+      "count": 4,
+      "spotlightCount": 2
     },
     {
       "weekKey": "2026-W47",
       "label": "2026 第47周 (11-16 ~ 11-22)",
       "weekStart": "2026-11-16",
       "weekEnd": "2026-11-22",
-      "count": 9,
-      "spotlightCount": 5
+      "count": 10,
+      "spotlightCount": 6
     },
     {
       "weekKey": "2026-W46",
       "label": "2026 第46周 (11-09 ~ 11-15)",
       "weekStart": "2026-11-09",
       "weekEnd": "2026-11-15",
-      "count": 5,
-      "spotlightCount": 4
+      "count": 8,
+      "spotlightCount": 7
     },
     {
       "weekKey": "2026-W45",
       "label": "2026 第45周 (11-02 ~ 11-08)",
       "weekStart": "2026-11-02",
       "weekEnd": "2026-11-08",
-      "count": 3,
-      "spotlightCount": 2
+      "count": 5,
+      "spotlightCount": 4
     },
     {
       "weekKey": "2026-W44",
       "label": "2026 第44周 (10-26 ~ 11-01)",
       "weekStart": "2026-10-26",
       "weekEnd": "2026-11-01",
-      "count": 4,
-      "spotlightCount": 4
+      "count": 6,
+      "spotlightCount": 6
     },
     {
       "weekKey": "2026-W42",
@@ -419,10 +562,50 @@
       "spotlightCount": 0
     },
     {
+      "weekKey": "2025-W39",
+      "label": "2025 第39周 (09-22 ~ 09-28)",
+      "weekStart": "2025-09-22",
+      "weekEnd": "2025-09-28",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "weekKey": "2025-W34",
+      "label": "2025 第34周 (08-18 ~ 08-24)",
+      "weekStart": "2025-08-18",
+      "weekEnd": "2025-08-24",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "weekKey": "2025-W32",
+      "label": "2025 第32周 (08-04 ~ 08-10)",
+      "weekStart": "2025-08-04",
+      "weekEnd": "2025-08-10",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "weekKey": "2025-W30",
+      "label": "2025 第30周 (07-21 ~ 07-27)",
+      "weekStart": "2025-07-21",
+      "weekEnd": "2025-07-27",
+      "count": 3,
+      "spotlightCount": 0
+    },
+    {
       "weekKey": "2025-W26",
       "label": "2025 第26周 (06-23 ~ 06-29)",
       "weekStart": "2025-06-23",
       "weekEnd": "2025-06-29",
+      "count": 3,
+      "spotlightCount": 0
+    },
+    {
+      "weekKey": "2025-W23",
+      "label": "2025 第23周 (06-02 ~ 06-08)",
+      "weekStart": "2025-06-02",
+      "weekEnd": "2025-06-08",
       "count": 1,
       "spotlightCount": 0
     },
@@ -457,26 +640,42 @@
       "weekEnd": "2025-05-11",
       "count": 1,
       "spotlightCount": 0
+    },
+    {
+      "weekKey": "2025-W18",
+      "label": "2025 第18周 (04-28 ~ 05-04)",
+      "weekStart": "2025-04-28",
+      "weekEnd": "2025-05-04",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "weekKey": "2025-W13",
+      "label": "2025 第13周 (03-24 ~ 03-30)",
+      "weekStart": "2025-03-24",
+      "weekEnd": "2025-03-30",
+      "count": 2,
+      "spotlightCount": 0
     }
   ],
   "monthly": [
     {
       "monthKey": "2026-12",
       "label": "2026年12月",
-      "count": 33,
-      "spotlightCount": 19
+      "count": 44,
+      "spotlightCount": 25
     },
     {
       "monthKey": "2026-11",
       "label": "2026年11月",
-      "count": 20,
-      "spotlightCount": 11
+      "count": 28,
+      "spotlightCount": 19
     },
     {
       "monthKey": "2026-10",
       "label": "2026年10月",
-      "count": 9,
-      "spotlightCount": 4
+      "count": 11,
+      "spotlightCount": 6
     },
     {
       "monthKey": "2026-09",
@@ -497,9 +696,27 @@
       "spotlightCount": 0
     },
     {
+      "monthKey": "2025-09",
+      "label": "2025年09月",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-08",
+      "label": "2025年08月",
+      "count": 2,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-07",
+      "label": "2025年07月",
+      "count": 3,
+      "spotlightCount": 0
+    },
+    {
       "monthKey": "2025-06",
       "label": "2025年06月",
-      "count": 1,
+      "count": 4,
       "spotlightCount": 0
     },
     {
@@ -507,9 +724,29 @@
       "label": "2025年05月",
       "count": 5,
       "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-04",
+      "label": "2025年04月",
+      "count": 1,
+      "spotlightCount": 0
+    },
+    {
+      "monthKey": "2025-03",
+      "label": "2025年03月",
+      "count": 2,
+      "spotlightCount": 0
     }
   ],
   "sourceHealth": [
+    {
+      "id": "antigravity-blog-rss",
+      "label": "Antigravity Official Blog",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 12,
+      "url": "https://antigravity.google/blog/rss.xml"
+    },
     {
       "id": "openrouter-models",
       "label": "OpenRouter Live Model Registry (GPT-6 / Gemini 4 / Claude 5.5 / 国产最新)",
@@ -517,14 +754,6 @@
       "status": "ok",
       "itemCount": 24,
       "url": "https://openrouter.ai/models"
-    },
-    {
-      "id": "openai-news-rss",
-      "label": "OpenAI Official News",
-      "type": "Official RSS",
-      "status": "ok",
-      "itemCount": 5,
-      "url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "hf-deepseek",
@@ -543,6 +772,14 @@
       "url": "https://huggingface.co/Qwen"
     },
     {
+      "id": "openai-news-rss",
+      "label": "OpenAI Official News",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 12,
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
       "id": "hf-zai",
       "label": "HuggingFace (zai-org)",
       "type": "HuggingFace Official Org",
@@ -559,22 +796,6 @@
       "url": "https://huggingface.co/moonshotai"
     },
     {
-      "id": "hf-bytedance-seed",
-      "label": "HuggingFace (ByteDance-Seed)",
-      "type": "HuggingFace Official Org",
-      "status": "ok",
-      "itemCount": 4,
-      "url": "https://huggingface.co/ByteDance-Seed"
-    },
-    {
-      "id": "google-ai-rss",
-      "label": "Google AI Official Blog",
-      "type": "Official RSS",
-      "status": "ok",
-      "itemCount": 5,
-      "url": "https://blog.google/technology/ai/rss/"
-    },
-    {
       "id": "openai-codex",
       "label": "OpenAI Codex CLI (openai/codex)",
       "type": "GitHub Releases",
@@ -583,12 +804,28 @@
       "url": "https://github.com/openai/codex/releases"
     },
     {
+      "id": "hf-bytedance-seed",
+      "label": "HuggingFace (ByteDance-Seed)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/ByteDance-Seed"
+    },
+    {
       "id": "google-gemini-cli",
       "label": "Google Gemini CLI (google-gemini/gemini-cli)",
       "type": "GitHub Releases",
       "status": "ok",
       "itemCount": 5,
       "url": "https://github.com/google-gemini/gemini-cli/releases"
+    },
+    {
+      "id": "google-ai-rss",
+      "label": "Google AI Official Blog",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 12,
+      "url": "https://blog.google/technology/ai/rss/"
     },
     {
       "id": "anthropic-claude-code",
@@ -607,6 +844,14 @@
       "url": "https://github.com/QwenLM/Qwen-Agent/releases"
     },
     {
+      "id": "qwen-blog-rss",
+      "label": "Qwen Official Blog",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 12,
+      "url": "https://qwenlm.github.io/blog/index.xml"
+    },
+    {
       "id": "qwen3-coder-repo",
       "label": "Qwen3-Coder (QwenLM/Qwen3-Coder)",
       "type": "GitHub Releases",
@@ -621,15 +866,6 @@
       "status": "ok",
       "itemCount": 1,
       "url": "https://github.com/deepseek-ai/DeepSeek-V3/releases"
-    },
-    {
-      "id": "qwen-blog-rss",
-      "label": "Qwen Official Blog",
-      "type": "Official RSS",
-      "status": "error",
-      "error": "fetch failed",
-      "itemCount": 0,
-      "url": "https://qwenlm.github.io/blog/index.xml"
     }
   ]
 }

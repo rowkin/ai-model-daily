@@ -80,6 +80,17 @@ export const GITHUB_RELEASE_SOURCES = [
 
 export const OFFICIAL_RSS_SOURCES = [
   {
+    id: 'antigravity-blog-rss',
+    url: 'https://antigravity.google/blog/rss.xml',
+    sourceName: 'Antigravity Official Blog',
+    vendor: 'Google Antigravity',
+    region: 'global',
+    category: 'coding-agent',
+    categoryLabel: '产研编码工具',
+    ideTag: 'antigravity',
+    keywords: ['gemini', 'antigravity', 'claude', 'agent', 'mcp', 'ide', 'code', 'teamwork', 'nano']
+  },
+  {
     id: 'openai-news-rss',
     url: 'https://openai.com/news/rss.xml',
     sourceName: 'OpenAI Official News',
@@ -87,7 +98,8 @@ export const OFFICIAL_RSS_SOURCES = [
     region: 'global',
     category: 'global-foundation',
     categoryLabel: '海外基座模型',
-    keywords: ['gpt', 'codex', 'o3', 'o4', 'api', 'model', 'reasoning', 'realtime', 'sora']
+    ideTag: 'chatgpt-codex',
+    keywords: ['gpt', 'codex', 'chatgpt', 'o3', 'o4', 'api', 'model', 'reasoning', 'realtime', 'sora']
   },
   {
     id: 'google-ai-rss',

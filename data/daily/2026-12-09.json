@@ -1,35 +1,7 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-14T11:49:15.207Z",
+  "updatedAt": "2026-12-14T12:04:31.641Z",
   "items": [
-    {
-      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
-      "date": "2026-12-09",
-      "publishedAt": "Wed, 09 Dec 2026 09:00:00 GMT",
-      "toolName": "OpenAI",
-      "vendor": "OpenAI",
-      "region": "global",
-      "category": "global-foundation",
-      "categoryLabel": "海外基座模型",
-      "spotlight": true,
-      "version": "Official Post",
-      "title": "How much water and electricity does AI use?",
-      "changeType": "feature",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "highlights": [
-        "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-      ],
-      "previousGen": "上一代官方版本",
-      "vsPrevious": null,
-      "metrics": null,
-      "pricing": null,
-      "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
-      "sourceType": "official_blog",
-      "sourceName": "OpenAI Official News",
-      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "verified": true
-    },
     {
       "id": "gh-anthropic-claude-code-v2-1-340",
       "date": "2026-12-09",
@@ -83,6 +55,35 @@
       "verified": true
     },
     {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-09",
+      "publishedAt": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "changeType": "patch",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "highlights": [
+        "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+      "verified": true
+    },
+    {
       "id": "or-google-gemini-nano-banana-3",
       "date": "2026-12-09",
       "publishedAt": "2026-12-08T17:02:46.000Z",
@@ -113,6 +114,64 @@
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3",
+      "verified": true
+    },
+    {
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-12-09",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "Nano Banana 3 in Google Antigravity",
+      "changeType": "patch",
+      "summary": "Starting today, Nano Banana 3 is rolling out in Google Antigravity.",
+      "highlights": [
+        "Starting today, Nano Banana 3 is rolling out in Google Antigravity."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/nano-banana-3",
+      "verified": true
+    },
+    {
+      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
+      "date": "2026-12-09",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "toolName": "Google",
+      "vendor": "Google",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": null,
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "changeType": "patch",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\"&gt;Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "highlights": [
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\"&gt;Review your 2026 results with Ask Advi"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Google AI Official Blog",
+      "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "verified": true
     }
   ]

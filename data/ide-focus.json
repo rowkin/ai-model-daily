@@ -1,0 +1,741 @@
+{
+  "updatedAt": "2026-12-14T12:04:31.709Z",
+  "antigravity": {
+    "title": "Google Antigravity IDE",
+    "blogUrl": "https://antigravity.google/blog/",
+    "defaultModels": [
+      {
+        "name": "Gemini 4 Neon",
+        "role": "Orchestrator 默认 · 速度与质量均衡",
+        "pricing": "$3.00 / $15.00 per 1M",
+        "catalogId": "gemini-4-neon"
+      },
+      {
+        "name": "Gemini 4 Carbon",
+        "role": "复杂推理旗舰 · 架构与疑难排查",
+        "pricing": "$4.00 / $20.00 per 1M",
+        "catalogId": "gemini-4-carbon"
+      },
+      {
+        "name": "Gemini 4 Hydrogen",
+        "role": "日常高速主力 · 低延迟高并发",
+        "pricing": "$1.50 / $7.50 per 1M",
+        "catalogId": "gemini-4-hydrogen"
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "role": "长程 Heavy Agent · 复杂重构",
+        "pricing": "$4.00 / $20.00 per 1M",
+        "catalogId": "claude-code-opus55"
+      },
+      {
+        "name": "Claude Sonnet 5.5",
+        "role": "日常主力重构 · TDD 闭环",
+        "pricing": "$2.00 / $10.00 per 1M",
+        "catalogId": "claude-code-sonnet55"
+      }
+    ],
+    "updates": [
+      {
+        "id": "or-google-gemini-nano-banana-3",
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-08T17:02:46.000Z",
+        "toolName": "Google: Nano Banana 3",
+        "vendor": "Google",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "131K Context",
+        "title": "Google: Nano Banana 3 上线发布",
+        "changeType": "major",
+        "summary": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional t",
+        "highlights": [
+          "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional t"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 1.5,
+          "cachedInputPer1M": 0,
+          "outputPer1M": 7.5
+        },
+        "contextWindow": "131K",
+        "tokenImpact": "实时 API 单价：输入 $1.5/1M · 输出 $7.5/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3",
+        "verified": true
+      },
+      {
+        "id": "or-google-gemini-4-neon",
+        "date": "2026-11-18",
+        "publishedAt": "2026-11-18T13:02:57.000Z",
+        "toolName": "Google: Gemini 4 Neon",
+        "vendor": "Google",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "Google: Gemini 4 Neon 上线发布",
+        "changeType": "major",
+        "summary": "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web...",
+        "highlights": [
+          "Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic work. It is suited for repository and terminal coding, web..."
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 3,
+          "cachedInputPer1M": 0.15,
+          "outputPer1M": 15
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $3/1M · 缓存 $0.15/1M · 输出 $15/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/google/gemini-4-neon",
+        "verified": true
+      },
+      {
+        "id": "or-google-gemini-4-hydrogen",
+        "date": "2026-11-13",
+        "publishedAt": "2026-11-12T18:01:00.000Z",
+        "toolName": "Google: Gemini 4 Hydrogen",
+        "vendor": "Google",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "Google: Gemini 4 Hydrogen 上线发布",
+        "changeType": "major",
+        "summary": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower co",
+        "highlights": [
+          "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower co"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 1.5,
+          "cachedInputPer1M": 0.075,
+          "outputPer1M": 7.5
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $1.5/1M · 缓存 $0.075/1M · 输出 $7.5/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/google/gemini-4-hydrogen",
+        "verified": true
+      },
+      {
+        "id": "or-google-gemini-4-carbon",
+        "date": "2026-11-11",
+        "publishedAt": "2026-11-10T16:07:51.000Z",
+        "toolName": "Google: Gemini 4 Carbon",
+        "vendor": "Google",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "Google: Gemini 4 Carbon 上线发布",
+        "changeType": "major",
+        "summary": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
+        "highlights": [
+          "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode..."
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 4,
+          "cachedInputPer1M": 0.2,
+          "outputPer1M": 20
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $4/1M · 缓存 $0.2/1M · 输出 $20/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/google/gemini-4-carbon",
+        "verified": true
+      },
+      {
+        "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+        "date": "2026-10-26",
+        "publishedAt": "Mon, 26 Oct 2026 08:00:00 GMT",
+        "toolName": "Google Antigravity",
+        "vendor": "Google Antigravity",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "ideTag": "antigravity",
+        "spotlight": true,
+        "version": "Antigravity Blog",
+        "title": "How Gemini 4 Argon upleveled agents on Antigravity: Trillion-edge graphs and custom TPU kernels",
+        "changeType": "patch",
+        "summary": "Recently, we introduced Gemini 4 Argon in Google Antigravity, showing how Argon’s 1-million-token context window, tunable reasoning, and native sub-agent…",
+        "highlights": [
+          "Recently, we introduced Gemini 4 Argon in Google Antigravity, showing how Argon’s 1-million-token context window, tunable reasoning, and native sub-agent…"
+        ],
+        "previousGen": "上一代官方版本",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": null,
+        "contextWindow": null,
+        "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+        "sourceType": "official_blog",
+        "sourceName": "Antigravity Official Blog",
+        "sourceUrl": "https://antigravity.google/blog/gemini-4-argon-trillion-edge-graphs-and-tpu-kernels",
+        "verified": true
+      }
+    ]
+  },
+  "chatgptCodex": {
+    "title": "ChatGPT / OpenAI Codex",
+    "blogUrl": "https://openai.com/news/",
+    "defaultModels": [
+      {
+        "name": "GPT-6.3 Astra",
+        "role": "Codex 默认旗舰 · 1.05M 上下文",
+        "pricing": "$8.00 / $40.00 per 1M",
+        "catalogId": "gpt-63-astra"
+      },
+      {
+        "name": "GPT-6.2 Astra / Pro",
+        "role": "重度推理与跨仓修复",
+        "pricing": "$8.00 / $40.00 per 1M",
+        "catalogId": "gpt-63-astra"
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "role": "高性价比日常编码主力",
+        "pricing": "$2.00 / $10.00 per 1M",
+        "catalogId": "gpt-62-sol"
+      },
+      {
+        "name": "GPT-6.1 Terra / Sol / Luna",
+        "role": "轻量快速补全与日常问答",
+        "pricing": "OpenAI 推荐模型集",
+        "catalogId": "gpt-62-sol"
+      }
+    ],
+    "updates": [
+      {
+        "id": "gh-openai-codex-rust-v0-177-4",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T21:59:07Z",
+        "toolName": "OpenAI Codex CLI",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "rust-v0.177.4",
+        "title": "OpenAI Codex CLI rust-v0.177.4 (0.177.4)",
+        "changeType": "patch",
+        "summary": "OpenAI Codex CLI 发布 rust-v0.177.4 官方版本更新。",
+        "highlights": [
+          "发布官方版本 rust-v0.177.4，详见 GitHub Release 说明。"
+        ],
+        "rawExcerpt": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4\n\n\n\n",
+        "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+        "vsPrevious": {
+          "pros": [
+            "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+            "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+          ],
+          "cons": [
+            "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+          ]
+        },
+        "metrics": {
+          "ttftMs": 1050,
+          "tps": 88,
+          "reasoningOverhead": 1.75,
+          "passAt1": 0.94,
+          "avgTurnsPerTask": 1.15
+        },
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+        "sourceType": "github_release",
+        "sourceName": "GitHub · openai/codex",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+        "catalogModelId": "gpt-63-astra",
+        "verified": true
+      },
+      {
+        "id": "gh-openai-codex-rust-v0-178-0-alpha-5",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T20:04:12Z",
+        "toolName": "OpenAI Codex CLI",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "rust-v0.178.0-alpha.5",
+        "title": "OpenAI Codex CLI rust-v0.178.0-alpha.5 (0.178.0-alpha.5)",
+        "changeType": "patch",
+        "summary": "Release 0.178.0-alpha.5",
+        "highlights": [
+          "Release 0.178.0-alpha.5"
+        ],
+        "rawExcerpt": "Release 0.178.0-alpha.5\n\n",
+        "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+        "vsPrevious": {
+          "pros": [
+            "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+            "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+          ],
+          "cons": [
+            "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+          ]
+        },
+        "metrics": {
+          "ttftMs": 1050,
+          "tps": 88,
+          "reasoningOverhead": 1.75,
+          "passAt1": 0.94,
+          "avgTurnsPerTask": 1.15
+        },
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+        "sourceType": "github_release",
+        "sourceName": "GitHub · openai/codex",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+        "catalogModelId": "gpt-63-astra",
+        "verified": true
+      },
+      {
+        "id": "gh-openai-codex-rust-v0-178-0-alpha-4",
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-12T17:32:19Z",
+        "toolName": "OpenAI Codex CLI",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "rust-v0.178.0-alpha.4",
+        "title": "OpenAI Codex CLI rust-v0.178.0-alpha.4 (0.178.0-alpha.4)",
+        "changeType": "patch",
+        "summary": "Release 0.178.0-alpha.4",
+        "highlights": [
+          "Release 0.178.0-alpha.4"
+        ],
+        "rawExcerpt": "Release 0.178.0-alpha.4\n\n",
+        "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+        "vsPrevious": {
+          "pros": [
+            "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+            "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+          ],
+          "cons": [
+            "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+          ]
+        },
+        "metrics": {
+          "ttftMs": 1050,
+          "tps": 88,
+          "reasoningOverhead": 1.75,
+          "passAt1": 0.94,
+          "avgTurnsPerTask": 1.15
+        },
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+        "sourceType": "github_release",
+        "sourceName": "GitHub · openai/codex",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+        "catalogModelId": "gpt-63-astra",
+        "verified": true
+      },
+      {
+        "id": "gh-openai-codex-rust-v0-177-3",
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-11T23:26:08Z",
+        "toolName": "OpenAI Codex CLI",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "rust-v0.177.3",
+        "title": "OpenAI Codex CLI rust-v0.177.3 (0.177.3)",
+        "changeType": "feature",
+        "summary": "New Features",
+        "highlights": [
+          "New Features",
+          "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)",
+          "Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)"
+        ],
+        "rawExcerpt": "## New Features\n\n- GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)\n\n## Bug Fixes\n\n- Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3\n\n\n",
+        "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+        "vsPrevious": {
+          "pros": [
+            "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+            "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+          ],
+          "cons": [
+            "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+          ]
+        },
+        "metrics": {
+          "ttftMs": 1050,
+          "tps": 88,
+          "reasoningOverhead": 1.75,
+          "passAt1": 0.94,
+          "avgTurnsPerTask": 1.15
+        },
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+        "sourceType": "github_release",
+        "sourceName": "GitHub · openai/codex",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+        "catalogModelId": "gpt-63-astra",
+        "verified": true
+      },
+      {
+        "id": "or-openai-gpt-6-3-astra",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T13:42:30.000Z",
+        "toolName": "OpenAI: GPT-6.3 Astra",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "OpenAI: GPT-6.3 Astra 上线发布",
+        "changeType": "major",
+        "summary": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professio",
+        "highlights": [
+          "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professio"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $8/1M · 缓存 $0.4/1M · 输出 $40/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
+        "verified": true
+      },
+      {
+        "id": "gh-openai-codex-rust-v0-177-1",
+        "date": "2026-12-11",
+        "publishedAt": "2026-12-11T05:52:49Z",
+        "toolName": "OpenAI Codex CLI",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "rust-v0.177.1",
+        "title": "OpenAI Codex CLI rust-v0.177.1 (0.177.1)",
+        "changeType": "patch",
+        "summary": "OpenAI Codex CLI 发布 rust-v0.177.1 官方版本更新。",
+        "highlights": [
+          "发布官方版本 rust-v0.177.1，详见 GitHub Release 说明。"
+        ],
+        "rawExcerpt": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1\n\n\n\n",
+        "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+        "vsPrevious": {
+          "pros": [
+            "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+            "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+          ],
+          "cons": [
+            "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+          ]
+        },
+        "metrics": {
+          "ttftMs": 1050,
+          "tps": 88,
+          "reasoningOverhead": 1.75,
+          "passAt1": 0.94,
+          "avgTurnsPerTask": 1.15
+        },
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+        "sourceType": "github_release",
+        "sourceName": "GitHub · openai/codex",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+        "catalogModelId": "gpt-63-astra",
+        "verified": true
+      },
+      {
+        "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+        "date": "2026-12-02",
+        "publishedAt": "Wed, 02 Dec 2026 01:05:00 GMT",
+        "toolName": "OpenAI",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "global-foundation",
+        "categoryLabel": "海外基座模型",
+        "ideTag": "chatgpt-codex",
+        "spotlight": false,
+        "version": "Official Post",
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "changeType": "patch",
+        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "highlights": [
+          "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+        ],
+        "previousGen": "上一代官方版本",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": null,
+        "contextWindow": null,
+        "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+        "sourceType": "official_blog",
+        "sourceName": "OpenAI Official News",
+        "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "verified": true
+      },
+      {
+        "id": "or-openai-gpt-6-2-astra-pro",
+        "date": "2026-11-18",
+        "publishedAt": "2026-11-17T18:00:32.000Z",
+        "toolName": "OpenAI: GPT-6.2 Astra Pro",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "OpenAI: GPT-6.2 Astra Pro 上线发布",
+        "changeType": "major",
+        "summary": "GPT-6.2 Astra Pro is the same underlying model as GPT-6.2 Astra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far",
+        "highlights": [
+          "GPT-6.2 Astra Pro is the same underlying model as GPT-6.2 Astra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $8/1M · 缓存 $0.4/1M · 输出 $40/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+        "verified": true
+      },
+      {
+        "id": "or-openai-gpt-6-2-astra",
+        "date": "2026-11-18",
+        "publishedAt": "2026-11-17T18:00:23.000Z",
+        "toolName": "OpenAI: GPT-6.2 Astra",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "OpenAI: GPT-6.2 Astra 上线发布",
+        "changeType": "major",
+        "summary": "GPT-6.2 Astra is the flagship model in the GPT-6.2 series from OpenAI, built for the hardest projects. It is suited for real-world engineering, professional work and scientific res",
+        "highlights": [
+          "GPT-6.2 Astra is the flagship model in the GPT-6.2 series from OpenAI, built for the hardest projects. It is suited for real-world engineering, professional work and scientific res"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $8/1M · 缓存 $0.4/1M · 输出 $40/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-astra",
+        "verified": true
+      },
+      {
+        "id": "or-openai-gpt-6-2-sol-pro",
+        "date": "2026-11-18",
+        "publishedAt": "2026-11-17T18:00:09.000Z",
+        "toolName": "OpenAI: GPT-6.2 Sol Pro",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "OpenAI: GPT-6.2 Sol Pro 上线发布",
+        "changeType": "major",
+        "summary": "GPT-6.2 Sol Pro is the same underlying model as GPT-6.2 Sol, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far mor",
+        "highlights": [
+          "GPT-6.2 Sol Pro is the same underlying model as GPT-6.2 Sol, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far mor"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 2,
+          "cachedInputPer1M": 0.1,
+          "outputPer1M": 10
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $2/1M · 缓存 $0.1/1M · 输出 $10/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
+        "verified": true
+      },
+      {
+        "id": "or-openai-gpt-6-2-sol",
+        "date": "2026-11-18",
+        "publishedAt": "2026-11-17T17:59:31.000Z",
+        "toolName": "OpenAI: GPT-6.2 Sol",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "OpenAI: GPT-6.2 Sol 上线发布",
+        "changeType": "major",
+        "summary": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suit",
+        "highlights": [
+          "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suit"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 2,
+          "cachedInputPer1M": 0.1,
+          "outputPer1M": 10
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $2/1M · 缓存 $0.1/1M · 输出 $10/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
+        "verified": true
+      },
+      {
+        "id": "or-openai-gpt-5-6-cyber",
+        "date": "2026-10-29",
+        "publishedAt": "2026-10-29T15:20:56.000Z",
+        "toolName": "OpenAI: GPT-5.6 Cyber",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "400K Context",
+        "title": "OpenAI: GPT-5.6 Cyber 上线发布",
+        "changeType": "major",
+        "summary": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It acce",
+        "highlights": [
+          "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It acce"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 12.5,
+          "cachedInputPer1M": 1.25,
+          "outputPer1M": 75
+        },
+        "contextWindow": "400K",
+        "tokenImpact": "实时 API 单价：输入 $12.5/1M · 缓存 $1.25/1M · 输出 $75/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/openai/gpt-5.6-cyber",
+        "verified": true
+      },
+      {
+        "id": "or-openai-gpt-6-1-terra-pro",
+        "date": "2026-10-27",
+        "publishedAt": "2026-10-26T18:15:56.000Z",
+        "toolName": "OpenAI: GPT-6.1 Terra Pro",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "1.05M Context",
+        "title": "OpenAI: GPT-6.1 Terra Pro 上线发布",
+        "changeType": "major",
+        "summary": "GPT-6.1 Terra Pro is the same underlying model as GPT-6.1 Terra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far",
+        "highlights": [
+          "GPT-6.1 Terra Pro is the same underlying model as GPT-6.1 Terra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far"
+        ],
+        "previousGen": "上一代同系列基座模型",
+        "vsPrevious": null,
+        "metrics": null,
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 1,
+          "cachedInputPer1M": 0.05,
+          "outputPer1M": 5
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "实时 API 单价：输入 $1/1M · 缓存 $0.05/1M · 输出 $5/1M",
+        "sourceType": "model_registry",
+        "sourceName": "OpenRouter · Live Model Registry",
+        "sourceUrl": "https://openrouter.ai/openai/gpt-6.1-terra-pro",
+        "verified": true
+      }
+    ]
+  }
+}

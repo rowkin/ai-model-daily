@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-03",
+  "updatedAt": "2026-12-14T12:04:31.678Z",
+  "items": [
+    {
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-11-03",
+      "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "Modernizing 40-year-old scientific code with Gemini 4 Argon",
+      "changeType": "patch",
+      "summary": "Using Gemini 4 Argon in Google Antigravity, we migrated the core of a 174,000-line Fortran coastal ocean model into 100% memory-safe Rust in 59 minutes.",
+      "highlights": [
+        "Using Gemini 4 Argon in Google Antigravity, we migrated the core of a 174,000-line Fortran coastal ocean model into 100% memory-safe Rust in 59 minutes."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/modernizing-40-year-old-scientific-code-with-gemini-4-argon",
+      "verified": true
+    }
+  ]
+}

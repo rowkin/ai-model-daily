@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-14T11:49:15.205Z",
+  "updatedAt": "2026-12-14T12:04:31.636Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261212-g2ecf9dce4",
@@ -166,6 +166,7 @@
       "region": "global",
       "category": "global-foundation",
       "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
       "spotlight": false,
       "version": "Official Post",
       "title": "Introducing GPT‑6.3 Astra",
@@ -179,7 +180,7 @@
       "metrics": null,
       "pricing": null,
       "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "OpenAI Official News",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",

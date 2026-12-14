@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-14T11:49:15.205Z",
+  "updatedAt": "2026-12-14T12:04:31.637Z",
   "items": [
     {
       "id": "or-openai-gpt-6-3-astra",
@@ -137,6 +137,35 @@
       "verified": true
     },
     {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-11",
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "changeType": "patch",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "highlights": [
+        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "verified": true
+    },
+    {
       "id": "gh-anthropic-claude-code-v2-1-345",
       "date": "2026-12-11",
       "publishedAt": "2026-12-10T22:04:55Z",
@@ -189,34 +218,6 @@
       "verified": true
     },
     {
-      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
-      "date": "2026-12-11",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "toolName": "OpenAI",
-      "vendor": "OpenAI",
-      "region": "global",
-      "category": "global-foundation",
-      "categoryLabel": "海外基座模型",
-      "spotlight": false,
-      "version": "Official Post",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "changeType": "patch",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "highlights": [
-        "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-      ],
-      "previousGen": "上一代官方版本",
-      "vsPrevious": null,
-      "metrics": null,
-      "pricing": null,
-      "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
-      "sourceType": "official_blog",
-      "sourceName": "OpenAI Official News",
-      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "verified": true
-    },
-    {
       "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
       "date": "2026-12-11",
       "publishedAt": "Thu, 10 Dec 2026 16:00:00 +0000",
@@ -225,6 +226,7 @@
       "region": "global",
       "category": "global-foundation",
       "categoryLabel": "海外基座模型",
+      "ideTag": null,
       "spotlight": false,
       "version": "Official Post",
       "title": "Our work with the Farm Bureau to support U.S. farmers",
@@ -238,7 +240,7 @@
       "metrics": null,
       "pricing": null,
       "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",

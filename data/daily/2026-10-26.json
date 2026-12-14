@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-26",
+  "updatedAt": "2026-12-14T12:04:31.681Z",
+  "items": [
+    {
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-10-26",
+      "publishedAt": "Mon, 26 Oct 2026 08:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "How Gemini 4 Argon upleveled agents on Antigravity: Trillion-edge graphs and custom TPU kernels",
+      "changeType": "patch",
+      "summary": "Recently, we introduced Gemini 4 Argon in Google Antigravity, showing how Argon’s 1-million-token context window, tunable reasoning, and native sub-agent…",
+      "highlights": [
+        "Recently, we introduced Gemini 4 Argon in Google Antigravity, showing how Argon’s 1-million-token context window, tunable reasoning, and native sub-agent…"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/gemini-4-argon-trillion-edge-graphs-and-tpu-kernels",
+      "verified": true
+    }
+  ]
+}

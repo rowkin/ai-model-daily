@@ -2,6 +2,8 @@ const state = {
   index: null,
   catalog: null,
   businessCases: null,
+  ideFocus: null,
+  ideFilter: 'all',
   viewMode: 'weekly',
   currentDate: null,
   currentWeek: null,
@@ -30,6 +32,7 @@ const els = {
   cacheRateVal: document.getElementById('cache-rate-val'),
   caseDetailBanner: document.getElementById('case-detail-banner'),
   calcTableBody: document.getElementById('calc-table-body'),
+  ideZoneContainer: document.getElementById('ide-zone-container'),
   sourcesDialog: document.getElementById('sources-dialog'),
   sourcesList: document.getElementById('sources-list')
 };
@@ -315,6 +318,95 @@ async function loadMonthly(monthKey) {
   renderDailyFeed();
 }
 
+function renderFeedCardHtml(item) {
+  const vsHtml = item.vsPrevious
+    ? `<div class="vs-grid">
+        <div class="vs-col">
+          <div class="vs-pros">+ 相比 ${escapeHtml(item.previousGen || '上一代')} 优势</div>
+          <ul>${(item.vsPrevious.pros || []).slice(0, 2).map((p) => `<li>${escapeHtml(p)}</li>`).join('')}</ul>
+        </div>
+        <div class="vs-col">
+          <div class="vs-cons">- 局限与注意</div>
+          <ul>${(item.vsPrevious.cons || []).slice(0, 2).map((c) => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
+        </div>
+      </div>`
+    : '';
+
+  return `
+    <article class="card ${item.spotlight ? 'spotlight' : ''}">
+      <div class="card-horizontal-body">
+        <div class="card-left">
+          <div>
+            <div class="card-badges">
+              ${item.spotlight ? '<span class="badge badge-primary">产研核心</span>' : ''}
+              <span class="badge">${escapeHtml(item.categoryLabel || item.category)}</span>
+              <span class="badge badge-success">${escapeHtml(item.version)}</span>
+            </div>
+            <h3 class="card-title">${escapeHtml(item.title)}</h3>
+            <div class="card-meta">${escapeHtml(item.vendor)} · 发布日期 ${escapeHtml(item.date)}</div>
+          </div>
+          <p class="card-summary">${renderInlineMarkdown(item.summary)}</p>
+          <div class="token-bar">
+            <strong>Token 与效能参考：</strong>${renderInlineMarkdown(item.tokenImpact || '详见基准矩阵')}
+          </div>
+        </div>
+        <div class="card-right">
+          <div>
+            <div class="block-title">升级内容要点</div>
+            <ul class="highlights-list">
+              ${(item.highlights || []).map((h) => `<li>${renderInlineMarkdown(h)}</li>`).join('')}
+            </ul>
+          </div>
+          ${vsHtml}
+        </div>
+      </div>
+      <div class="card-foot">
+        <span class="badge">${escapeHtml(item.sourceName)}</span>
+        <a class="source-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">查看官方原文 →</a>
+      </div>
+    </article>
+  `;
+}
+
+function renderIdeZone() {
+  const focus = state.ideFocus;
+  if (!focus) return;
+
+  const blocks = [];
+  if (state.ideFilter === 'all' || state.ideFilter === 'antigravity') {
+    blocks.push(focus.antigravity);
+  }
+  if (state.ideFilter === 'all' || state.ideFilter === 'chatgpt') {
+    blocks.push(focus.chatgptCodex);
+  }
+
+  els.ideZoneContainer.innerHTML = blocks
+    .map(
+      (b) => `
+      <div class="ide-section">
+        <div class="ide-header-bar">
+          <h3>${escapeHtml(b.title)} · 当前可用模型与最新动态</h3>
+          <a class="source-link" href="${escapeHtml(b.blogUrl)}" target="_blank" rel="noopener noreferrer">访问官方博客 →</a>
+        </div>
+        <div class="roster-grid">
+          ${(b.defaultModels || [])
+            .map(
+              (m) => `
+            <div class="roster-card">
+              <div class="roster-name">${escapeHtml(m.name)}</div>
+              <div class="roster-role">${escapeHtml(m.role)}</div>
+              <div class="roster-price">${escapeHtml(m.pricing)}</div>
+            </div>`
+            )
+            .join('')}
+        </div>
+        <div class="feed-grid">
+          ${(b.updates || []).map((item) => renderFeedCardHtml(item)).join('')}
+        </div>
+      </div>`
+    )
+    .join('');
+}
 function renderMatrix() {
   const models = state.catalog?.models || [];
   const usdToCny = state.catalog?.usdToCny || 7.25;
@@ -488,15 +580,17 @@ async function bootstrap() {
   initTheme();
   initTabs();
 
-  const [index, catalog, businessCases] = await Promise.all([
+  const [index, catalog, businessCases, ideFocus] = await Promise.all([
     fetchJson('./data/index.json'),
     fetchJson('./data/models-catalog.json'),
-    fetchJson('./data/business-cases.json')
+    fetchJson('./data/business-cases.json'),
+    fetchJson('./data/ide-focus.json').catch(() => null)
   ]);
 
   state.index = index;
   state.catalog = catalog;
   state.businessCases = businessCases;
+  state.ideFocus = ideFocus;
 
   const crawlDate = index.lastCrawlAt ? new Date(index.lastCrawlAt).toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai' }) : '-';
   els.lastCrawlBadge.textContent = `最近同步：${crawlDate}`;
@@ -571,11 +665,21 @@ async function bootstrap() {
     });
   });
 
+  document.querySelectorAll('[data-ide-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-ide-filter]').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      state.ideFilter = btn.dataset.ideFilter;
+      renderIdeZone();
+    });
+  });
+
   if (index.latestWeek) {
     await loadWeekly(index.latestWeek);
   } else {
     await loadDaily(index.latestDate);
   }
+  renderIdeZone();
   renderMatrix();
   renderStandardMetrics();
   renderCalculator();

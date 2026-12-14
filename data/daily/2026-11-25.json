@@ -1,7 +1,36 @@
 {
   "date": "2026-11-25",
-  "updatedAt": "2026-12-14T11:49:15.220Z",
+  "updatedAt": "2026-12-14T12:04:31.670Z",
   "items": [
+    {
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-11-25",
+      "publishedAt": "Tue, 24 Nov 2026 17:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "Bringing MCP Apps to Antigravity",
+      "changeType": "feature",
+      "summary": "Today, we are adding MCP Apps support to Google Antigravity.",
+      "highlights": [
+        "Today, we are adding MCP Apps support to Google Antigravity."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/mcp-apps-in-antigravity",
+      "verified": true
+    },
     {
       "id": "hf-moonshotai-Kimi-K3-1-Pro",
       "date": "2026-11-25",

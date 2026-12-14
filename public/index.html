@@ -29,6 +29,7 @@
   <nav class="nav-tabs">
     <div class="container nav-tabs-inner">
       <button class="tab-btn active" data-tab="daily" type="button">每日升级日报</button>
+      <button class="tab-btn" data-tab="ide-zone" type="button">Antigravity &amp; ChatGPT 专区</button>
       <button class="tab-btn" data-tab="matrix" type="button">模型能力与国内分类矩阵</button>
       <button class="tab-btn" data-tab="calculator" type="button">Token 消耗与业务 Case 测算</button>
     </div>
@@ -102,7 +103,23 @@
       </div>
     </section>
 
-    <!-- Tab 2: 模型能力与国内分类矩阵 -->
+    <!-- Tab 2: Antigravity & ChatGPT 业务 IDE 专区 -->
+    <section id="tab-ide-zone" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>Antigravity &amp; ChatGPT / Codex 业务常用 IDE 专区</h2>
+          <p class="section-sub">直连 antigravity.google/blog 官方 RSS、OpenAI Codex Releases 与实时模型榜，聚焦团队日常主力 IDE 的模型演进与选型。</p>
+        </div>
+        <div class="view-mode-toggle">
+          <button class="filter-chip active" data-ide-filter="all" type="button">双 IDE 全部</button>
+          <button class="filter-chip" data-ide-filter="antigravity" type="button">Google Antigravity</button>
+          <button class="filter-chip" data-ide-filter="chatgpt" type="button">ChatGPT / Codex</button>
+        </div>
+      </div>
+      <div id="ide-zone-container"></div>
+    </section>
+
+    <!-- Tab 3: 模型能力与国内分类矩阵 -->
     <section id="tab-matrix" class="tab-panel">
       <div class="section-header">
         <div>

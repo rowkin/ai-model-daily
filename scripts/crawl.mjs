@@ -25,6 +25,7 @@ const MONTHLY_DIR = path.join(DATA_DIR, 'monthly');
 const CATALOG_PATH = path.join(DATA_DIR, 'models-catalog.json');
 const INDEX_PATH = path.join(DATA_DIR, 'index.json');
 const LATEST_NEW_PATH = path.join(DATA_DIR, 'latest-new.json');
+const IDE_FOCUS_PATH = path.join(DATA_DIR, 'ide-focus.json');
 
 const USER_AGENT = '79team-ai-model-daily/1.0 (+https://github.com/rowkin/ai-model-daily)';
 
@@ -180,8 +181,9 @@ async function crawlOfficialRss(sourceHealth) {
           region: src.region,
           category: src.category,
           categoryLabel: src.categoryLabel,
-          spotlight: haystack.includes('codex') || haystack.includes('gemini') || haystack.includes('claude'),
-          version: 'Official Post',
+          ideTag: src.ideTag || null,
+          spotlight: src.ideTag === 'antigravity' || haystack.includes('codex') || haystack.includes('gemini') || haystack.includes('claude') || haystack.includes('gpt-6'),
+          version: src.ideTag === 'antigravity' ? 'Antigravity Blog' : 'Official Post',
           title: item.title,
           changeType: detectChangeType(item.title, item.summary),
           summary: item.summary || item.title,
@@ -191,14 +193,14 @@ async function crawlOfficialRss(sourceHealth) {
           metrics: null,
           pricing: null,
           contextWindow: null,
-          tokenImpact: '官方公告发布，建议点击原文核对新模型定价与上下文配额细节。',
+          tokenImpact: '官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。',
           sourceType: 'official_blog',
           sourceName: src.sourceName,
           sourceUrl: item.url,
           verified: true
         });
         count += 1;
-        if (count >= 5) break;
+        if (count >= 12) break;
       }
 
       sourceHealth.push({
@@ -564,6 +566,62 @@ async function runCrawl() {
   await fs.writeFile(
     LATEST_NEW_PATH,
     JSON.stringify({ crawledAt: new Date().toISOString(), count: newlyAddedItems.length, items: newlyAddedItems }, null, 2)
+  );
+
+  // 生成 Antigravity & ChatGPT / Codex 业务 IDE 专区聚合数据
+  const allArchiveItems = [...weeklyBuckets.values()].flatMap((b) => b.items);
+  const dedupArchive = [...new Map(allArchiveItems.map((i) => [i.id, i])).values()].sort(
+    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  );
+
+  const antigravityUpdates = dedupArchive
+    .filter(
+      (i) =>
+        i.ideTag === 'antigravity' ||
+        /antigravity|gemini-4|gemini 4|claude.*5\.5|nano banana/i.test(`${i.id} ${i.title} ${i.toolName} ${i.sourceName}`)
+    )
+    .slice(0, 15);
+
+  const chatgptCodexUpdates = dedupArchive
+    .filter(
+      (i) =>
+        i.ideTag === 'chatgpt-codex' ||
+        /codex|gpt-6|gpt-5|chatgpt|openai/i.test(`${i.id} ${i.title} ${i.toolName} ${i.sourceName}`)
+    )
+    .slice(0, 15);
+
+  await fs.writeFile(
+    IDE_FOCUS_PATH,
+    JSON.stringify(
+      {
+        updatedAt: new Date().toISOString(),
+        antigravity: {
+          title: 'Google Antigravity IDE',
+          blogUrl: 'https://antigravity.google/blog/',
+          defaultModels: [
+            { name: 'Gemini 4 Neon', role: 'Orchestrator 默认 · 速度与质量均衡', pricing: '$3.00 / $15.00 per 1M', catalogId: 'gemini-4-neon' },
+            { name: 'Gemini 4 Carbon', role: '复杂推理旗舰 · 架构与疑难排查', pricing: '$4.00 / $20.00 per 1M', catalogId: 'gemini-4-carbon' },
+            { name: 'Gemini 4 Hydrogen', role: '日常高速主力 · 低延迟高并发', pricing: '$1.50 / $7.50 per 1M', catalogId: 'gemini-4-hydrogen' },
+            { name: 'Claude Opus 5.5', role: '长程 Heavy Agent · 复杂重构', pricing: '$4.00 / $20.00 per 1M', catalogId: 'claude-code-opus55' },
+            { name: 'Claude Sonnet 5.5', role: '日常主力重构 · TDD 闭环', pricing: '$2.00 / $10.00 per 1M', catalogId: 'claude-code-sonnet55' }
+          ],
+          updates: antigravityUpdates
+        },
+        chatgptCodex: {
+          title: 'ChatGPT / OpenAI Codex',
+          blogUrl: 'https://openai.com/news/',
+          defaultModels: [
+            { name: 'GPT-6.3 Astra', role: 'Codex 默认旗舰 · 1.05M 上下文', pricing: '$8.00 / $40.00 per 1M', catalogId: 'gpt-63-astra' },
+            { name: 'GPT-6.2 Astra / Pro', role: '重度推理与跨仓修复', pricing: '$8.00 / $40.00 per 1M', catalogId: 'gpt-63-astra' },
+            { name: 'GPT-6.2 Sol', role: '高性价比日常编码主力', pricing: '$2.00 / $10.00 per 1M', catalogId: 'gpt-62-sol' },
+            { name: 'GPT-6.1 Terra / Sol / Luna', role: '轻量快速补全与日常问答', pricing: 'OpenAI 推荐模型集', catalogId: 'gpt-62-sol' }
+          ],
+          updates: chatgptCodexUpdates
+        }
+      },
+      null,
+      2
+    )
   );
 
   const indexData = {

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-14T11:49:15.206Z",
+  "updatedAt": "2026-12-14T12:04:31.640Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261210-g35ffa2f5c",
@@ -52,34 +52,6 @@
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
       "catalogModelId": "gemini-4-neon",
-      "verified": true
-    },
-    {
-      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
-      "date": "2026-12-10",
-      "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
-      "toolName": "Google",
-      "vendor": "Google",
-      "region": "global",
-      "category": "global-foundation",
-      "categoryLabel": "海外基座模型",
-      "spotlight": true,
-      "version": "Official Post",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "changeType": "patch",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"&gt;Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "highlights": [
-        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"&gt;Use your Google AI Ultra plan "
-      ],
-      "previousGen": "上一代官方版本",
-      "vsPrevious": null,
-      "metrics": null,
-      "pricing": null,
-      "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
-      "sourceType": "official_blog",
-      "sourceName": "Google AI Official Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "verified": true
     },
     {
@@ -143,6 +115,7 @@
       "region": "global",
       "category": "global-foundation",
       "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
       "spotlight": false,
       "version": "Official Post",
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -156,10 +129,39 @@
       "metrics": null,
       "pricing": null,
       "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型定价与上下文配额细节。",
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "OpenAI Official News",
       "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "verified": true
+    },
+    {
+      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
+      "date": "2026-12-10",
+      "publishedAt": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "toolName": "Google",
+      "vendor": "Google",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": null,
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "changeType": "patch",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\"&gt;Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "highlights": [
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\"&gt;Google is co-designing Policy Compass,"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Google AI Official Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "verified": true
     }
   ]

@@ -1,0 +1,39 @@
+{
+  "weekKey": "2025-W34",
+  "label": "2025 第34周 (08-18 ~ 08-24)",
+  "weekStart": "2025-08-18",
+  "weekEnd": "2025-08-24",
+  "updatedAt": "2026-12-14T12:04:31.696Z",
+  "items": [
+    {
+      "id": "rss-qwen-blog-rss-aHR0cHM6Ly9xd2VubG",
+      "date": "2025-08-19",
+      "publishedAt": "Tue, 19 Aug 2025 01:30:00 +0800",
+      "toolName": "阿里云 通义千问",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "ideTag": null,
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
+      "changeType": "patch",
+      "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD\nWe are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image&amp;rsquo;s unique text rendering capabilities to image editing tasks, enabling precise text editing",
+      "highlights": [
+        "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD",
+        "We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image&amp;rsquo"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Qwen Official Blog",
+      "sourceUrl": "https://qwenlm.github.io/blog/qwen-image-edit/",
+      "verified": true
+    }
+  ]
+}

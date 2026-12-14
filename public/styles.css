@@ -568,6 +568,50 @@ body {
 .skeleton-box { height: 68px; width: 100%; border-radius: 8px; }
 .skeleton-card { pointer-events: none; }
 
+.ide-section {
+  margin-bottom: 28px;
+}
+.ide-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.ide-header-bar h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.roster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.roster-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: var(--shadow);
+}
+.roster-name {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+.roster-role {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+.roster-price {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
 @media (max-width: 900px) {
   .card-horizontal-body { grid-template-columns: 1fr; }
 }
