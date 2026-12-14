@@ -13,8 +13,8 @@ export const GITHUB_RELEASE_SOURCES = [
     category: 'coding-agent',
     categoryLabel: '产研编码工具',
     spotlight: true,
-    previousGen: 'Codex CLI 早期版 / GPT-5.2 Codex',
-    catalogModelId: 'codex-cli-gpt53'
+    previousGen: 'GPT-6.2 Astra / GPT-5.3 Codex',
+    catalogModelId: 'gpt-63-astra'
   },
   {
     id: 'google-gemini-cli',
@@ -137,7 +137,7 @@ export const HUGGINGFACE_ORG_SOURCES = [
     region: 'domestic',
     defaultCategory: 'domestic-reasoning',
     defaultCategoryLabel: '国内 · 通用推理与对话',
-    catalogModelId: 'glm-53'
+    catalogModelId: 'glm-54'
   },
   {
     id: 'hf-moonshot',

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-25",
-  "updatedAt": "2026-12-14T10:11:52.395Z",
+  "updatedAt": "2026-12-14T11:49:15.220Z",
   "items": [
     {
       "id": "hf-moonshotai-Kimi-K3-1-Pro",
@@ -18,34 +18,34 @@
       "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 162313，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 162313 · 点赞 2206",
+        "任务类型：image-text-to-text · 累计下载 162313 · 点赞 2207",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",
       "vsPrevious": {
         "pros": [
-          "K3 世代进一步放大 MoE 参数规模与超长上下文综合召回率，Multi-Agent 协同执行更稳",
-          "工具调用准确率高且非思考模式输出冗余低"
+          "原生 1.05M 上下文，输入单价下探至 $0.21/1M，长仓文档吞吐成本极低",
+          "Multi-Agent 工具调用准确率高"
         ],
         "cons": [
-          "私有化部署集群门槛极高，更适合直接调用官方 API"
+          "私有化部署门槛极高，适合直接调用官方 API"
         ]
       },
       "metrics": {
         "ttftMs": 740,
-        "tps": 78,
+        "tps": 82,
         "reasoningOverhead": 1.4,
         "passAt1": 0.86,
         "avgTurnsPerTask": 1.45
       },
       "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 4,
-        "cachedInputPer1M": 0.8,
-        "outputPer1M": 16
+        "currency": "USD",
+        "inputPer1M": 0.21,
+        "cachedInputPer1M": 0.05,
+        "outputPer1M": 8.1
       },
-      "contextWindow": "256K (1M 扩展)",
-      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥0.21/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · moonshotai",
       "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",

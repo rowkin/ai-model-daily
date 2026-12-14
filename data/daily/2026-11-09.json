@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-09",
+  "updatedAt": "2026-12-14T11:49:15.256Z",
+  "items": [
+    {
+      "id": "or-anthropic-claude-mythos-5-2",
+      "date": "2026-11-09",
+      "publishedAt": "2026-11-09T01:56:55.000Z",
+      "toolName": "Anthropic: Claude Mythos 5.2",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1M Context",
+      "title": "Anthropic: Claude Mythos 5.2 上线发布",
+      "changeType": "major",
+      "summary": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) f",
+      "highlights": [
+        "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) f"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.2,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "实时 API 单价：输入 $8/1M · 缓存 $0.2/1M · 输出 $40/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-mythos-5.2",
+      "verified": true
+    }
+  ]
+}

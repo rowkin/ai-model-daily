@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-14T10:11:52.385Z",
+  "updatedAt": "2026-12-14T11:49:15.206Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261210-g35ffa2f5c",
@@ -26,28 +26,28 @@
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
       "vsPrevious": {
         "pros": [
-          "Gemini 4 世代在端到端响应速度与多模态前端代码还原度上大幅超越 2.5/3.x 系列",
-          "配合 Gemini CLI（需付费 API Key）与 Antigravity CLI，全仓上下文吞吐体验极佳"
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
         ],
         "cons": [
-          "经典开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或切换 Antigravity CLI"
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
         ]
       },
       "metrics": {
-        "ttftMs": 820,
-        "tps": 112,
+        "ttftMs": 780,
+        "tps": 115,
         "reasoningOverhead": 1.45,
-        "passAt1": 0.87,
-        "avgTurnsPerTask": 1.4
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
       },
       "pricing": {
         "currency": "USD",
         "inputPer1M": 3,
-        "cachedInputPer1M": 0.3,
+        "cachedInputPer1M": 0.15,
         "outputPer1M": 15
       },
-      "contextWindow": "1M (2M 可选)",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 87%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
       "sourceType": "github_release",
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
@@ -106,11 +106,11 @@
       "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
-          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
         ]
       },
       "metrics": {

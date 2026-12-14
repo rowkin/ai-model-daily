@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-02",
+  "updatedAt": "2026-12-14T11:49:15.263Z",
+  "items": [
+    {
+      "id": "or-z-ai-glm-5-3-flashx-legal",
+      "date": "2026-11-02",
+      "publishedAt": "2026-11-02T13:29:14.000Z",
+      "toolName": "Z.ai: GLM 5.3 FlashX Legal",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1.05M Context",
+      "title": "Z.ai: GLM 5.3 FlashX Legal 上线发布",
+      "changeType": "major",
+      "summary": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds le",
+      "highlights": [
+        "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds le"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 0.37,
+        "cachedInputPer1M": 0.075,
+        "outputPer1M": 1.25
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $0.37/1M · 缓存 $0.075/1M · 输出 $1.25/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
+      "verified": true
+    }
+  ]
+}

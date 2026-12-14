@@ -3,7 +3,7 @@
   "label": "2026 第48周 (11-23 ~ 11-29)",
   "weekStart": "2026-11-23",
   "weekEnd": "2026-11-29",
-  "updatedAt": "2026-12-14T10:11:52.417Z",
+  "updatedAt": "2026-12-14T11:49:15.299Z",
   "items": [
     {
       "id": "hf-moonshotai-Kimi-K3-1-Pro",
@@ -21,38 +21,71 @@
       "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 162313，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 162313 · 点赞 2206",
+        "任务类型：image-text-to-text · 累计下载 162313 · 点赞 2207",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",
       "vsPrevious": {
         "pros": [
-          "K3 世代进一步放大 MoE 参数规模与超长上下文综合召回率，Multi-Agent 协同执行更稳",
-          "工具调用准确率高且非思考模式输出冗余低"
+          "原生 1.05M 上下文，输入单价下探至 $0.21/1M，长仓文档吞吐成本极低",
+          "Multi-Agent 工具调用准确率高"
         ],
         "cons": [
-          "私有化部署集群门槛极高，更适合直接调用官方 API"
+          "私有化部署门槛极高，适合直接调用官方 API"
         ]
       },
       "metrics": {
         "ttftMs": 740,
-        "tps": 78,
+        "tps": 82,
         "reasoningOverhead": 1.4,
         "passAt1": 0.86,
         "avgTurnsPerTask": 1.45
       },
       "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 4,
-        "cachedInputPer1M": 0.8,
-        "outputPer1M": 16
+        "currency": "USD",
+        "inputPer1M": 0.21,
+        "cachedInputPer1M": 0.05,
+        "outputPer1M": 8.1
       },
-      "contextWindow": "256K (1M 扩展)",
-      "tokenImpact": "参考同系 API 单价：¥4/1M 输入，支持私有化部署控本",
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥0.21/1M 输入，支持私有化部署控本",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · moonshotai",
       "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
       "catalogModelId": "kimi-k3-pro",
+      "verified": true
+    },
+    {
+      "id": "or-xiaomi-mimo-v2-6-flash-mopd",
+      "date": "2026-11-24",
+      "publishedAt": "2026-11-23T17:57:14.000Z",
+      "toolName": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "vendor": "小米大模型",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1.05M Context",
+      "title": "Xiaomi: MiMo-V2.6-Flash-MOPD 上线发布",
+      "changeType": "major",
+      "summary": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and nati",
+      "highlights": [
+        "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and nati"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 0.5,
+        "cachedInputPer1M": 0.05,
+        "outputPer1M": 1
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $0.5/1M · 缓存 $0.05/1M · 输出 $1/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
       "verified": true
     }
   ]

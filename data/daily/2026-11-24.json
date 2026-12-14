@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-24",
+  "updatedAt": "2026-12-14T11:49:15.222Z",
+  "items": [
+    {
+      "id": "or-xiaomi-mimo-v2-6-flash-mopd",
+      "date": "2026-11-24",
+      "publishedAt": "2026-11-23T17:57:14.000Z",
+      "toolName": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "vendor": "小米大模型",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1.05M Context",
+      "title": "Xiaomi: MiMo-V2.6-Flash-MOPD 上线发布",
+      "changeType": "major",
+      "summary": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and nati",
+      "highlights": [
+        "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and nati"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 0.5,
+        "cachedInputPer1M": 0.05,
+        "outputPer1M": 1
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $0.5/1M · 缓存 $0.05/1M · 输出 $1/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-11",
+  "updatedAt": "2026-12-14T11:49:15.248Z",
+  "items": [
+    {
+      "id": "or-google-gemini-4-carbon",
+      "date": "2026-11-11",
+      "publishedAt": "2026-11-10T16:07:51.000Z",
+      "toolName": "Google: Gemini 4 Carbon",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1.05M Context",
+      "title": "Google: Gemini 4 Carbon 上线发布",
+      "changeType": "major",
+      "summary": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
+      "highlights": [
+        "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode..."
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 0.2,
+        "outputPer1M": 20
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $4/1M · 缓存 $0.2/1M · 输出 $20/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/google/gemini-4-carbon",
+      "verified": true
+    }
+  ]
+}

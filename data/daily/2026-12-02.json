@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-14T10:11:52.390Z",
+  "updatedAt": "2026-12-14T11:49:15.216Z",
   "items": [
     {
       "id": "hf-ByteDance-Seed-GenFirst",
@@ -21,35 +21,49 @@
         "任务类型：text-to-image · 累计下载 0 · 点赞 8",
         "核心特性标签：pytorch, diffusers, safetensors, diffusion"
       ],
-      "previousGen": "Doubao-1.5-Pro",
-      "vsPrevious": {
-        "pros": [
-          "输入单价极具竞争力（¥0.8/1M），原生支持 256K 上下文与多模态理解",
-          "火山方舟高并发吞吐与限流配额充足，适合大规模在线业务调用"
-        ],
-        "cons": [
-          "超复杂多文件架构重构场景稳定性略逊于专精编码模型"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 520,
-        "tps": 120,
-        "reasoningOverhead": 1.6,
-        "passAt1": 0.8,
-        "avgTurnsPerTask": 1.7
-      },
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 0.8,
-        "cachedInputPer1M": 0.16,
-        "outputPer1M": 8
-      },
-      "contextWindow": "256K",
-      "tokenImpact": "参考同系 API 单价：¥0.8/1M 输入，支持私有化部署控本",
+      "previousGen": "上一代同系列开源权重",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "开源权重可私有化部署，边际 Token 成本取决于并发 GPU 利用率。",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · ByteDance-Seed",
       "sourceUrl": "https://huggingface.co/ByteDance-Seed/GenFirst",
       "catalogModelId": "doubao-seed-16",
+      "verified": true
+    },
+    {
+      "id": "or-z-ai-glm-5-4",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T04:47:16.000Z",
+      "toolName": "Z.ai: GLM 5.4",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1.05M Context",
+      "title": "Z.ai: GLM 5.4 上线发布",
+      "changeType": "major",
+      "summary": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabili",
+      "highlights": [
+        "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabili"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $1.4/1M · 缓存 $0.26/1M · 输出 $4.4/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.4",
       "verified": true
     }
   ]

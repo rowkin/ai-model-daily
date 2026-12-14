@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "updatedAt": "2026-12-14T11:49:15.220Z",
+  "items": [
+    {
+      "id": "or-stepfun-step-5",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T06:15:25.000Z",
+      "toolName": "StepFun: Step 5",
+      "vendor": "阶跃星辰 StepFun",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1.05M Context",
+      "title": "StepFun: Step 5 上线发布",
+      "changeType": "major",
+      "summary": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 ",
+      "highlights": [
+        "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 "
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 2.7
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $1/1M · 缓存 $0.1/1M · 输出 $2.7/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/stepfun/step-5",
+      "verified": true
+    }
+  ]
+}

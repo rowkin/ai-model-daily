@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-14T10:11:52.385Z",
+  "updatedAt": "2026-12-14T11:49:15.207Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -54,11 +54,11 @@
       "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
-          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
         ]
       },
       "metrics": {
@@ -80,6 +80,39 @@
       "sourceName": "GitHub · anthropics/claude-code",
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "catalogModelId": "claude-code-sonnet55",
+      "verified": true
+    },
+    {
+      "id": "or-google-gemini-nano-banana-3",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-08T17:02:46.000Z",
+      "toolName": "Google: Nano Banana 3",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "131K Context",
+      "title": "Google: Nano Banana 3 上线发布",
+      "changeType": "major",
+      "summary": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional t",
+      "highlights": [
+        "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional t"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.5,
+        "cachedInputPer1M": 0,
+        "outputPer1M": 7.5
+      },
+      "contextWindow": "131K",
+      "tokenImpact": "实时 API 单价：输入 $1.5/1M · 输出 $7.5/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3",
       "verified": true
     }
   ]

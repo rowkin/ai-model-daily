@@ -1,0 +1,108 @@
+{
+  "weekKey": "2026-W45",
+  "label": "2026 第45周 (11-02 ~ 11-08)",
+  "weekStart": "2026-11-02",
+  "weekEnd": "2026-11-08",
+  "updatedAt": "2026-12-14T11:49:15.303Z",
+  "items": [
+    {
+      "id": "or-google-gemini-omni-1-2-flash",
+      "date": "2026-11-06",
+      "publishedAt": "2026-11-05T17:16:01.000Z",
+      "toolName": "Google: Gemini Omni 1.2 Flash",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "131K Context",
+      "title": "Google: Gemini Omni 1.2 Flash 上线发布",
+      "changeType": "major",
+      "summary": "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native",
+      "highlights": [
+        "Gemini Omni 1.2 Flash is Google's native multimodal video generation and editing model, the successor to Gemini Omni 1.1 Flash. It generates clips up to 15 seconds long with native"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.5,
+        "cachedInputPer1M": 0,
+        "outputPer1M": 9
+      },
+      "contextWindow": "131K",
+      "tokenImpact": "实时 API 单价：输入 $1.5/1M · 输出 $9/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/google/gemini-omni-1.2-flash",
+      "verified": true
+    },
+    {
+      "id": "or-google-gemini-omni-1-1-flash",
+      "date": "2026-11-05",
+      "publishedAt": "2026-11-04T20:54:28.000Z",
+      "toolName": "Google: Gemini Omni 1.1 Flash",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "131K Context",
+      "title": "Google: Gemini Omni 1.1 Flash 上线发布",
+      "changeType": "major",
+      "summary": "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-vid",
+      "highlights": [
+        "Gemini Omni 1.1 Flash is Google's native multimodal video generation and editing model, the generally available successor to Gemini Omni Flash Preview. It is suited for text-to-vid"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.5,
+        "cachedInputPer1M": 0,
+        "outputPer1M": 9
+      },
+      "contextWindow": "131K",
+      "tokenImpact": "实时 API 单价：输入 $1.5/1M · 输出 $9/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/google/gemini-omni-1.1-flash",
+      "verified": true
+    },
+    {
+      "id": "or-z-ai-glm-5-3-flashx-legal",
+      "date": "2026-11-02",
+      "publishedAt": "2026-11-02T13:29:14.000Z",
+      "toolName": "Z.ai: GLM 5.3 FlashX Legal",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1.05M Context",
+      "title": "Z.ai: GLM 5.3 FlashX Legal 上线发布",
+      "changeType": "major",
+      "summary": "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds le",
+      "highlights": [
+        "GLM-5.3-FlashX-Legal (GLM-Legal) is Z.ai's legal-domain variant of GLM-5.3-FlashX, a native multimodal model that accepts text, image, and video input and produces text. It adds le"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 0.37,
+        "cachedInputPer1M": 0.075,
+        "outputPer1M": 1.25
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $0.37/1M · 缓存 $0.075/1M · 输出 $1.25/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
+      "verified": true
+    }
+  ]
+}

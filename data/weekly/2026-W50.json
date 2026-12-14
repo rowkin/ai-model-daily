@@ -3,7 +3,7 @@
   "label": "2026 第50周 (12-07 ~ 12-13)",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-13",
-  "updatedAt": "2026-12-14T10:11:52.416Z",
+  "updatedAt": "2026-12-14T11:49:15.296Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261213-g2ecf9dce4",
@@ -26,28 +26,28 @@
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
       "vsPrevious": {
         "pros": [
-          "Gemini 4 世代在端到端响应速度与多模态前端代码还原度上大幅超越 2.5/3.x 系列",
-          "配合 Gemini CLI（需付费 API Key）与 Antigravity CLI，全仓上下文吞吐体验极佳"
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
         ],
         "cons": [
-          "经典开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或切换 Antigravity CLI"
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
         ]
       },
       "metrics": {
-        "ttftMs": 820,
-        "tps": 112,
+        "ttftMs": 780,
+        "tps": 115,
         "reasoningOverhead": 1.45,
-        "passAt1": 0.87,
-        "avgTurnsPerTask": 1.4
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
       },
       "pricing": {
         "currency": "USD",
         "inputPer1M": 3,
-        "cachedInputPer1M": 0.3,
+        "cachedInputPer1M": 0.15,
         "outputPer1M": 15
       },
-      "contextWindow": "1M (2M 可选)",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 87%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
       "sourceType": "github_release",
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
@@ -72,35 +72,35 @@
         "发布官方版本 rust-v0.177.4，详见 GitHub Release 说明。"
       ],
       "rawExcerpt": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4\n\n\n\n",
-      "previousGen": "GPT-5.2 Codex / GPT-5",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
-          "上下文从 5.2 的 272K 扩展至 400K，长终端会话与多轮 IDE 工具链执行稳定性显著增强",
-          "原生沙箱隔离（macOS Seatbelt / Linux Landlock）+ 90% Prompt Cache 折扣（$0.175/1M）"
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
         ],
         "cons": [
-          "深度推理思考 Token 计入 $14/1M 输出计费，复杂任务思考倍率约 1.7x–2.5x"
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
         ]
       },
       "metrics": {
-        "ttftMs": 980,
-        "tps": 96,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.88,
-        "avgTurnsPerTask": 1.35
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 1.75,
-        "cachedInputPer1M": 0.175,
-        "outputPer1M": 14
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
       },
-      "contextWindow": "400K",
-      "tokenImpact": "基准 $1.75/1M 输入，Pass@1 约 88%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "catalogModelId": "codex-cli-gpt53",
+      "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
@@ -121,35 +121,35 @@
         "Release 0.178.0-alpha.5"
       ],
       "rawExcerpt": "Release 0.178.0-alpha.5\n\n",
-      "previousGen": "GPT-5.2 Codex / GPT-5",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
-          "上下文从 5.2 的 272K 扩展至 400K，长终端会话与多轮 IDE 工具链执行稳定性显著增强",
-          "原生沙箱隔离（macOS Seatbelt / Linux Landlock）+ 90% Prompt Cache 折扣（$0.175/1M）"
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
         ],
         "cons": [
-          "深度推理思考 Token 计入 $14/1M 输出计费，复杂任务思考倍率约 1.7x–2.5x"
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
         ]
       },
       "metrics": {
-        "ttftMs": 980,
-        "tps": 96,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.88,
-        "avgTurnsPerTask": 1.35
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 1.75,
-        "cachedInputPer1M": 0.175,
-        "outputPer1M": 14
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
       },
-      "contextWindow": "400K",
-      "tokenImpact": "基准 $1.75/1M 输入，Pass@1 约 88%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
-      "catalogModelId": "codex-cli-gpt53",
+      "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
@@ -170,35 +170,35 @@
         "Release 0.178.0-alpha.4"
       ],
       "rawExcerpt": "Release 0.178.0-alpha.4\n\n",
-      "previousGen": "GPT-5.2 Codex / GPT-5",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
-          "上下文从 5.2 的 272K 扩展至 400K，长终端会话与多轮 IDE 工具链执行稳定性显著增强",
-          "原生沙箱隔离（macOS Seatbelt / Linux Landlock）+ 90% Prompt Cache 折扣（$0.175/1M）"
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
         ],
         "cons": [
-          "深度推理思考 Token 计入 $14/1M 输出计费，复杂任务思考倍率约 1.7x–2.5x"
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
         ]
       },
       "metrics": {
-        "ttftMs": 980,
-        "tps": 96,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.88,
-        "avgTurnsPerTask": 1.35
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 1.75,
-        "cachedInputPer1M": 0.175,
-        "outputPer1M": 14
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
       },
-      "contextWindow": "400K",
-      "tokenImpact": "基准 $1.75/1M 输入，Pass@1 约 88%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
-      "catalogModelId": "codex-cli-gpt53",
+      "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
@@ -225,28 +225,28 @@
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
       "vsPrevious": {
         "pros": [
-          "Gemini 4 世代在端到端响应速度与多模态前端代码还原度上大幅超越 2.5/3.x 系列",
-          "配合 Gemini CLI（需付费 API Key）与 Antigravity CLI，全仓上下文吞吐体验极佳"
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
         ],
         "cons": [
-          "经典开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或切换 Antigravity CLI"
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
         ]
       },
       "metrics": {
-        "ttftMs": 820,
-        "tps": 112,
+        "ttftMs": 780,
+        "tps": 115,
         "reasoningOverhead": 1.45,
-        "passAt1": 0.87,
-        "avgTurnsPerTask": 1.4
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
       },
       "pricing": {
         "currency": "USD",
         "inputPer1M": 3,
-        "cachedInputPer1M": 0.3,
+        "cachedInputPer1M": 0.15,
         "outputPer1M": 15
       },
-      "contextWindow": "1M (2M 可选)",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 87%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
       "sourceType": "github_release",
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
@@ -273,35 +273,35 @@
         "Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)"
       ],
       "rawExcerpt": "## New Features\n\n- GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)\n\n## Bug Fixes\n\n- Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276)\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.1...rust-v0.177.3\n\n\n",
-      "previousGen": "GPT-5.2 Codex / GPT-5",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
-          "上下文从 5.2 的 272K 扩展至 400K，长终端会话与多轮 IDE 工具链执行稳定性显著增强",
-          "原生沙箱隔离（macOS Seatbelt / Linux Landlock）+ 90% Prompt Cache 折扣（$0.175/1M）"
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
         ],
         "cons": [
-          "深度推理思考 Token 计入 $14/1M 输出计费，复杂任务思考倍率约 1.7x–2.5x"
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
         ]
       },
       "metrics": {
-        "ttftMs": 980,
-        "tps": 96,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.88,
-        "avgTurnsPerTask": 1.35
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 1.75,
-        "cachedInputPer1M": 0.175,
-        "outputPer1M": 14
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
       },
-      "contextWindow": "400K",
-      "tokenImpact": "基准 $1.75/1M 输入，Pass@1 约 88%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "catalogModelId": "codex-cli-gpt53",
+      "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
@@ -328,11 +328,11 @@
       "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
-          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
         ]
       },
       "metrics": {
@@ -357,6 +357,39 @@
       "verified": true
     },
     {
+      "id": "or-openai-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:42:30.000Z",
+      "toolName": "OpenAI: GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1.05M Context",
+      "title": "OpenAI: GPT-6.3 Astra 上线发布",
+      "changeType": "major",
+      "summary": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professio",
+      "highlights": [
+        "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professio"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $8/1M · 缓存 $0.4/1M · 输出 $40/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/openai/gpt-6.3-astra",
+      "verified": true
+    },
+    {
       "id": "gh-openai-codex-rust-v0-177-1",
       "date": "2026-12-11",
       "publishedAt": "2026-12-11T05:52:49Z",
@@ -374,35 +407,35 @@
         "发布官方版本 rust-v0.177.1，详见 GitHub Release 说明。"
       ],
       "rawExcerpt": "\n\n## Changelog\n\nFull Changelog: https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1\n\n\n\n",
-      "previousGen": "GPT-5.2 Codex / GPT-5",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
-          "上下文从 5.2 的 272K 扩展至 400K，长终端会话与多轮 IDE 工具链执行稳定性显著增强",
-          "原生沙箱隔离（macOS Seatbelt / Linux Landlock）+ 90% Prompt Cache 折扣（$0.175/1M）"
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
         ],
         "cons": [
-          "深度推理思考 Token 计入 $14/1M 输出计费，复杂任务思考倍率约 1.7x–2.5x"
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
         ]
       },
       "metrics": {
-        "ttftMs": 980,
-        "tps": 96,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.88,
-        "avgTurnsPerTask": 1.35
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 1.75,
-        "cachedInputPer1M": 0.175,
-        "outputPer1M": 14
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
       },
-      "contextWindow": "400K",
-      "tokenImpact": "基准 $1.75/1M 输入，Pass@1 约 88%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
-      "catalogModelId": "codex-cli-gpt53",
+      "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
@@ -429,28 +462,28 @@
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
       "vsPrevious": {
         "pros": [
-          "Gemini 4 世代在端到端响应速度与多模态前端代码还原度上大幅超越 2.5/3.x 系列",
-          "配合 Gemini CLI（需付费 API Key）与 Antigravity CLI，全仓上下文吞吐体验极佳"
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
         ],
         "cons": [
-          "经典开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或切换 Antigravity CLI"
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
         ]
       },
       "metrics": {
-        "ttftMs": 820,
-        "tps": 112,
+        "ttftMs": 780,
+        "tps": 115,
         "reasoningOverhead": 1.45,
-        "passAt1": 0.87,
-        "avgTurnsPerTask": 1.4
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
       },
       "pricing": {
         "currency": "USD",
         "inputPer1M": 3,
-        "cachedInputPer1M": 0.3,
+        "cachedInputPer1M": 0.15,
         "outputPer1M": 15
       },
-      "contextWindow": "1M (2M 可选)",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 87%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
       "sourceType": "github_release",
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada",
@@ -481,11 +514,11 @@
       "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
-          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
         ]
       },
       "metrics": {
@@ -533,28 +566,28 @@
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
       "vsPrevious": {
         "pros": [
-          "Gemini 4 世代在端到端响应速度与多模态前端代码还原度上大幅超越 2.5/3.x 系列",
-          "配合 Gemini CLI（需付费 API Key）与 Antigravity CLI，全仓上下文吞吐体验极佳"
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
         ],
         "cons": [
-          "经典开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或切换 Antigravity CLI"
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
         ]
       },
       "metrics": {
-        "ttftMs": 820,
-        "tps": 112,
+        "ttftMs": 780,
+        "tps": 115,
         "reasoningOverhead": 1.45,
-        "passAt1": 0.87,
-        "avgTurnsPerTask": 1.4
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
       },
       "pricing": {
         "currency": "USD",
         "inputPer1M": 3,
-        "cachedInputPer1M": 0.3,
+        "cachedInputPer1M": 0.15,
         "outputPer1M": 15
       },
-      "contextWindow": "1M (2M 可选)",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 87%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
       "sourceType": "github_release",
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
@@ -613,11 +646,11 @@
       "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
-          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
         ]
       },
       "metrics": {
@@ -693,11 +726,11 @@
       "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
-          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
         ]
       },
       "metrics": {
@@ -719,6 +752,39 @@
       "sourceName": "GitHub · anthropics/claude-code",
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "catalogModelId": "claude-code-sonnet55",
+      "verified": true
+    },
+    {
+      "id": "or-google-gemini-nano-banana-3",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-08T17:02:46.000Z",
+      "toolName": "Google: Nano Banana 3",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "131K Context",
+      "title": "Google: Nano Banana 3 上线发布",
+      "changeType": "major",
+      "summary": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional t",
+      "highlights": [
+        "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional t"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.5,
+        "cachedInputPer1M": 0,
+        "outputPer1M": 7.5
+      },
+      "contextWindow": "131K",
+      "tokenImpact": "实时 API 单价：输入 $1.5/1M · 输出 $7.5/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/google/gemini-nano-banana-3",
       "verified": true
     },
     {
@@ -745,11 +811,11 @@
       "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
-          "Sonnet 5.5 相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
-          "全系升级至原生 1M 上下文与更稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
         ],
         "cons": [
-          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20），高并发未命中缓存时需控上下文"
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
         ]
       },
       "metrics": {
@@ -904,31 +970,12 @@
         "任务类型：image-text-to-text · 累计下载 196379 · 点赞 1036",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
-      "previousGen": "Qwen3-235B / Qwen3.5",
-      "vsPrevious": {
-        "pros": [
-          "Qwen3.8 家族引入 n-gram / Flash-Next 加速层，吞吐与前端代码生成稳定性显著优于 Qwen3 初代",
-          "27B 稠密版保留 Apache 2.0 协议，适合单卡/工作站本地微调部署"
-        ],
-        "cons": [
-          "旗舰 MoE 版开启深度思考后输出延迟略升，网关层需按场景动态开关 thinking"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 620,
-        "tps": 102,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.85,
-        "avgTurnsPerTask": 1.5
-      },
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 2.4,
-        "cachedInputPer1M": 0.5,
-        "outputPer1M": 9.6
-      },
-      "contextWindow": "256K (1M 长文本版)",
-      "tokenImpact": "参考同系 API 单价：¥2.4/1M 输入，支持私有化部署控本",
+      "previousGen": "上一代同系列开源权重",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "开源权重可私有化部署，边际 Token 成本取决于并发 GPU 利用率。",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · Qwen",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
@@ -951,34 +998,15 @@
       "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 290818，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B",
-        "任务类型：image-text-to-text · 累计下载 290818 · 点赞 9417",
+        "任务类型：image-text-to-text · 累计下载 290818 · 点赞 9439",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
-      "previousGen": "Qwen3-235B / Qwen3.5",
-      "vsPrevious": {
-        "pros": [
-          "Qwen3.8 家族引入 n-gram / Flash-Next 加速层，吞吐与前端代码生成稳定性显著优于 Qwen3 初代",
-          "27B 稠密版保留 Apache 2.0 协议，适合单卡/工作站本地微调部署"
-        ],
-        "cons": [
-          "旗舰 MoE 版开启深度思考后输出延迟略升，网关层需按场景动态开关 thinking"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 620,
-        "tps": 102,
-        "reasoningOverhead": 1.7,
-        "passAt1": 0.85,
-        "avgTurnsPerTask": 1.5
-      },
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 2.4,
-        "cachedInputPer1M": 0.5,
-        "outputPer1M": 9.6
-      },
-      "contextWindow": "256K (1M 长文本版)",
-      "tokenImpact": "参考同系 API 单价：¥2.4/1M 输入，支持私有化部署控本",
+      "previousGen": "上一代同系列开源权重",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "开源权重可私有化部署，边际 Token 成本取决于并发 GPU 利用率。",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · Qwen",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",

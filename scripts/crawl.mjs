@@ -303,6 +303,96 @@ async function crawlHuggingFaceOrgs(catalogMap, sourceHealth) {
   return entries;
 }
 
+async function crawlOpenRouterModels(sourceHealth) {
+  const entries = [];
+  const vendorRules = [
+    { prefix: 'openai/', vendor: 'OpenAI', region: 'global', category: 'coding-agent', categoryLabel: '产研编码工具', spotlight: true },
+    { prefix: 'anthropic/', vendor: 'Anthropic', region: 'global', category: 'coding-agent', categoryLabel: '产研编码工具', spotlight: true },
+    { prefix: 'google/', vendor: 'Google', region: 'global', category: 'coding-agent', categoryLabel: '产研编码工具', spotlight: true },
+    { prefix: 'deepseek/', vendor: '深度求索 DeepSeek', region: 'domestic', category: 'domestic-reasoning', categoryLabel: '国内 · 通用推理与对话', spotlight: false },
+    { prefix: 'qwen/', vendor: '阿里云 通义千问', region: 'domestic', category: 'domestic-reasoning', categoryLabel: '国内 · 通用推理与对话', spotlight: false },
+    { prefix: 'z-ai/', vendor: '智谱 AI', region: 'domestic', category: 'domestic-reasoning', categoryLabel: '国内 · 通用推理与对话', spotlight: false },
+    { prefix: 'minimax/', vendor: 'MiniMax', region: 'domestic', category: 'domestic-reasoning', categoryLabel: '国内 · 通用推理与对话', spotlight: false },
+    { prefix: 'moonshotai/', vendor: '月之暗面 Moonshot', region: 'domestic', category: 'domestic-reasoning', categoryLabel: '国内 · 通用推理与对话', spotlight: false },
+    { prefix: 'stepfun/', vendor: '阶跃星辰 StepFun', region: 'domestic', category: 'domestic-reasoning', categoryLabel: '国内 · 通用推理与对话', spotlight: false },
+    { prefix: 'xiaomi/', vendor: '小米大模型', region: 'domestic', category: 'domestic-reasoning', categoryLabel: '国内 · 通用推理与对话', spotlight: false }
+  ];
+
+  try {
+    const data = await fetchJson('https://openrouter.ai/api/v1/models');
+    const rawModels = (data.data || [])
+      .filter((m) => m.id && m.created && !/:(batch|free|tee|extended)$/i.test(m.id) && !m.id.startsWith('~'))
+      .sort((a, b) => (b.created || 0) - (a.created || 0));
+
+    let count = 0;
+    for (const m of rawModels) {
+      const rule = vendorRules.find((r) => m.id.startsWith(r.prefix));
+      if (!rule) continue;
+
+      const publishedAt = new Date(m.created * 1000).toISOString();
+      const date = toBeijingDateString(publishedAt);
+      const in1M = +(Number(m.pricing?.prompt || 0) * 1e6).toFixed(3);
+      const out1M = +(Number(m.pricing?.completion || 0) * 1e6).toFixed(3);
+      const cache1M = +(Number(m.pricing?.input_cache_read || 0) * 1e6).toFixed(3);
+      const ctxLabel = m.context_length >= 1000000 ? `${(m.context_length / 1000000).toFixed(2).replace(/\.00$/, '')}M` : `${Math.round((m.context_length || 0) / 1000)}K`;
+      const cat = rule.region === 'domestic'
+        ? inferDomesticCategory(m.id, rule.category, rule.categoryLabel)
+        : { category: rule.category, categoryLabel: rule.categoryLabel };
+
+      const highlights = extractHighlightsFromNotes(m.description || '', 3);
+      entries.push({
+        id: `or-${m.id}`.replace(/[^a-zA-Z0-9_-]/g, '-'),
+        date,
+        publishedAt,
+        toolName: m.name || m.id,
+        vendor: rule.vendor,
+        region: rule.region,
+        category: cat.category,
+        categoryLabel: cat.categoryLabel,
+        spotlight: rule.spotlight,
+        version: `${ctxLabel} Context`,
+        title: `${m.name || m.id} 上线发布`,
+        changeType: 'major',
+        summary: highlights[0] || `${rule.vendor} 发布新模型 ${m.name || m.id}，上下文窗口 ${ctxLabel}。`,
+        highlights: highlights.length > 0 ? highlights : [`模型标识：${m.id}`, `上下文窗口：${ctxLabel}`],
+        previousGen: '上一代同系列基座模型',
+        vsPrevious: null,
+        metrics: null,
+        pricing: { currency: 'USD', inputPer1M: in1M, cachedInputPer1M: cache1M, outputPer1M: out1M },
+        contextWindow: ctxLabel,
+        tokenImpact: `实时 API 单价：输入 $${in1M}/1M${cache1M > 0 ? ` · 缓存 $${cache1M}/1M` : ''} · 输出 $${out1M}/1M`,
+        sourceType: 'model_registry',
+        sourceName: 'OpenRouter · Live Model Registry',
+        sourceUrl: `https://openrouter.ai/${m.id}`,
+        verified: true
+      });
+      count += 1;
+      if (count >= 24) break;
+    }
+
+    sourceHealth.push({
+      id: 'openrouter-models',
+      label: 'OpenRouter Live Model Registry (GPT-6 / Gemini 4 / Claude 5.5 / 国产最新)',
+      type: 'Live Model Registry',
+      status: 'ok',
+      itemCount: count,
+      url: 'https://openrouter.ai/models'
+    });
+  } catch (err) {
+    sourceHealth.push({
+      id: 'openrouter-models',
+      label: 'OpenRouter Live Model Registry',
+      type: 'Live Model Registry',
+      status: 'error',
+      error: err.message,
+      itemCount: 0,
+      url: 'https://openrouter.ai/models'
+    });
+  }
+
+  return entries;
+}
+
 async function loadExistingDaily(date) {
   const filePath = path.join(DAILY_DIR, `${date}.json`);
   try {
@@ -323,15 +413,16 @@ async function runCrawl() {
   const catalogMap = buildCatalogMap(catalog);
   const sourceHealth = [];
 
-  console.log('开始抓取权威信源 (GitHub Releases / 官方 RSS / HuggingFace 官方组织)...');
-  const [ghItems, rssItems, hfItems] = await Promise.all([
+  console.log('开始抓取权威信源 (GitHub Releases / 官方 RSS / HuggingFace / 实时模型榜)...');
+  const [ghItems, rssItems, hfItems, orItems] = await Promise.all([
     crawlGithubReleases(catalogMap, sourceHealth),
     crawlOfficialRss(sourceHealth),
-    crawlHuggingFaceOrgs(catalogMap, sourceHealth)
+    crawlHuggingFaceOrgs(catalogMap, sourceHealth),
+    crawlOpenRouterModels(sourceHealth)
   ]);
 
-  const allFetched = [...ghItems, ...rssItems, ...hfItems];
-  console.log(`抓取完成：GitHub ${ghItems.length} 条，官方 RSS ${rssItems.length} 条，HuggingFace ${hfItems.length} 条。`);
+  const allFetched = [...ghItems, ...rssItems, ...hfItems, ...orItems];
+  console.log(`抓取完成：GitHub ${ghItems.length} 条，官方 RSS ${rssItems.length} 条，HuggingFace ${hfItems.length} 条，实时模型榜 ${orItems.length} 条。`);
 
   // 按天聚合，并与历史归档合并去重
   const byDate = new Map();

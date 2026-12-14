@@ -1,7 +1,40 @@
 {
   "date": "2026-11-10",
-  "updatedAt": "2026-12-14T10:11:52.401Z",
+  "updatedAt": "2026-12-14T11:49:15.253Z",
   "items": [
+    {
+      "id": "or-anthropic-claude-fable-5-2",
+      "date": "2026-11-10",
+      "publishedAt": "2026-11-09T19:49:41.000Z",
+      "toolName": "Anthropic: Claude Fable 5.2",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1M Context",
+      "title": "Anthropic: Claude Fable 5.2 上线发布",
+      "changeType": "major",
+      "summary": "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it compl",
+      "highlights": [
+        "Claude Fable 5.2 is Anthropic's most capable model for the most demanding technical work, with gains over Fable 5.1 in coding, reasoning, and vision. In prerelease testing it compl"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.2,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "实时 API 单价：输入 $8/1M · 缓存 $0.2/1M · 输出 $40/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-fable-5.2",
+      "verified": true
+    },
     {
       "id": "hf-deepseek-ai-DeepSeek-V4-1-Flash-1017",
       "date": "2026-11-10",
@@ -18,17 +51,17 @@
       "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1017，下载量 508849，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "任务类型：image-text-to-text · 累计下载 508849 · 点赞 5926",
+        "任务类型：image-text-to-text · 累计下载 508849 · 点赞 5932",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",
       "vsPrevious": {
         "pros": [
-          "升级至 1.6T MoE（约 49B 激活）+ 原生 1M 稀疏注意力上下文，KV-Cache 显存占用大幅降低",
-          "MIT 开源协议 + 极低 API 单价，逻辑推理与复杂后端编码能力逼近海外旗舰"
+          "1.6T MoE（约 49B 激活）+ 原生 1M 稀疏注意力上下文，KV-Cache 显存占用大幅降低",
+          "MIT 开源协议 + 极低 API 单价，逻辑推理与复杂后端编码能力稳居国内前列"
         ],
         "cons": [
-          "深度思考链输出占比约 2.1x，交互型强实时场景建议选用 V4.1 Flash 档位"
+          "深度思考链输出占比约 2.1x，交互型强实时场景建议选用 Flash 档位"
         ]
       },
       "metrics": {

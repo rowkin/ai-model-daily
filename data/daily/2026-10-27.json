@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-27",
+  "updatedAt": "2026-12-14T11:49:15.267Z",
+  "items": [
+    {
+      "id": "or-openai-gpt-6-1-terra-pro",
+      "date": "2026-10-27",
+      "publishedAt": "2026-10-26T18:15:56.000Z",
+      "toolName": "OpenAI: GPT-6.1 Terra Pro",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1.05M Context",
+      "title": "OpenAI: GPT-6.1 Terra Pro 上线发布",
+      "changeType": "major",
+      "summary": "GPT-6.1 Terra Pro is the same underlying model as GPT-6.1 Terra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far",
+      "highlights": [
+        "GPT-6.1 Terra Pro is the same underlying model as GPT-6.1 Terra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1,
+        "cachedInputPer1M": 0.05,
+        "outputPer1M": 5
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $1/1M · 缓存 $0.05/1M · 输出 $5/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/openai/gpt-6.1-terra-pro",
+      "verified": true
+    }
+  ]
+}

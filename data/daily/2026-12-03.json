@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-14T11:49:15.212Z",
+  "items": [
+    {
+      "id": "or-minimax-minimax-m4",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T15:24:49.000Z",
+      "toolName": "MiniMax: MiniMax M4",
+      "vendor": "MiniMax",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1M Context",
+      "title": "MiniMax: MiniMax M4 上线发布",
+      "changeType": "major",
+      "summary": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including comp",
+      "highlights": [
+        "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including comp"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 0.8,
+        "cachedInputPer1M": 0.05,
+        "outputPer1M": 3.1
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "实时 API 单价：输入 $0.8/1M · 缓存 $0.05/1M · 输出 $3.1/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/minimax/minimax-m4",
+      "verified": true
+    }
+  ]
+}

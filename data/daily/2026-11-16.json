@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-16",
+  "updatedAt": "2026-12-14T11:49:15.233Z",
+  "items": [
+    {
+      "id": "or-qwen-qwen4-max",
+      "date": "2026-11-16",
+      "publishedAt": "2026-11-16T02:18:46.000Z",
+      "toolName": "Qwen: Qwen4 Max",
+      "vendor": "阿里云 通义千问",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1M Context",
+      "title": "Qwen: Qwen4 Max 上线发布",
+      "changeType": "major",
+      "summary": "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default",
+      "highlights": [
+        "Qwen4 Max is the flagship model in Alibaba's Qwen4 series. It accepts text, image, and video input and returns text, with a 1M-token context window and reasoning enabled by default"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.425,
+        "cachedInputPer1M": 0.071,
+        "outputPer1M": 4.275
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "实时 API 单价：输入 $1.425/1M · 缓存 $0.071/1M · 输出 $4.275/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/qwen/qwen4-max",
+      "verified": true
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "label": "2026 第51周 (12-14 ~ 12-20)",
   "weekStart": "2026-12-14",
   "weekEnd": "2026-12-20",
-  "updatedAt": "2026-12-14T10:11:52.415Z",
+  "updatedAt": "2026-12-14T11:49:15.289Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261214-g1ae374fd5",
@@ -27,28 +27,28 @@
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
       "vsPrevious": {
         "pros": [
-          "Gemini 4 世代在端到端响应速度与多模态前端代码还原度上大幅超越 2.5/3.x 系列",
-          "配合 Gemini CLI（需付费 API Key）与 Antigravity CLI，全仓上下文吞吐体验极佳"
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
         ],
         "cons": [
-          "经典开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或切换 Antigravity CLI"
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
         ]
       },
       "metrics": {
-        "ttftMs": 820,
-        "tps": 112,
+        "ttftMs": 780,
+        "tps": 115,
         "reasoningOverhead": 1.45,
-        "passAt1": 0.87,
-        "avgTurnsPerTask": 1.4
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
       },
       "pricing": {
         "currency": "USD",
         "inputPer1M": 3,
-        "cachedInputPer1M": 0.3,
+        "cachedInputPer1M": 0.15,
         "outputPer1M": 15
       },
-      "contextWindow": "1M (2M 可选)",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 87%",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
       "sourceType": "github_release",
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
@@ -74,31 +74,12 @@
         "任务类型：text-generation · 累计下载 61210 · 点赞 506",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
-      "previousGen": "Doubao-1.5-Pro",
-      "vsPrevious": {
-        "pros": [
-          "输入单价极具竞争力（¥0.8/1M），原生支持 256K 上下文与多模态理解",
-          "火山方舟高并发吞吐与限流配额充足，适合大规模在线业务调用"
-        ],
-        "cons": [
-          "超复杂多文件架构重构场景稳定性略逊于专精编码模型"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 520,
-        "tps": 120,
-        "reasoningOverhead": 1.6,
-        "passAt1": 0.8,
-        "avgTurnsPerTask": 1.7
-      },
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 0.8,
-        "cachedInputPer1M": 0.16,
-        "outputPer1M": 8
-      },
-      "contextWindow": "256K",
-      "tokenImpact": "参考同系 API 单价：¥0.8/1M 输入，支持私有化部署控本",
+      "previousGen": "上一代同系列开源权重",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "开源权重可私有化部署，边际 Token 成本取决于并发 GPU 利用率。",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · ByteDance-Seed",
       "sourceUrl": "https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct",
@@ -124,31 +105,12 @@
         "任务类型：text-generation · 累计下载 3932 · 点赞 69",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
-      "previousGen": "Doubao-1.5-Pro",
-      "vsPrevious": {
-        "pros": [
-          "输入单价极具竞争力（¥0.8/1M），原生支持 256K 上下文与多模态理解",
-          "火山方舟高并发吞吐与限流配额充足，适合大规模在线业务调用"
-        ],
-        "cons": [
-          "超复杂多文件架构重构场景稳定性略逊于专精编码模型"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 520,
-        "tps": 120,
-        "reasoningOverhead": 1.6,
-        "passAt1": 0.8,
-        "avgTurnsPerTask": 1.7
-      },
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 0.8,
-        "cachedInputPer1M": 0.16,
-        "outputPer1M": 8
-      },
-      "contextWindow": "256K",
-      "tokenImpact": "参考同系 API 单价：¥0.8/1M 输入，支持私有化部署控本",
+      "previousGen": "上一代同系列开源权重",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "开源权重可私有化部署，边际 Token 成本取决于并发 GPU 利用率。",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · ByteDance-Seed",
       "sourceUrl": "https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base",
@@ -174,31 +136,12 @@
         "任务类型：text-generation · 累计下载 603 · 点赞 56",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
-      "previousGen": "Doubao-1.5-Pro",
-      "vsPrevious": {
-        "pros": [
-          "输入单价极具竞争力（¥0.8/1M），原生支持 256K 上下文与多模态理解",
-          "火山方舟高并发吞吐与限流配额充足，适合大规模在线业务调用"
-        ],
-        "cons": [
-          "超复杂多文件架构重构场景稳定性略逊于专精编码模型"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 520,
-        "tps": 120,
-        "reasoningOverhead": 1.6,
-        "passAt1": 0.8,
-        "avgTurnsPerTask": 1.7
-      },
-      "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 0.8,
-        "cachedInputPer1M": 0.16,
-        "outputPer1M": 8
-      },
-      "contextWindow": "256K",
-      "tokenImpact": "参考同系 API 单价：¥0.8/1M 输入，支持私有化部署控本",
+      "previousGen": "上一代同系列开源权重",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "开源权重可私有化部署，边际 Token 成本取决于并发 GPU 利用率。",
       "sourceType": "huggingface_org",
       "sourceName": "HuggingFace · ByteDance-Seed",
       "sourceUrl": "https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Base-woSyn",

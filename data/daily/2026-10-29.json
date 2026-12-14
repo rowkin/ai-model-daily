@@ -1,0 +1,105 @@
+{
+  "date": "2026-10-29",
+  "updatedAt": "2026-12-14T11:49:15.263Z",
+  "items": [
+    {
+      "id": "or-openai-gpt-5-6-cyber",
+      "date": "2026-10-29",
+      "publishedAt": "2026-10-29T15:20:56.000Z",
+      "toolName": "OpenAI: GPT-5.6 Cyber",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "400K Context",
+      "title": "OpenAI: GPT-5.6 Cyber 上线发布",
+      "changeType": "major",
+      "summary": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It acce",
+      "highlights": [
+        "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It acce"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 12.5,
+        "cachedInputPer1M": 1.25,
+        "outputPer1M": 75
+      },
+      "contextWindow": "400K",
+      "tokenImpact": "实时 API 单价：输入 $12.5/1M · 缓存 $1.25/1M · 输出 $75/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/openai/gpt-5.6-cyber",
+      "verified": true
+    },
+    {
+      "id": "or-anthropic-claude-mythos-5",
+      "date": "2026-10-29",
+      "publishedAt": "2026-10-29T15:20:54.000Z",
+      "toolName": "Anthropic: Claude Mythos 5",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1M Context",
+      "title": "Anthropic: Claude Mythos 5 上线发布",
+      "changeType": "major",
+      "summary": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for d",
+      "highlights": [
+        "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for d"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 10,
+        "cachedInputPer1M": 1,
+        "outputPer1M": 50
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "实时 API 单价：输入 $10/1M · 缓存 $1/1M · 输出 $50/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-mythos-5",
+      "verified": true
+    },
+    {
+      "id": "or-anthropic-claude-mythos-5-1",
+      "date": "2026-10-29",
+      "publishedAt": "2026-10-29T15:20:52.000Z",
+      "toolName": "Anthropic: Claude Mythos 5.1",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1M Context",
+      "title": "Anthropic: Claude Mythos 5.1 上线发布",
+      "changeType": "major",
+      "summary": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) f",
+      "highlights": [
+        "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) f"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 10,
+        "cachedInputPer1M": 0.25,
+        "outputPer1M": 50
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "实时 API 单价：输入 $10/1M · 缓存 $0.25/1M · 输出 $50/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+      "verified": true
+    }
+  ]
+}

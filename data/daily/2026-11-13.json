@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-13",
+  "updatedAt": "2026-12-14T11:49:15.242Z",
+  "items": [
+    {
+      "id": "or-google-gemini-4-hydrogen",
+      "date": "2026-11-13",
+      "publishedAt": "2026-11-12T18:01:00.000Z",
+      "toolName": "Google: Gemini 4 Hydrogen",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1.05M Context",
+      "title": "Google: Gemini 4 Hydrogen 上线发布",
+      "changeType": "major",
+      "summary": "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower co",
+      "highlights": [
+        "Gemini 4 Hydrogen is the high-efficiency workhorse model of the Gemini 4 family from Google, built for high-throughput agentic workflows, coding and multi-model routing at lower co"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.5,
+        "cachedInputPer1M": 0.075,
+        "outputPer1M": 7.5
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $1.5/1M · 缓存 $0.075/1M · 输出 $7.5/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/google/gemini-4-hydrogen",
+      "verified": true
+    }
+  ]
+}
