@@ -1,8 +1,106 @@
 {
   "monthKey": "2026-12",
   "label": "2026年12月",
-  "updatedAt": "2026-12-15T03:34:46.067Z",
+  "updatedAt": "2026-12-15T07:36:08.883Z",
   "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-179-0-alpha-3",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T04:06:58Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.179.0-alpha.3",
+      "title": "OpenAI Codex CLI rust-v0.179.0-alpha.3 (0.179.0-alpha.3)",
+      "changeType": "patch",
+      "summary": "Release 0.179.0-alpha.3",
+      "highlights": [
+        "Release 0.179.0-alpha.3"
+      ],
+      "rawExcerpt": "Release 0.179.0-alpha.3\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-178-0-alpha-5-2",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T03:44:50Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.178.0-alpha.5.2",
+      "title": "OpenAI Codex CLI rust-v0.178.0-alpha.5.2 (0.178.0-alpha.5.2)",
+      "changeType": "patch",
+      "summary": "Release 0.178.0-alpha.5.2",
+      "highlights": [
+        "Release 0.178.0-alpha.5.2"
+      ],
+      "rawExcerpt": "Release 0.178.0-alpha.5.2\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261215-ga637190d5",
       "date": "2026-12-15",
@@ -1487,7 +1585,7 @@
       "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 0，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "任务类型：image-text-to-text · 累计下载 0 · 点赞 2157",
+        "任务类型：image-text-to-text · 累计下载 0 · 点赞 2348",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",
@@ -1543,12 +1641,12 @@
       "metrics": null,
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 0.08,
-        "cachedInputPer1M": 0.006,
-        "outputPer1M": 0.1
+        "inputPer1M": 0.018,
+        "cachedInputPer1M": 0.003,
+        "outputPer1M": 0.2
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.08/1M · 缓存 $0.006/1M · 输出 $0.1/1M",
+      "tokenImpact": "实时 API 单价：输入 $0.018/1M · 缓存 $0.003/1M · 输出 $0.2/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
@@ -1779,7 +1877,7 @@
       "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 207607，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B-FP8",
-        "任务类型：image-text-to-text · 累计下载 207607 · 点赞 1058",
+        "任务类型：image-text-to-text · 累计下载 207607 · 点赞 1060",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -1810,7 +1908,7 @@
       "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 313071，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B",
-        "任务类型：image-text-to-text · 累计下载 313071 · 点赞 9658",
+        "任务类型：image-text-to-text · 累计下载 313071 · 点赞 9693",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -2116,7 +2214,7 @@
       "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 363241，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3",
-        "任务类型：image-text-to-text · 累计下载 363241 · 点赞 11943",
+        "任务类型：image-text-to-text · 累计下载 363241 · 点赞 11944",
         "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
       ],
       "previousGen": "Kimi-K2",

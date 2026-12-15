@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:34:46.071Z",
+  "updatedAt": "2026-12-15T07:36:08.888Z",
   "antigravity": {
     "title": "Google Antigravity IDE",
     "blogUrl": "https://antigravity.google/blog/",
@@ -229,6 +229,104 @@
       }
     ],
     "updates": [
+      {
+        "id": "gh-openai-codex-rust-v0-179-0-alpha-3",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T04:06:58Z",
+        "toolName": "OpenAI Codex CLI",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "rust-v0.179.0-alpha.3",
+        "title": "OpenAI Codex CLI rust-v0.179.0-alpha.3 (0.179.0-alpha.3)",
+        "changeType": "patch",
+        "summary": "Release 0.179.0-alpha.3",
+        "highlights": [
+          "Release 0.179.0-alpha.3"
+        ],
+        "rawExcerpt": "Release 0.179.0-alpha.3\n\n",
+        "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+        "vsPrevious": {
+          "pros": [
+            "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+            "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+          ],
+          "cons": [
+            "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+          ]
+        },
+        "metrics": {
+          "ttftMs": 1050,
+          "tps": 88,
+          "reasoningOverhead": 1.75,
+          "passAt1": 0.94,
+          "avgTurnsPerTask": 1.15
+        },
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+        "sourceType": "github_release",
+        "sourceName": "GitHub · openai/codex",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+        "catalogModelId": "gpt-63-astra",
+        "verified": true
+      },
+      {
+        "id": "gh-openai-codex-rust-v0-178-0-alpha-5-2",
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T03:44:50Z",
+        "toolName": "OpenAI Codex CLI",
+        "vendor": "OpenAI",
+        "region": "global",
+        "category": "coding-agent",
+        "categoryLabel": "产研编码工具",
+        "spotlight": true,
+        "version": "rust-v0.178.0-alpha.5.2",
+        "title": "OpenAI Codex CLI rust-v0.178.0-alpha.5.2 (0.178.0-alpha.5.2)",
+        "changeType": "patch",
+        "summary": "Release 0.178.0-alpha.5.2",
+        "highlights": [
+          "Release 0.178.0-alpha.5.2"
+        ],
+        "rawExcerpt": "Release 0.178.0-alpha.5.2\n\n",
+        "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+        "vsPrevious": {
+          "pros": [
+            "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+            "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+          ],
+          "cons": [
+            "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+          ]
+        },
+        "metrics": {
+          "ttftMs": 1050,
+          "tps": 88,
+          "reasoningOverhead": 1.75,
+          "passAt1": 0.94,
+          "avgTurnsPerTask": 1.15
+        },
+        "pricing": {
+          "currency": "USD",
+          "inputPer1M": 8,
+          "cachedInputPer1M": 0.4,
+          "outputPer1M": 40
+        },
+        "contextWindow": "1.05M",
+        "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+        "sourceType": "github_release",
+        "sourceName": "GitHub · openai/codex",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+        "catalogModelId": "gpt-63-astra",
+        "verified": true
+      },
       {
         "id": "gh-openai-codex-rust-v0-178-0-alpha-5-1",
         "date": "2026-12-15",
@@ -798,72 +896,6 @@
         "sourceType": "model_registry",
         "sourceName": "OpenRouter · Live Model Registry",
         "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-astra",
-        "verified": true
-      },
-      {
-        "id": "or-openai-gpt-6-2-sol-pro",
-        "date": "2026-11-18",
-        "publishedAt": "2026-11-17T18:00:09.000Z",
-        "toolName": "OpenAI: GPT-6.2 Sol Pro",
-        "vendor": "OpenAI",
-        "region": "global",
-        "category": "coding-agent",
-        "categoryLabel": "产研编码工具",
-        "spotlight": true,
-        "version": "1.05M Context",
-        "title": "OpenAI: GPT-6.2 Sol Pro 上线发布",
-        "changeType": "major",
-        "summary": "GPT-6.2 Sol Pro is the same underlying model as GPT-6.2 Sol, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far mor",
-        "highlights": [
-          "GPT-6.2 Sol Pro is the same underlying model as GPT-6.2 Sol, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Cost note: pro mode spends far mor"
-        ],
-        "previousGen": "上一代同系列基座模型",
-        "vsPrevious": null,
-        "metrics": null,
-        "pricing": {
-          "currency": "USD",
-          "inputPer1M": 2,
-          "cachedInputPer1M": 0.1,
-          "outputPer1M": 10
-        },
-        "contextWindow": "1.05M",
-        "tokenImpact": "实时 API 单价：输入 $2/1M · 缓存 $0.1/1M · 输出 $10/1M",
-        "sourceType": "model_registry",
-        "sourceName": "OpenRouter · Live Model Registry",
-        "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
-        "verified": true
-      },
-      {
-        "id": "or-openai-gpt-6-2-sol",
-        "date": "2026-11-18",
-        "publishedAt": "2026-11-17T17:59:31.000Z",
-        "toolName": "OpenAI: GPT-6.2 Sol",
-        "vendor": "OpenAI",
-        "region": "global",
-        "category": "coding-agent",
-        "categoryLabel": "产研编码工具",
-        "spotlight": true,
-        "version": "1.05M Context",
-        "title": "OpenAI: GPT-6.2 Sol 上线发布",
-        "changeType": "major",
-        "summary": "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suit",
-        "highlights": [
-          "GPT-6.2 Sol is an upgrade to GPT-6.1 Sol from OpenAI, positioned below the flagship GPT-6.2 Astra in the GPT-6.2 series. It is an efficient, versatile model for everyday work, suit"
-        ],
-        "previousGen": "上一代同系列基座模型",
-        "vsPrevious": null,
-        "metrics": null,
-        "pricing": {
-          "currency": "USD",
-          "inputPer1M": 2,
-          "cachedInputPer1M": 0.1,
-          "outputPer1M": 10
-        },
-        "contextWindow": "1.05M",
-        "tokenImpact": "实时 API 单价：输入 $2/1M · 缓存 $0.1/1M · 输出 $10/1M",
-        "sourceType": "model_registry",
-        "sourceName": "OpenRouter · Live Model Registry",
-        "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-sol",
         "verified": true
       }
     ]

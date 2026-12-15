@@ -3,7 +3,7 @@
   "label": "2026 第49周 (11-30 ~ 12-06)",
   "weekStart": "2026-11-30",
   "weekEnd": "2026-12-06",
-  "updatedAt": "2026-12-15T03:34:46.064Z",
+  "updatedAt": "2026-12-15T07:36:08.880Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -354,7 +354,7 @@
       "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 363241，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3",
-        "任务类型：image-text-to-text · 累计下载 363241 · 点赞 11943",
+        "任务类型：image-text-to-text · 累计下载 363241 · 点赞 11944",
         "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
       ],
       "previousGen": "Kimi-K2",
