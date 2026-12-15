@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   toBeijingDateString,
+  isWithinRecentDays,
   getIsoWeekInfo,
   extractHighlightsFromNotes,
   inferDomesticCategory,
@@ -9,6 +10,12 @@ import {
   parseRssItems,
   calibrateCatalogWithArtificialAnalysis
 } from '../scripts/analyzer.mjs';
+
+test('isWithinRecentDays filters dates older than 90 days', () => {
+  assert.equal(isWithinRecentDays('2026-12-01', 90, '2026-12-15'), true);
+  assert.equal(isWithinRecentDays('2026-09-16', 90, '2026-12-15'), true);
+  assert.equal(isWithinRecentDays('2025-12-01', 90, '2026-12-15'), false);
+});
 
 test('getIsoWeekInfo computes ISO week key and Monday-Sunday bounds', () => {
   const info = getIsoWeekInfo('2026-12-14');

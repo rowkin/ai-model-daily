@@ -18,6 +18,17 @@ export function toBeijingDateString(isoOrDate) {
 }
 
 /**
+ * 判断 YYYY-MM-DD 是否处于参考日期近 N 天内（用于控制 dist/daily 构建包体积）
+ */
+export function isWithinRecentDays(dateStr, days = 90, referenceDateStr = null) {
+  const target = new Date(`${dateStr}T00:00:00Z`);
+  const ref = referenceDateStr ? new Date(`${referenceDateStr}T00:00:00Z`) : new Date();
+  if (Number.isNaN(target.getTime()) || Number.isNaN(ref.getTime())) return false;
+  const diffDays = (ref.getTime() - target.getTime()) / 86400000;
+  return diffDays <= days;
+}
+
+/**
  * 将 YYYY-MM-DD 转换为 ISO 周维度信息（周报聚合用）
  */
 export function getIsoWeekInfo(dateStr) {
