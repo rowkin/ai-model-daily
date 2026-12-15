@@ -1,88 +1,413 @@
 {
-  "crawledAt": "2026-12-14T12:54:42.574Z",
-  "count": 2,
+  "crawledAt": "2026-12-15T03:34:46.070Z",
+  "count": 9,
   "items": [
     {
-      "id": "hf-deepseek-ai-DeepSeek-V4-1-Flash-1214",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T11:39:37.000Z",
-      "toolName": "DeepSeek-V4.1-Flash-1214",
-      "vendor": "深度求索 DeepSeek",
-      "region": "domestic",
-      "category": "domestic-reasoning",
-      "categoryLabel": "国内 · 通用推理与对话",
-      "spotlight": false,
-      "version": "image-text-to-text",
-      "title": "DeepSeek-V4.1-Flash-1214 官方权重 / Model Card 更新",
-      "changeType": "feature",
-      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 0，标签：transformers / safetensors / deepseek_v41 / text-generation。",
+      "id": "gh-openai-codex-rust-v0-179-0-alpha-2",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-14T22:08:07Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.179.0-alpha.2",
+      "title": "OpenAI Codex CLI rust-v0.179.0-alpha.2 (0.179.0-alpha.2)",
+      "changeType": "patch",
+      "summary": "Release 0.179.0-alpha.2",
       "highlights": [
-        "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "任务类型：image-text-to-text · 累计下载 0 · 点赞 504",
-        "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
+        "Release 0.179.0-alpha.2"
       ],
-      "previousGen": "DeepSeek-V3 / R1",
+      "rawExcerpt": "Release 0.179.0-alpha.2\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
-          "1.6T MoE（约 49B 激活）+ 原生 1M 稀疏注意力上下文，KV-Cache 显存占用大幅降低",
-          "MIT 开源协议 + 极低 API 单价，逻辑推理与复杂后端编码能力稳居国内前列"
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
         ],
         "cons": [
-          "深度思考链输出占比约 2.1x，交互型强实时场景建议选用 Flash 档位"
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
         ]
       },
       "metrics": {
-        "ttftMs": 950,
-        "tps": 72,
-        "reasoningOverhead": 2.1,
-        "passAt1": 0.86,
-        "avgTurnsPerTask": 1.45
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
       },
       "pricing": {
-        "currency": "CNY",
-        "inputPer1M": 2,
+        "currency": "USD",
+        "inputPer1M": 8,
         "cachedInputPer1M": 0.4,
-        "outputPer1M": 8
+        "outputPer1M": 40
       },
-      "contextWindow": "1M (稀疏注意力)",
-      "tokenImpact": "参考同系 API 单价：¥2/1M 输入，支持私有化部署控本",
-      "sourceType": "huggingface_org",
-      "sourceName": "HuggingFace · deepseek-ai",
-      "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "catalogModelId": "deepseek-v4-pro",
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+      "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
-      "id": "or-deepseek-deepseek-v4-1-flash-1214",
-      "date": "2026-12-14",
-      "publishedAt": "2026-12-14T12:23:00.000Z",
-      "toolName": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "vendor": "深度求索 DeepSeek",
-      "region": "domestic",
-      "category": "domestic-reasoning",
-      "categoryLabel": "国内 · 通用推理与对话",
-      "spotlight": false,
-      "version": "1.05M Context",
-      "title": "DeepSeek: DeepSeek V4.1 Flash 1214 上线发布",
-      "changeType": "major",
-      "summary": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks..",
+      "id": "gh-openai-codex-rust-v0-178-0-alpha-7",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-14T20:04:22Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.178.0-alpha.7",
+      "title": "OpenAI Codex CLI rust-v0.178.0-alpha.7 (0.178.0-alpha.7)",
+      "changeType": "patch",
+      "summary": "Release 0.178.0-alpha.7",
       "highlights": [
-        "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks.."
+        "Release 0.178.0-alpha.7"
       ],
-      "previousGen": "上一代同系列基座模型",
-      "vsPrevious": null,
-      "metrics": null,
+      "rawExcerpt": "Release 0.178.0-alpha.7\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 0.15,
-        "cachedInputPer1M": 0.003,
-        "outputPer1M": 0.6
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.15/1M · 缓存 $0.003/1M · 输出 $0.6/1M",
-      "sourceType": "model_registry",
-      "sourceName": "OpenRouter · Live Model Registry",
-      "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-178-0-alpha-6",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-14T17:36:06Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.178.0-alpha.6",
+      "title": "OpenAI Codex CLI rust-v0.178.0-alpha.6 (0.178.0-alpha.6)",
+      "changeType": "patch",
+      "summary": "Release 0.178.0-alpha.6",
+      "highlights": [
+        "Release 0.178.0-alpha.6"
+      ],
+      "rawExcerpt": "Release 0.178.0-alpha.6\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-178-0-alpha-5-1",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-14T22:14:57Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.178.0-alpha.5.1",
+      "title": "OpenAI Codex CLI rust-v0.178.0-alpha.5.1 (0.178.0-alpha.5.1)",
+      "changeType": "patch",
+      "summary": "Release 0.178.0-alpha.5.1",
+      "highlights": [
+        "Release 0.178.0-alpha.5.1"
+      ],
+      "rawExcerpt": "Release 0.178.0-alpha.5.1\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-google-gemini-cli-v0-75-0-nightly-20261215-ga637190d5",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T01:21:43Z",
+      "toolName": "Google Gemini CLI",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v0.75.0-nightly.20261215.ga637190d5",
+      "title": "Google Gemini CLI v0.75.0-nightly.20261215.ga637190d5 (Release v0.75.0-nightly.20261215.ga637190d5)",
+      "changeType": "feature",
+      "summary": "What's Changed",
+      "highlights": [
+        "What's Changed",
+        "fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802",
+        "fix(core): validate base64 options and paths in command safety by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30738",
+        "fix(core,cli): include bounded sanitized subagent context in /bug reports by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30736"
+      ],
+      "rawExcerpt": "## What's Changed\n* fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802\n* fix(core): validate base64 options and paths in command safety by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30738\n* fix(core,cli): include bounded sanitized subagent context in /bug reports by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30736\n\n## New Contributors\n* @ssabat94 made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30736\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261214.g1ae374fd5...v0.75.0-nightly.20261215.ga637190d5",
+      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
+      "vsPrevious": {
+        "pros": [
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
+        ],
+        "cons": [
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 780,
+        "tps": 115,
+        "reasoningOverhead": 1.45,
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 3,
+        "cachedInputPer1M": 0.15,
+        "outputPer1M": 15
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · google-gemini/gemini-cli",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5",
+      "catalogModelId": "gemini-4-neon",
+      "verified": true
+    },
+    {
+      "id": "gh-google-gemini-cli-v0-74-0-preview-1",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T00:47:53Z",
+      "toolName": "Google Gemini CLI",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v0.74.0-preview.1",
+      "title": "Google Gemini CLI v0.74.0-preview.1 (Release v0.74.0-preview.1)",
+      "changeType": "patch",
+      "summary": "What's Changed",
+      "highlights": [
+        "What's Changed",
+        "fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github."
+      ],
+      "rawExcerpt": "## What's Changed\n* fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0-preview.0...v0.74.0-preview.1",
+      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
+      "vsPrevious": {
+        "pros": [
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
+        ],
+        "cons": [
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 780,
+        "tps": 115,
+        "reasoningOverhead": 1.45,
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 3,
+        "cachedInputPer1M": 0.15,
+        "outputPer1M": 15
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · google-gemini/gemini-cli",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1",
+      "catalogModelId": "gemini-4-neon",
+      "verified": true
+    },
+    {
+      "id": "gh-anthropic-claude-code-v2-1-347",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-14T19:55:28Z",
+      "toolName": "Anthropic Claude Code",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v2.1.347",
+      "title": "Anthropic Claude Code v2.1.347 发布",
+      "changeType": "pricing",
+      "summary": "What's changed",
+      "highlights": [
+        "What's changed",
+        "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+        "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow ",
+        "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)"
+      ],
+      "rawExcerpt": "## What's changed\n\n- Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps\n- Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once\n- Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)\n- Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder\n- Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop\n- Added company sign-in through device management: set `inferenceIdpOidc` and `ANTHROPIC_BASE_URL` in managed settings, and people sign in through your identity provider with no `apiKeyHelper` script\n- Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in `claude -p`, if an admin sets `disableDirectMcpSkills` to `false` in managed settings\n- Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; `CLAUDE_CODE_DISABLE_MCP_TASKS=1` turns them off\n- Added a warning in the last 7 days befor",
+      "previousGen": "Claude Sonnet 4.5",
+      "vsPrevious": {
+        "pros": [
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+        ],
+        "cons": [
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 720,
+        "tps": 95,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.89,
+        "avgTurnsPerTask": 1.3
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 89%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · anthropics/claude-code",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "catalogModelId": "claude-code-sonnet55",
+      "verified": true
+    },
+    {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-15",
+      "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "Meet Skydive",
+      "changeType": "patch",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "highlights": [
+        "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "verified": true
+    },
+    {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-14",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "How teams across MIXI build software with Codex",
+      "changeType": "patch",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "highlights": [
+        "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/business/customer-stories/mixi-codex",
       "verified": true
     }
   ]
