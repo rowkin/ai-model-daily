@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-15T07:36:08.867Z",
+  "updatedAt": "2026-12-15T15:56:58.713Z",
   "items": [
     {
       "id": "gh-anthropic-claude-code-v2-1-340",
@@ -155,13 +155,13 @@
       "category": "global-foundation",
       "categoryLabel": "海外基座模型",
       "ideTag": null,
-      "spotlight": true,
+      "spotlight": false,
       "version": "Official Post",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "changeType": "patch",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\"&gt;Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "changeType": "feature",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\"&gt;Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "highlights": [
-        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\"&gt;Review your 2026 results with Ask Advi"
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\"&gt;Create and edit images in Google Search wit"
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -171,7 +171,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
-      "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "verified": true
     }
   ]

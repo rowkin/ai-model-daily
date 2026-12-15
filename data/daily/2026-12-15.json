@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T07:36:08.864Z",
+  "updatedAt": "2026-12-15T15:56:58.709Z",
   "items": [
     {
       "id": "gh-openai-codex-rust-v0-179-0-alpha-3",
@@ -448,6 +448,35 @@
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
       "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
+      "date": "2026-12-15",
+      "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "toolName": "Google",
+      "vendor": "Google",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": null,
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "3 things we learned from 60 million AI interactions",
+      "changeType": "patch",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\"&gt;AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "highlights": [
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp\"&gt;AI now touches nearly 4 in 5 occupations, but"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Google AI Official Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "verified": true
     },
     {

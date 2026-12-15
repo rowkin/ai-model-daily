@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-15T07:36:08.868Z",
+  "updatedAt": "2026-12-15T15:56:58.714Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -29,6 +29,35 @@
       "sourceType": "official_blog",
       "sourceName": "OpenAI Official News",
       "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "verified": true
+    },
+    {
+      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
+      "date": "2026-12-04",
+      "publishedAt": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "toolName": "Google",
+      "vendor": "Google",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": null,
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "changeType": "pricing",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\"&gt;Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "highlights": [
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\"&gt;Update system instructions and tools m"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Google AI Official Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "verified": true
     },
     {
@@ -91,35 +120,6 @@
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-      "verified": true
-    },
-    {
-      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
-      "date": "2026-12-04",
-      "publishedAt": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "toolName": "Google",
-      "vendor": "Google",
-      "region": "global",
-      "category": "global-foundation",
-      "categoryLabel": "海外基座模型",
-      "ideTag": null,
-      "spotlight": false,
-      "version": "Official Post",
-      "title": "The latest AI news we announced in November 2026",
-      "changeType": "feature",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\"&gt;Here are Google’s latest AI updates from November 2026",
-      "highlights": [
-        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\"&gt;Here are Google’s latest AI updates from Novemb"
-      ],
-      "previousGen": "上一代官方版本",
-      "vsPrevious": null,
-      "metrics": null,
-      "pricing": null,
-      "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
-      "sourceType": "official_blog",
-      "sourceName": "Google AI Official Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "verified": true
     }
   ]
