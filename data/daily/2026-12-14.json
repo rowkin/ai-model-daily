@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-15T15:56:58.710Z",
+  "updatedAt": "2026-12-16T09:43:04.462Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261214-g1ae374fd5",
@@ -64,11 +64,11 @@
       "ideTag": "chatgpt-codex",
       "spotlight": true,
       "version": "Official Post",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "title": "How teams across MIXI build software with Codex",
       "changeType": "patch",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "highlights": [
-        "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+        "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -78,7 +78,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "OpenAI Official News",
-      "sourceUrl": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "sourceUrl": "https://openai.com/business/customer-stories/mixi-codex",
       "verified": true
     },
     {
@@ -97,7 +97,7 @@
       "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 22018，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "任务类型：image-text-to-text · 累计下载 22018 · 点赞 2658",
+        "任务类型：image-text-to-text · 累计下载 22018 · 点赞 3015",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",
@@ -153,12 +153,12 @@
       "metrics": null,
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 0.15,
-        "cachedInputPer1M": 0.003,
-        "outputPer1M": 0.6
+        "inputPer1M": 0.3,
+        "cachedInputPer1M": 0.006,
+        "outputPer1M": 1.2
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.15/1M · 缓存 $0.003/1M · 输出 $0.6/1M",
+      "tokenImpact": "实时 API 单价：输入 $0.3/1M · 缓存 $0.006/1M · 输出 $1.2/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",

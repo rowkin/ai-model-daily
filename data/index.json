@@ -1,13 +1,23 @@
 {
-  "lastCrawlAt": "2026-12-15T15:56:58.734Z",
-  "latestDate": "2026-12-15",
+  "lastCrawlAt": "2026-12-16T09:43:04.490Z",
+  "latestDate": "2026-12-16",
   "latestWeek": "2026-W51",
   "latestMonth": "2026-12",
-  "totalDays": 56,
+  "totalDays": 57,
   "totalWeeks": 24,
   "totalMonths": 13,
-  "totalItems": 118,
+  "totalItems": 131,
   "dates": [
+    {
+      "date": "2026-12-16",
+      "count": 13,
+      "spotlightCount": 12,
+      "categories": [
+        "coding-agent",
+        "global-foundation",
+        "domestic-reasoning"
+      ]
+    },
     {
       "date": "2026-12-15",
       "count": 11,
@@ -480,8 +490,8 @@
       "label": "2026 第51周 (12-14 ~ 12-20)",
       "weekStart": "2026-12-14",
       "weekEnd": "2026-12-20",
-      "count": 18,
-      "spotlightCount": 11
+      "count": 31,
+      "spotlightCount": 23
     },
     {
       "weekKey": "2026-W50",
@@ -672,8 +682,8 @@
     {
       "monthKey": "2026-12",
       "label": "2026年12月",
-      "count": 58,
-      "spotlightCount": 35
+      "count": 71,
+      "spotlightCount": 47
     },
     {
       "monthKey": "2026-11",
@@ -759,28 +769,12 @@
       "url": "https://artificialanalysis.ai/models"
     },
     {
-      "id": "openrouter-models",
-      "label": "OpenRouter Live Model Registry (GPT-6 / Gemini 4 / Claude 5.5 / 国产最新)",
-      "type": "Live Model Registry",
-      "status": "ok",
-      "itemCount": 24,
-      "url": "https://openrouter.ai/models"
-    },
-    {
       "id": "hf-deepseek",
       "label": "HuggingFace (deepseek-ai)",
       "type": "HuggingFace Official Org",
       "status": "ok",
       "itemCount": 4,
       "url": "https://huggingface.co/deepseek-ai"
-    },
-    {
-      "id": "hf-qwen",
-      "label": "HuggingFace (Qwen)",
-      "type": "HuggingFace Official Org",
-      "status": "ok",
-      "itemCount": 4,
-      "url": "https://huggingface.co/Qwen"
     },
     {
       "id": "antigravity-blog-rss",
@@ -791,12 +785,20 @@
       "url": "https://antigravity.google/blog/rss.xml"
     },
     {
-      "id": "openai-news-rss",
-      "label": "OpenAI Official News",
-      "type": "Official RSS",
+      "id": "openrouter-models",
+      "label": "OpenRouter Live Model Registry (GPT-6 / Gemini 4 / Claude 5.5 / 国产最新)",
+      "type": "Live Model Registry",
       "status": "ok",
-      "itemCount": 12,
-      "url": "https://openai.com/news/rss.xml"
+      "itemCount": 24,
+      "url": "https://openrouter.ai/models"
+    },
+    {
+      "id": "hf-qwen",
+      "label": "HuggingFace (Qwen)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/Qwen"
     },
     {
       "id": "hf-zai",
@@ -823,12 +825,12 @@
       "url": "https://huggingface.co/ByteDance-Seed"
     },
     {
-      "id": "openai-codex",
-      "label": "OpenAI Codex CLI (openai/codex)",
-      "type": "GitHub Releases",
+      "id": "openai-news-rss",
+      "label": "OpenAI Official News",
+      "type": "Official RSS",
       "status": "ok",
-      "itemCount": 5,
-      "url": "https://github.com/openai/codex/releases"
+      "itemCount": 12,
+      "url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "google-ai-rss",
@@ -845,6 +847,14 @@
       "status": "ok",
       "itemCount": 12,
       "url": "https://qwenlm.github.io/blog/index.xml"
+    },
+    {
+      "id": "openai-codex",
+      "label": "OpenAI Codex CLI (openai/codex)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/openai/codex/releases"
     },
     {
       "id": "google-gemini-cli",

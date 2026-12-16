@@ -1,6 +1,6 @@
 {
   "date": "2026-11-20",
-  "updatedAt": "2026-12-15T15:56:58.716Z",
+  "updatedAt": "2026-12-16T09:43:04.469Z",
   "items": [
     {
       "id": "hf-Qwen-Qwen2-VL-2B-Instruct",
@@ -15,10 +15,10 @@
       "version": "image-text-to-text",
       "title": "Qwen2-VL-2B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen2-VL-2B-Instruct，下载量 919162，标签：transformers / safetensors / qwen2_vl / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen2-VL-2B-Instruct，下载量 920755，标签：transformers / safetensors / qwen2_vl / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen2-VL-2B-Instruct",
-        "任务类型：image-text-to-text · 累计下载 919162 · 点赞 529",
+        "任务类型：image-text-to-text · 累计下载 920755 · 点赞 530",
         "核心特性标签：transformers, safetensors, qwen2_vl, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
