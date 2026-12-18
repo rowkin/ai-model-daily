@@ -1,7 +1,85 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T02:05:03.294Z",
+  "updatedAt": "2026-12-18T01:16:16.966Z",
   "items": [
+    {
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-12-17",
+      "publishedAt": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "Introducing Agent View in Antigravity CLI",
+      "changeType": "major",
+      "summary": "If you use the Antigravity CLI (agy) every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts.",
+      "highlights": [
+        "If you use the Antigravity CLI (agy) every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/agent-view-in-antigravity-cli",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-179-0-alpha-5-1",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T02:05:13Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.179.0-alpha.5.1",
+      "title": "OpenAI Codex CLI rust-v0.179.0-alpha.5.1 (0.179.0-alpha.5.1)",
+      "changeType": "patch",
+      "summary": "Release 0.179.0-alpha.5.1",
+      "highlights": [
+        "Release 0.179.0-alpha.5.1"
+      ],
+      "rawExcerpt": "Release 0.179.0-alpha.5.1\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
     {
       "id": "gh-google-gemini-cli-v0-76-0-nightly-20261217-g34a994f4e",
       "date": "2026-12-17",
@@ -52,6 +130,35 @@
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e",
       "catalogModelId": "gemini-4-neon",
+      "verified": true
+    },
+    {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-17",
+      "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "changeType": "patch",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "highlights": [
+        "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
       "verified": true
     },
     {
@@ -233,6 +340,56 @@
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "verified": true
+    },
+    {
+      "id": "hf-moonshotai-Kimi-K3-1-Pro",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T06:50:19.000Z",
+      "toolName": "Kimi-K3.1-Pro",
+      "vendor": "月之暗面 Moonshot",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "Kimi-K3.1-Pro 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 174181，标签：transformers / safetensors / kimi_k31 / text-generation。",
+      "highlights": [
+        "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
+        "任务类型：image-text-to-text · 累计下载 174181 · 点赞 2361",
+        "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
+      ],
+      "previousGen": "Kimi-K2",
+      "vsPrevious": {
+        "pros": [
+          "原生 1.05M 上下文，输入单价下探至 $0.21/1M，长仓文档吞吐成本极低",
+          "Multi-Agent 工具调用准确率高"
+        ],
+        "cons": [
+          "私有化部署门槛极高，适合直接调用官方 API"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 740,
+        "tps": 82,
+        "reasoningOverhead": 1.4,
+        "passAt1": 0.86,
+        "avgTurnsPerTask": 1.45
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 0.21,
+        "cachedInputPer1M": 0.05,
+        "outputPer1M": 8.1
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥0.21/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · moonshotai",
+      "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "catalogModelId": "kimi-k3-pro",
       "verified": true
     }
   ]

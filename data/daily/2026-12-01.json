@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updatedAt": "2026-12-17T02:05:03.302Z",
+  "updatedAt": "2026-12-18T01:16:16.973Z",
   "items": [
     {
       "id": "hf-moonshotai-Kimi-K3",
@@ -15,10 +15,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 358355，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 357283，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3",
-        "任务类型：image-text-to-text · 累计下载 358355 · 点赞 11946",
+        "任务类型：image-text-to-text · 累计下载 357283 · 点赞 11948",
         "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
       ],
       "previousGen": "Kimi-K2",

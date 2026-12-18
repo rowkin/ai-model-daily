@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-17T02:05:03.301Z",
+  "updatedAt": "2026-12-18T01:16:16.972Z",
   "items": [
     {
       "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
@@ -41,7 +41,7 @@
       "category": "domestic-reasoning",
       "categoryLabel": "国内 · 通用推理与对话",
       "spotlight": false,
-      "version": "1M Context",
+      "version": "1.05M Context",
       "title": "MiniMax: MiniMax M4 上线发布",
       "changeType": "major",
       "summary": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including comp",
@@ -57,7 +57,7 @@
         "cachedInputPer1M": 0.05,
         "outputPer1M": 3.1
       },
-      "contextWindow": "1M",
+      "contextWindow": "1.05M",
       "tokenImpact": "实时 API 单价：输入 $0.8/1M · 缓存 $0.05/1M · 输出 $3.1/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",

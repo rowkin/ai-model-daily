@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-17T02:05:03.301Z",
+  "updatedAt": "2026-12-18T01:16:16.972Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -111,12 +111,12 @@
       "metrics": null,
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 0.024,
-        "cachedInputPer1M": 0.001,
-        "outputPer1M": 0.144
+        "inputPer1M": 0.02,
+        "cachedInputPer1M": 0,
+        "outputPer1M": 0.15
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.024/1M · 缓存 $0.001/1M · 输出 $0.144/1M",
+      "tokenImpact": "实时 API 单价：输入 $0.02/1M · 输出 $0.15/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",

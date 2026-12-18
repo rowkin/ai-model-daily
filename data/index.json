@@ -1,20 +1,30 @@
 {
-  "lastCrawlAt": "2026-12-17T02:05:03.325Z",
-  "latestDate": "2026-12-17",
+  "lastCrawlAt": "2026-12-18T01:16:16.996Z",
+  "latestDate": "2026-12-18",
   "latestWeek": "2026-W51",
   "latestMonth": "2026-12",
-  "totalDays": 58,
+  "totalDays": 59,
   "totalWeeks": 24,
   "totalMonths": 13,
-  "totalItems": 136,
+  "totalItems": 149,
   "dates": [
     {
-      "date": "2026-12-17",
-      "count": 5,
-      "spotlightCount": 5,
+      "date": "2026-12-18",
+      "count": 9,
+      "spotlightCount": 7,
       "categories": [
         "coding-agent",
         "global-foundation"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "count": 9,
+      "spotlightCount": 8,
+      "categories": [
+        "coding-agent",
+        "global-foundation",
+        "domestic-reasoning"
       ]
     },
     {
@@ -75,10 +85,10 @@
     {
       "date": "2026-12-10",
       "count": 4,
-      "spotlightCount": 2,
+      "spotlightCount": 3,
       "categories": [
-        "coding-agent",
-        "global-foundation"
+        "global-foundation",
+        "coding-agent"
       ]
     },
     {
@@ -499,8 +509,8 @@
       "label": "2026 第51周 (12-14 ~ 12-20)",
       "weekStart": "2026-12-14",
       "weekEnd": "2026-12-20",
-      "count": 36,
-      "spotlightCount": 28
+      "count": 49,
+      "spotlightCount": 38
     },
     {
       "weekKey": "2026-W50",
@@ -508,7 +518,7 @@
       "weekStart": "2026-12-07",
       "weekEnd": "2026-12-13",
       "count": 28,
-      "spotlightCount": 20
+      "spotlightCount": 21
     },
     {
       "weekKey": "2026-W49",
@@ -691,8 +701,8 @@
     {
       "monthKey": "2026-12",
       "label": "2026年12月",
-      "count": 76,
-      "spotlightCount": 52
+      "count": 89,
+      "spotlightCount": 63
     },
     {
       "monthKey": "2026-11",
@@ -802,20 +812,20 @@
       "url": "https://antigravity.google/blog/rss.xml"
     },
     {
-      "id": "openai-news-rss",
-      "label": "OpenAI Official News",
-      "type": "Official RSS",
-      "status": "ok",
-      "itemCount": 12,
-      "url": "https://openai.com/news/rss.xml"
-    },
-    {
       "id": "hf-qwen",
       "label": "HuggingFace (Qwen)",
       "type": "HuggingFace Official Org",
       "status": "ok",
       "itemCount": 4,
       "url": "https://huggingface.co/Qwen"
+    },
+    {
+      "id": "openai-news-rss",
+      "label": "OpenAI Official News",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 12,
+      "url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "hf-zai",
@@ -842,20 +852,20 @@
       "url": "https://blog.google/technology/ai/rss/"
     },
     {
-      "id": "hf-bytedance-seed",
-      "label": "HuggingFace (ByteDance-Seed)",
-      "type": "HuggingFace Official Org",
-      "status": "ok",
-      "itemCount": 4,
-      "url": "https://huggingface.co/ByteDance-Seed"
-    },
-    {
       "id": "qwen-blog-rss",
       "label": "Qwen Official Blog",
       "type": "Official RSS",
       "status": "ok",
       "itemCount": 12,
       "url": "https://qwenlm.github.io/blog/index.xml"
+    },
+    {
+      "id": "hf-bytedance-seed",
+      "label": "HuggingFace (ByteDance-Seed)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/ByteDance-Seed"
     },
     {
       "id": "openai-codex",
