@@ -3,7 +3,7 @@
   "label": "2026 第50周 (12-07 ~ 12-13)",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-13",
-  "updatedAt": "2026-12-18T01:16:16.986Z",
+  "updatedAt": "2026-12-19T01:03:18.261Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261213-g2ecf9dce4",
@@ -960,7 +960,7 @@
     {
       "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
       "date": "2026-12-11",
-      "publishedAt": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
       "toolName": "Google",
       "vendor": "Google",
       "region": "global",
@@ -969,11 +969,11 @@
       "ideTag": null,
       "spotlight": false,
       "version": "Official Post",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "changeType": "pricing",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\"&gt;We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "changeType": "feature",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\"&gt;Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "highlights": [
-        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp\"&gt;We’re working with the American Farm Bureau Federation to "
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\"&gt;Google Search Live now delivers visual response"
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -983,7 +983,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "verified": true
     },
     {
@@ -1057,10 +1057,10 @@
       "version": "image-text-to-text",
       "title": "Qwen4-35B-A3B-FP8 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 387543，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 431939，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B-FP8",
-        "任务类型：image-text-to-text · 累计下载 387543 · 点赞 1152",
+        "任务类型：image-text-to-text · 累计下载 431939 · 点赞 1154",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -1088,10 +1088,10 @@
       "version": "image-text-to-text",
       "title": "Qwen4-35B-A3B 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 378565，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 403520，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B",
-        "任务类型：image-text-to-text · 累计下载 378565 · 点赞 10430",
+        "任务类型：image-text-to-text · 累计下载 403520 · 点赞 10588",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",

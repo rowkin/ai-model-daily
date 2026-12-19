@@ -1,6 +1,6 @@
 {
   "date": "2026-11-20",
-  "updatedAt": "2026-12-18T01:16:16.974Z",
+  "updatedAt": "2026-12-19T01:03:18.142Z",
   "items": [
     {
       "id": "hf-Qwen-Qwen2-VL-2B-Instruct",
@@ -15,10 +15,10 @@
       "version": "image-text-to-text",
       "title": "Qwen2-VL-2B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen2-VL-2B-Instruct，下载量 921681，标签：transformers / safetensors / qwen2_vl / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen2-VL-2B-Instruct，下载量 917018，标签：transformers / safetensors / qwen2_vl / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen2-VL-2B-Instruct",
-        "任务类型：image-text-to-text · 累计下载 921681 · 点赞 530",
+        "任务类型：image-text-to-text · 累计下载 917018 · 点赞 530",
         "核心特性标签：transformers, safetensors, qwen2_vl, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -46,10 +46,10 @@
       "version": "image-text-to-text",
       "title": "Qwen3.6-27B 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen3.6-27B，下载量 1395466，标签：transformers / safetensors / qwen3_5 / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen3.6-27B，下载量 1341589，标签：transformers / safetensors / qwen3_5 / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen3.6-27B",
-        "任务类型：image-text-to-text · 累计下载 1395466 · 点赞 2349",
+        "任务类型：image-text-to-text · 累计下载 1341589 · 点赞 2347",
         "核心特性标签：transformers, safetensors, qwen3_5, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -77,10 +77,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K2.5 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K2.5，下载量 248295，标签：transformers / safetensors / kimi_k25 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K2.5，下载量 244915，标签：transformers / safetensors / kimi_k25 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K2.5",
-        "任务类型：image-text-to-text · 累计下载 248295 · 点赞 2581",
+        "任务类型：image-text-to-text · 累计下载 244915 · 点赞 2580",
         "核心特性标签：transformers, safetensors, kimi_k25, feature-extraction"
       ],
       "previousGen": "Kimi-K2",

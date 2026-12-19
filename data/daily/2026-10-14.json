@@ -1,6 +1,6 @@
 {
   "date": "2026-10-14",
-  "updatedAt": "2026-12-18T01:16:16.980Z",
+  "updatedAt": "2026-12-19T01:03:18.181Z",
   "items": [
     {
       "id": "hf-zai-org-GLM-5-3",
@@ -15,10 +15,10 @@
       "version": "text-generation",
       "title": "GLM-5.3 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3，下载量 641460，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3，下载量 647679，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.3",
-        "任务类型：text-generation · 累计下载 641460 · 点赞 2645",
+        "任务类型：text-generation · 累计下载 647679 · 点赞 2638",
         "核心特性标签：transformers, safetensors, glm_moe_dsa, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",

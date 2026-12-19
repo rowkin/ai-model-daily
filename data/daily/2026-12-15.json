@@ -1,7 +1,36 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-18T01:16:16.968Z",
+  "updatedAt": "2026-12-19T01:03:18.003Z",
   "items": [
+    {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-15",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "changeType": "patch",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "highlights": [
+        "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "verified": true
+    },
     {
       "id": "gh-openai-codex-rust-v0-179-0-alpha-3",
       "date": "2026-12-15",
@@ -477,35 +506,6 @@
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "verified": true
-    },
-    {
-      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
-      "date": "2026-12-15",
-      "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "toolName": "OpenAI",
-      "vendor": "OpenAI",
-      "region": "global",
-      "category": "global-foundation",
-      "categoryLabel": "海外基座模型",
-      "ideTag": "chatgpt-codex",
-      "spotlight": false,
-      "version": "Official Post",
-      "title": "Meet Skydive",
-      "changeType": "patch",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "highlights": [
-        "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-      ],
-      "previousGen": "上一代官方版本",
-      "vsPrevious": null,
-      "metrics": null,
-      "pricing": null,
-      "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
-      "sourceType": "official_blog",
-      "sourceName": "OpenAI Official News",
-      "sourceUrl": "https://openai.com/index/meet-skydive",
       "verified": true
     }
   ]

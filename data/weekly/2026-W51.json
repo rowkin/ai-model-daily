@@ -3,8 +3,318 @@
   "label": "2026 第51周 (12-14 ~ 12-20)",
   "weekStart": "2026-12-14",
   "weekEnd": "2026-12-20",
-  "updatedAt": "2026-12-18T01:16:16.985Z",
+  "updatedAt": "2026-12-19T01:03:18.252Z",
   "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-8",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T22:17:00Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.8",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.8 (0.180.0-alpha.8)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.8",
+      "highlights": [
+        "Release 0.180.0-alpha.8"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.8\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-anthropic-claude-code-v2-1-353",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T20:34:55Z",
+      "toolName": "Anthropic Claude Code",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v2.1.353",
+      "title": "Anthropic Claude Code v2.1.353 发布",
+      "changeType": "pricing",
+      "summary": "What's changed",
+      "highlights": [
+        "What's changed",
+        "Skills from MCP servers are now generally available",
+        "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
+        "Added ctrl+x d to deny a blocked site or command and go on to the next prompt"
+      ],
+      "rawExcerpt": "## What's changed\n\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers\n- Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch\n- Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key\n- Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting\n- Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model\n- Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)\n- Fixed a plugin's ",
+      "previousGen": "Claude Sonnet 4.5",
+      "vsPrevious": {
+        "pros": [
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+        ],
+        "cons": [
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 720,
+        "tps": 95,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.89,
+        "avgTurnsPerTask": 1.3
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 89%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · anthropics/claude-code",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "catalogModelId": "claude-code-sonnet55",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-7",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T17:34:19Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.7",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.7 (0.180.0-alpha.7)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.7",
+      "highlights": [
+        "Release 0.180.0-alpha.7"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.7\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "or-google-gemini-helium",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T16:45:38.000Z",
+      "toolName": "Google: Gemini Helium",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1.05M Context",
+      "title": "Google: Gemini Helium 上线发布",
+      "changeType": "major",
+      "summary": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outp",
+      "highlights": [
+        "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outp"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.5,
+        "cachedInputPer1M": 0.075,
+        "outputPer1M": 7.5
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $1.5/1M · 缓存 $0.075/1M · 输出 $7.5/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/google/gemini-helium",
+      "verified": true
+    },
+    {
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-12-19",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "Gemini Helium in Google Antigravity",
+      "changeType": "patch",
+      "summary": "Today, we&apos;re rolling out Gemini Helium in Google Antigravity, bringing best-in-class intelligence with speed and efficiency for high-frequency workflows and…",
+      "highlights": [
+        "Today, we&apos;re rolling out Gemini Helium in Google Antigravity, bringing best-in-class intelligence with speed and efficiency for high-frequency workflows and…"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/gemini-helium-in-google-antigravity",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-5",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T04:19:12Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.5",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.5 (0.180.0-alpha.5)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.5",
+      "highlights": [
+        "Release 0.180.0-alpha.5"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.5\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-4",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T04:07:15Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.4",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.4 (0.180.0-alpha.4)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.4",
+      "highlights": [
+        "Release 0.180.0-alpha.4"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.4\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
     {
       "id": "gh-google-gemini-cli-v0-76-0-nightly-20261218-gd2cc59adf",
       "date": "2026-12-18",
@@ -1227,6 +1537,35 @@
       "verified": true
     },
     {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-15",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "changeType": "patch",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "highlights": [
+        "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "verified": true
+    },
+    {
       "id": "gh-openai-codex-rust-v0-179-0-alpha-3",
       "date": "2026-12-15",
       "publishedAt": "2026-12-15T04:06:58Z",
@@ -1754,6 +2093,35 @@
       "verified": true
     },
     {
+      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
+      "date": "2026-12-19",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "toolName": "Google",
+      "vendor": "Google",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": null,
+      "spotlight": false,
+      "version": "Official Post",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "changeType": "patch",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\"&gt;Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "highlights": [
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\"&gt;Look back on a year of progress at Google that transf"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Google AI Official Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "verified": true
+    },
+    {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
       "date": "2026-12-18",
       "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
@@ -1824,10 +2192,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3.1-Pro 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 174181，标签：transformers / safetensors / kimi_k31 / text-generation。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 177173，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 174181 · 点赞 2361",
+        "任务类型：image-text-to-text · 累计下载 177173 · 点赞 2397",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",
@@ -1924,35 +2292,6 @@
       "verified": true
     },
     {
-      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
-      "date": "2026-12-15",
-      "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "toolName": "OpenAI",
-      "vendor": "OpenAI",
-      "region": "global",
-      "category": "global-foundation",
-      "categoryLabel": "海外基座模型",
-      "ideTag": "chatgpt-codex",
-      "spotlight": false,
-      "version": "Official Post",
-      "title": "Meet Skydive",
-      "changeType": "patch",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "highlights": [
-        "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-      ],
-      "previousGen": "上一代官方版本",
-      "vsPrevious": null,
-      "metrics": null,
-      "pricing": null,
-      "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
-      "sourceType": "official_blog",
-      "sourceName": "OpenAI Official News",
-      "sourceUrl": "https://openai.com/index/meet-skydive",
-      "verified": true
-    },
-    {
       "id": "hf-deepseek-ai-DeepSeek-V4-1-Flash-1214",
       "date": "2026-12-14",
       "publishedAt": "2026-12-14T15:00:11.000Z",
@@ -1965,10 +2304,10 @@
       "version": "image-text-to-text",
       "title": "DeepSeek-V4.1-Flash-1214 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 66827，标签：transformers / safetensors / deepseek_v41 / text-generation。",
+      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 90338，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "任务类型：image-text-to-text · 累计下载 66827 · 点赞 3600",
+        "任务类型：image-text-to-text · 累计下载 90338 · 点赞 3821",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",
@@ -2025,11 +2364,11 @@
       "pricing": {
         "currency": "USD",
         "inputPer1M": 0.034,
-        "cachedInputPer1M": 0.009,
-        "outputPer1M": 0.46
+        "cachedInputPer1M": 0.016,
+        "outputPer1M": 0.6
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.034/1M · 缓存 $0.009/1M · 输出 $0.46/1M",
+      "tokenImpact": "实时 API 单价：输入 $0.034/1M · 缓存 $0.016/1M · 输出 $0.6/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
@@ -2048,10 +2387,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 66443，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 67541，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Instruct",
-        "任务类型：text-generation · 累计下载 66443 · 点赞 505",
+        "任务类型：text-generation · 累计下载 67541 · 点赞 505",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -2079,10 +2418,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 4100，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 4024，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base",
-        "任务类型：text-generation · 累计下载 4100 · 点赞 70",
+        "任务类型：text-generation · 累计下载 4024 · 点赞 70",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -2110,10 +2449,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base-woSyn 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 841，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 853，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base-woSyn",
-        "任务类型：text-generation · 累计下载 841 · 点赞 56",
+        "任务类型：text-generation · 累计下载 853 · 点赞 56",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",

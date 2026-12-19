@@ -1,28 +1,25 @@
 {
-  "crawledAt": "2026-12-18T01:16:16.995Z",
-  "count": 13,
+  "crawledAt": "2026-12-19T01:03:18.331Z",
+  "count": 8,
   "items": [
     {
-      "id": "gh-openai-codex-rust-v0-179-0",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T22:51:58Z",
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-8",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T22:17:00Z",
       "toolName": "OpenAI Codex CLI",
       "vendor": "OpenAI",
       "region": "global",
       "category": "coding-agent",
       "categoryLabel": "产研编码工具",
       "spotlight": true,
-      "version": "rust-v0.179.0",
-      "title": "OpenAI Codex CLI rust-v0.179.0 (0.179.0)",
-      "changeType": "pricing",
-      "summary": "New Features",
+      "version": "rust-v0.180.0-alpha.8",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.8 (0.180.0-alpha.8)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.8",
       "highlights": [
-        "New Features",
-        "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006)",
-        "Use Vim-style motions to copy transcript text and press Enter to open links in select mode. (#67780, #67667)",
-        "Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)"
+        "Release 0.180.0-alpha.8"
       ],
-      "rawExcerpt": "## New Features\n\n- Press `Ctrl+X` then `o` to hide both sidebars and focus on the conversation without losing your draft. (#68006)\n- Use Vim-style motions to copy transcript text and press `Enter` to open links in select mode. (#67780, #67667)\n- Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)\n- Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)\n- Expand individual commands within grouped transcript entries. (#68270)\n- Autocomplete MCP server names when using `/mcp login`. (#67641)\n\n## Bug Fixes\n\n- Require separate approval when retrying a sandboxed command without sandbox restrictions. (#67933)\n- Preserve read-only sandbox restrictions when accessing directories through symlinks. (#68036)\n- Restore MCP tools on subsequent turns after temporary HTTP startup failures. (#67948)\n- Keep mouse-wheel scrolling working when TUI mouse capture is disabled. (#67596)\n- Fix pasting clipboard images that are available only as PNGs in WSL. (#67665)\n- Prevent duplicate or incomplete replies from appearing after reconnecting to Cloud threads. (#67796, #68277)\n\n## Documentation\n\n- Refresh the `$openai-docs` skill’s model migration and prompting guidance, including how to update reasoning and Fast mode settings. (#67984)\n\n## Chores\n\n- Bundle a statically linked ripgrep binary for Linux ARM64 so file searches work on Alpine Linux. (#68001)\n- Reduce startu",
+      "rawExcerpt": "Release 0.180.0-alpha.8\n\n",
       "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
@@ -50,28 +47,28 @@
       "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
       "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
-      "id": "gh-openai-codex-rust-v0-180-0-alpha-3",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T21:39:44Z",
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-7",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T17:34:19Z",
       "toolName": "OpenAI Codex CLI",
       "vendor": "OpenAI",
       "region": "global",
       "category": "coding-agent",
       "categoryLabel": "产研编码工具",
       "spotlight": true,
-      "version": "rust-v0.180.0-alpha.3",
-      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.3 (0.180.0-alpha.3)",
+      "version": "rust-v0.180.0-alpha.7",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.7 (0.180.0-alpha.7)",
       "changeType": "patch",
-      "summary": "Release 0.180.0-alpha.3",
+      "summary": "Release 0.180.0-alpha.7",
       "highlights": [
-        "Release 0.180.0-alpha.3"
+        "Release 0.180.0-alpha.7"
       ],
-      "rawExcerpt": "Release 0.180.0-alpha.3\n\n",
+      "rawExcerpt": "Release 0.180.0-alpha.7\n\n",
       "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
@@ -99,232 +96,31 @@
       "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
       "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
-      "id": "gh-openai-codex-rust-v0-179-0-alpha-5-2",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T19:41:19Z",
-      "toolName": "OpenAI Codex CLI",
-      "vendor": "OpenAI",
-      "region": "global",
-      "category": "coding-agent",
-      "categoryLabel": "产研编码工具",
-      "spotlight": true,
-      "version": "rust-v0.179.0-alpha.5.2",
-      "title": "OpenAI Codex CLI rust-v0.179.0-alpha.5.2 (0.179.0-alpha.5.2)",
-      "changeType": "patch",
-      "summary": "Release 0.179.0-alpha.5.2",
-      "highlights": [
-        "Release 0.179.0-alpha.5.2"
-      ],
-      "rawExcerpt": "Release 0.179.0-alpha.5.2\n\n",
-      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
-      "vsPrevious": {
-        "pros": [
-          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
-          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
-        ],
-        "cons": [
-          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 1050,
-        "tps": 88,
-        "reasoningOverhead": 1.75,
-        "passAt1": 0.94,
-        "avgTurnsPerTask": 1.15
-      },
-      "pricing": {
-        "currency": "USD",
-        "inputPer1M": 8,
-        "cachedInputPer1M": 0.4,
-        "outputPer1M": 40
-      },
-      "contextWindow": "1.05M",
-      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
-      "sourceType": "github_release",
-      "sourceName": "GitHub · openai/codex",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
-      "catalogModelId": "gpt-63-astra",
-      "verified": true
-    },
-    {
-      "id": "gh-google-gemini-cli-v0-76-0-nightly-20261218-gd2cc59adf",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T01:11:33Z",
-      "toolName": "Google Gemini CLI",
-      "vendor": "Google",
-      "region": "global",
-      "category": "coding-agent",
-      "categoryLabel": "产研编码工具",
-      "spotlight": true,
-      "version": "v0.76.0-nightly.20261218.gd2cc59adf",
-      "title": "Google Gemini CLI v0.76.0-nightly.20261218.gd2cc59adf (Release v0.76.0-nightly.20261218.gd2cc59adf)",
-      "changeType": "patch",
-      "summary": "What's Changed",
-      "highlights": [
-        "What's Changed",
-        "fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835",
-        "fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893",
-        "fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894"
-      ],
-      "rawExcerpt": "## What's Changed\n* fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835\n* fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893\n* fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894\n* fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30909\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261217.g34a994f4e...v0.76.0-nightly.20261218.gd2cc59adf",
-      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
-      "vsPrevious": {
-        "pros": [
-          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
-          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
-        ],
-        "cons": [
-          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 780,
-        "tps": 115,
-        "reasoningOverhead": 1.45,
-        "passAt1": 0.88,
-        "avgTurnsPerTask": 1.35
-      },
-      "pricing": {
-        "currency": "USD",
-        "inputPer1M": 3,
-        "cachedInputPer1M": 0.15,
-        "outputPer1M": 15
-      },
-      "contextWindow": "1.05M",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
-      "sourceType": "github_release",
-      "sourceName": "GitHub · google-gemini/gemini-cli",
-      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
-      "catalogModelId": "gemini-4-neon",
-      "verified": true
-    },
-    {
-      "id": "gh-google-gemini-cli-v0-75-0-preview-1",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T20:53:56Z",
-      "toolName": "Google Gemini CLI",
-      "vendor": "Google",
-      "region": "global",
-      "category": "coding-agent",
-      "categoryLabel": "产研编码工具",
-      "spotlight": true,
-      "version": "v0.75.0-preview.1",
-      "title": "Google Gemini CLI v0.75.0-preview.1 (Release v0.75.0-preview.1)",
-      "changeType": "patch",
-      "summary": "What's Changed",
-      "highlights": [
-        "What's Changed",
-        "fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github."
-      ],
-      "rawExcerpt": "## What's Changed\n* fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30907\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-preview.0...v0.75.0-preview.1",
-      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
-      "vsPrevious": {
-        "pros": [
-          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
-          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
-        ],
-        "cons": [
-          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 780,
-        "tps": 115,
-        "reasoningOverhead": 1.45,
-        "passAt1": 0.88,
-        "avgTurnsPerTask": 1.35
-      },
-      "pricing": {
-        "currency": "USD",
-        "inputPer1M": 3,
-        "cachedInputPer1M": 0.15,
-        "outputPer1M": 15
-      },
-      "contextWindow": "1.05M",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
-      "sourceType": "github_release",
-      "sourceName": "GitHub · google-gemini/gemini-cli",
-      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
-      "catalogModelId": "gemini-4-neon",
-      "verified": true
-    },
-    {
-      "id": "gh-google-gemini-cli-v0-74-1",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T20:49:21Z",
-      "toolName": "Google Gemini CLI",
-      "vendor": "Google",
-      "region": "global",
-      "category": "coding-agent",
-      "categoryLabel": "产研编码工具",
-      "spotlight": true,
-      "version": "v0.74.1",
-      "title": "Google Gemini CLI v0.74.1 (Release v0.74.1)",
-      "changeType": "patch",
-      "summary": "What's Changed",
-      "highlights": [
-        "What's Changed",
-        "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/p"
-      ],
-      "rawExcerpt": "## What's Changed\n* fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908\n\n\n**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0...v0.74.1",
-      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
-      "vsPrevious": {
-        "pros": [
-          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
-          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
-        ],
-        "cons": [
-          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
-        ]
-      },
-      "metrics": {
-        "ttftMs": 780,
-        "tps": 115,
-        "reasoningOverhead": 1.45,
-        "passAt1": 0.88,
-        "avgTurnsPerTask": 1.35
-      },
-      "pricing": {
-        "currency": "USD",
-        "inputPer1M": 3,
-        "cachedInputPer1M": 0.15,
-        "outputPer1M": 15
-      },
-      "contextWindow": "1.05M",
-      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
-      "sourceType": "github_release",
-      "sourceName": "GitHub · google-gemini/gemini-cli",
-      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
-      "catalogModelId": "gemini-4-neon",
-      "verified": true
-    },
-    {
-      "id": "gh-anthropic-claude-code-v2-1-352",
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-17T18:35:15Z",
+      "id": "gh-anthropic-claude-code-v2-1-353",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T20:34:55Z",
       "toolName": "Anthropic Claude Code",
       "vendor": "Anthropic",
       "region": "global",
       "category": "coding-agent",
       "categoryLabel": "产研编码工具",
       "spotlight": true,
-      "version": "v2.1.352",
-      "title": "Anthropic Claude Code v2.1.352 发布",
+      "version": "v2.1.353",
+      "title": "Anthropic Claude Code v2.1.353 发布",
       "changeType": "pricing",
       "summary": "What's changed",
       "highlights": [
         "What's changed",
-        "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull req",
-        "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcpgithubcreate_pull_request(repo:acme)",
-        "Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options"
+        "Skills from MCP servers are now generally available",
+        "Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn",
+        "Added ctrl+x d to deny a blocked site or command and go on to the next prompt"
       ],
-      "rawExcerpt": "## What's changed\n\n- Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`\n- Added `pluginRedirects` managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n- Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories\n- Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports\n- Added fast mode (`/fast`) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused\n- Added `OTEL_LOG_TOOL_NAMES` to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, `skill_activated` and `plugin_loaded` events\n- Added Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL\n- Added a warning at startup when `CLAUDE_CONFIG_DIR` starts with `~`: it isn't expanded, so each project gets its own config folder\n- Added warnings to `/doctor` and `claude doctor` when macOS's file-",
+      "rawExcerpt": "## What's changed\n\n- Skills from MCP servers are now generally available\n- Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn\n- Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt\n- Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off\n- Added tooltips that show a link's address on hover in fullscreen, except on third-party providers\n- Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers\n- Added retirement warnings for Claude Opus 4.1, which retires on Bedrock on January 8, 2027 and was retired on Vertex on September 14, 2026; use `/model` to switch\n- Added a Claude in Chrome section to `claude doctor` that shows when your organization's policy disables it and names the policy key\n- Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting\n- Mods: Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model\n- Fixed an invalid managed `sandbox` value, such as `false`, turning the sandbox on and blocking all sites on macOS (regression in 2.1.352)\n- Fixed a plugin's ",
       "previousGen": "Claude Sonnet 4.5",
       "vsPrevious": {
         "pros": [
@@ -352,27 +148,27 @@
       "tokenImpact": "基准 $2/1M 输入，Pass@1 约 89%",
       "sourceType": "github_release",
       "sourceName": "GitHub · anthropics/claude-code",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "catalogModelId": "claude-code-sonnet55",
       "verified": true
     },
     {
-      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
-      "date": "2026-12-18",
-      "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "toolName": "OpenAI",
-      "vendor": "OpenAI",
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-12-19",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
       "region": "global",
-      "category": "global-foundation",
-      "categoryLabel": "海外基座模型",
-      "ideTag": "chatgpt-codex",
-      "spotlight": false,
-      "version": "Official Post",
-      "title": "Global post-election report",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "Gemini Helium in Google Antigravity",
       "changeType": "patch",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "summary": "Today, we&apos;re rolling out Gemini Helium in Google Antigravity, bringing best-in-class intelligence with speed and efficiency for high-frequency workflows and…",
       "highlights": [
-        "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+        "Today, we&apos;re rolling out Gemini Helium in Google Antigravity, bringing best-in-class intelligence with speed and efficiency for high-frequency workflows and…"
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -381,14 +177,14 @@
       "contextWindow": null,
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
-      "sourceName": "OpenAI Official News",
-      "sourceUrl": "https://openai.com/index/global-post-election-report",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/gemini-helium-in-google-antigravity",
       "verified": true
     },
     {
       "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
-      "date": "2026-12-18",
-      "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "date": "2026-12-19",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
       "toolName": "Google",
       "vendor": "Google",
       "region": "global",
@@ -397,11 +193,11 @@
       "ideTag": null,
       "spotlight": false,
       "version": "Official Post",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "changeType": "major",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-ABLOG-IMG__Embedd.max-600x600.format-webp.webp\"&gt;Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "changeType": "patch",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\"&gt;Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "highlights": [
-        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-ABLOG-IMG__Embedd.max-600x600.format-webp.webp\"&gt;Build private, multimodal search and class"
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\"&gt;Look back on a year of progress at Google that transf"
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -411,27 +207,60 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "verified": true
     },
     {
-      "id": "gh-openai-codex-rust-v0-179-0-alpha-5-1",
-      "date": "2026-12-17",
-      "publishedAt": "2026-12-17T02:05:13Z",
+      "id": "or-google-gemini-helium",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T16:45:38.000Z",
+      "toolName": "Google: Gemini Helium",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1.05M Context",
+      "title": "Google: Gemini Helium 上线发布",
+      "changeType": "major",
+      "summary": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outp",
+      "highlights": [
+        "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outp"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.5,
+        "cachedInputPer1M": 0.075,
+        "outputPer1M": 7.5
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $1.5/1M · 缓存 $0.075/1M · 输出 $7.5/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/google/gemini-helium",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-5",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T04:19:12Z",
       "toolName": "OpenAI Codex CLI",
       "vendor": "OpenAI",
       "region": "global",
       "category": "coding-agent",
       "categoryLabel": "产研编码工具",
       "spotlight": true,
-      "version": "rust-v0.179.0-alpha.5.1",
-      "title": "OpenAI Codex CLI rust-v0.179.0-alpha.5.1 (0.179.0-alpha.5.1)",
+      "version": "rust-v0.180.0-alpha.5",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.5 (0.180.0-alpha.5)",
       "changeType": "patch",
-      "summary": "Release 0.179.0-alpha.5.1",
+      "summary": "Release 0.180.0-alpha.5",
       "highlights": [
-        "Release 0.179.0-alpha.5.1"
+        "Release 0.180.0-alpha.5"
       ],
-      "rawExcerpt": "Release 0.179.0-alpha.5.1\n\n",
+      "rawExcerpt": "Release 0.180.0-alpha.5\n\n",
       "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
@@ -459,116 +288,57 @@
       "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
       "sourceType": "github_release",
       "sourceName": "GitHub · openai/codex",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
       "catalogModelId": "gpt-63-astra",
       "verified": true
     },
     {
-      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
-      "date": "2026-12-17",
-      "publishedAt": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "toolName": "Google Antigravity",
-      "vendor": "Google Antigravity",
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-4",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T04:07:15Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
       "region": "global",
       "category": "coding-agent",
       "categoryLabel": "产研编码工具",
-      "ideTag": "antigravity",
       "spotlight": true,
-      "version": "Antigravity Blog",
-      "title": "Introducing Agent View in Antigravity CLI",
-      "changeType": "major",
-      "summary": "If you use the Antigravity CLI (agy) every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts.",
-      "highlights": [
-        "If you use the Antigravity CLI (agy) every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts."
-      ],
-      "previousGen": "上一代官方版本",
-      "vsPrevious": null,
-      "metrics": null,
-      "pricing": null,
-      "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
-      "sourceType": "official_blog",
-      "sourceName": "Antigravity Official Blog",
-      "sourceUrl": "https://antigravity.google/blog/agent-view-in-antigravity-cli",
-      "verified": true
-    },
-    {
-      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
-      "date": "2026-12-17",
-      "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "toolName": "OpenAI",
-      "vendor": "OpenAI",
-      "region": "global",
-      "category": "global-foundation",
-      "categoryLabel": "海外基座模型",
-      "ideTag": "chatgpt-codex",
-      "spotlight": true,
-      "version": "Official Post",
-      "title": "PerfectTed is making AI everyone’s advantage",
+      "version": "rust-v0.180.0-alpha.4",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.4 (0.180.0-alpha.4)",
       "changeType": "patch",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "summary": "Release 0.180.0-alpha.4",
       "highlights": [
-        "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+        "Release 0.180.0-alpha.4"
       ],
-      "previousGen": "上一代官方版本",
-      "vsPrevious": null,
-      "metrics": null,
-      "pricing": null,
-      "contextWindow": null,
-      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
-      "sourceType": "official_blog",
-      "sourceName": "OpenAI Official News",
-      "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
-      "verified": true
-    },
-    {
-      "id": "hf-moonshotai-Kimi-K3-1-Pro",
-      "date": "2026-12-17",
-      "publishedAt": "2026-12-17T06:50:19.000Z",
-      "toolName": "Kimi-K3.1-Pro",
-      "vendor": "月之暗面 Moonshot",
-      "region": "domestic",
-      "category": "domestic-reasoning",
-      "categoryLabel": "国内 · 通用推理与对话",
-      "spotlight": false,
-      "version": "image-text-to-text",
-      "title": "Kimi-K3.1-Pro 官方权重 / Model Card 更新",
-      "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 174181，标签：transformers / safetensors / kimi_k31 / text-generation。",
-      "highlights": [
-        "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 174181 · 点赞 2361",
-        "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
-      ],
-      "previousGen": "Kimi-K2",
+      "rawExcerpt": "Release 0.180.0-alpha.4\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
       "vsPrevious": {
         "pros": [
-          "原生 1.05M 上下文，输入单价下探至 $0.21/1M，长仓文档吞吐成本极低",
-          "Multi-Agent 工具调用准确率高"
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
         ],
         "cons": [
-          "私有化部署门槛极高，适合直接调用官方 API"
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
         ]
       },
       "metrics": {
-        "ttftMs": 740,
-        "tps": 82,
-        "reasoningOverhead": 1.4,
-        "passAt1": 0.86,
-        "avgTurnsPerTask": 1.45
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
       },
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 0.21,
-        "cachedInputPer1M": 0.05,
-        "outputPer1M": 8.1
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "参考同系 API 单价：¥0.21/1M 输入，支持私有化部署控本",
-      "sourceType": "huggingface_org",
-      "sourceName": "HuggingFace · moonshotai",
-      "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-      "catalogModelId": "kimi-k3-pro",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "catalogModelId": "gpt-63-astra",
       "verified": true
     }
   ]
