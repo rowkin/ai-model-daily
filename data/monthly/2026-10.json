@@ -1,7 +1,7 @@
 {
   "monthKey": "2026-10",
   "label": "2026年10月",
-  "updatedAt": "2026-12-19T01:03:18.321Z",
+  "updatedAt": "2026-12-20T00:33:05.103Z",
   "items": [
     {
       "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
@@ -206,10 +206,10 @@
       "version": "image-text-to-text",
       "title": "DeepSeek-V4.1-Flash 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash，下载量 426694，标签：transformers / safetensors / deepseek_v41 / text-generation。",
+      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash，下载量 425282，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash",
-        "任务类型：image-text-to-text · 累计下载 426694 · 点赞 5128",
+        "任务类型：image-text-to-text · 累计下载 425282 · 点赞 5154",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",
@@ -256,10 +256,10 @@
       "version": "image-text-to-text",
       "title": "GLM-5.3-Flash-BF16 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash-BF16，下载量 65091，标签：transformers / safetensors / glm5_next / image-text-to-text。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash-BF16，下载量 66460，标签：transformers / safetensors / glm5_next / image-text-to-text。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.3-Flash-BF16",
-        "任务类型：image-text-to-text · 累计下载 65091 · 点赞 94",
+        "任务类型：image-text-to-text · 累计下载 66460 · 点赞 95",
         "核心特性标签：transformers, safetensors, glm5_next, image-text-to-text"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -306,10 +306,10 @@
       "version": "text-generation",
       "title": "GLM-5.3-BF16 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-BF16，下载量 12500，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-BF16，下载量 12504，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.3-BF16",
-        "任务类型：text-generation · 累计下载 12500 · 点赞 72",
+        "任务类型：text-generation · 累计下载 12504 · 点赞 72",
         "核心特性标签：transformers, safetensors, glm_moe_dsa, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -356,10 +356,10 @@
       "version": "image-text-to-text",
       "title": "GLM-5.3-Flash 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash，下载量 3665375，标签：transformers / safetensors / glm5_next / image-text-to-text。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash，下载量 3454782，标签：transformers / safetensors / glm5_next / image-text-to-text。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.3-Flash",
-        "任务类型：image-text-to-text · 累计下载 3665375 · 点赞 3332",
+        "任务类型：image-text-to-text · 累计下载 3454782 · 点赞 3334",
         "核心特性标签：transformers, safetensors, glm5_next, image-text-to-text"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -406,10 +406,10 @@
       "version": "text-generation",
       "title": "GLM-5.3 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3，下载量 647679，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3，下载量 658289，标签：transformers / safetensors / glm_moe_dsa / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.3",
-        "任务类型：text-generation · 累计下载 647679 · 点赞 2638",
+        "任务类型：text-generation · 累计下载 658289 · 点赞 2645",
         "核心特性标签：transformers, safetensors, glm_moe_dsa, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",

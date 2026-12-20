@@ -1,5 +1,5 @@
 {
-  "lastCrawlAt": "2026-12-19T01:03:18.351Z",
+  "lastCrawlAt": "2026-12-20T00:33:05.143Z",
   "latestDate": "2026-12-19",
   "latestWeek": "2026-W51",
   "latestMonth": "2026-12",
@@ -813,6 +813,14 @@
       "url": "https://huggingface.co/Qwen"
     },
     {
+      "id": "antigravity-blog-rss",
+      "label": "Antigravity Official Blog",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 12,
+      "url": "https://antigravity.google/blog/rss.xml"
+    },
+    {
       "id": "hf-zai",
       "label": "HuggingFace (zai-org)",
       "type": "HuggingFace Official Org",
@@ -835,14 +843,6 @@
       "status": "ok",
       "itemCount": 4,
       "url": "https://huggingface.co/moonshotai"
-    },
-    {
-      "id": "antigravity-blog-rss",
-      "label": "Antigravity Official Blog",
-      "type": "Official RSS",
-      "status": "ok",
-      "itemCount": 12,
-      "url": "https://antigravity.google/blog/rss.xml"
     },
     {
       "id": "hf-bytedance-seed",
