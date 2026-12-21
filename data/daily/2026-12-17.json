@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-20T00:33:04.865Z",
+  "updatedAt": "2026-12-21T00:57:25.899Z",
   "items": [
     {
       "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
@@ -355,10 +355,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3.1-Pro 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 181506，标签：transformers / safetensors / kimi_k31 / text-generation。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 184479，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 181506 · 点赞 2430",
+        "任务类型：image-text-to-text · 累计下载 184479 · 点赞 2467",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",

@@ -1,5 +1,154 @@
 {
-  "crawledAt": "2026-12-20T00:33:05.124Z",
-  "count": 0,
-  "items": []
+  "crawledAt": "2026-12-21T00:57:25.946Z",
+  "count": 3,
+  "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-13",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T00:37:03Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.13",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.13 (0.180.0-alpha.13)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.13",
+      "highlights": [
+        "Release 0.180.0-alpha.13"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.13\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-12",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T22:30:07Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.12",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.12 (0.180.0-alpha.12)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.12",
+      "highlights": [
+        "Release 0.180.0-alpha.12"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.12\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-SCAIL-2",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T06:21:11.000Z",
+      "toolName": "SCAIL-2",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-to-video",
+      "title": "SCAIL-2 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 SCAIL-2，下载量 15656，标签：scail-2 / character-animation / video-generation / pose-driven。",
+      "highlights": [
+        "官方开源仓库：zai-org/SCAIL-2",
+        "任务类型：image-to-video · 累计下载 15656 · 点赞 371",
+        "核心特性标签：scail-2, character-animation, video-generation, pose-driven"
+      ],
+      "previousGen": "GLM-5 / GLM-5.3",
+      "vsPrevious": {
+        "pros": [
+          "2026-12 最新升级至 1.05M 上下文，且 API 定价大幅下探至 $1.40 / $4.40 per 1M",
+          "在 SWE-bench 与多轮终端 Tool-Use 基准中保持国内第一梯队稳定性"
+        ],
+        "cons": [
+          "私有化部署高并发吞吐需较高显存规格"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥1.4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/SCAIL-2",
+      "catalogModelId": "glm-54",
+      "verified": true
+    }
+  ]
 }
