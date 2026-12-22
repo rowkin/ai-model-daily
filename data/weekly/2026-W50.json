@@ -3,7 +3,7 @@
   "label": "2026 第50周 (12-07 ~ 12-13)",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-13",
-  "updatedAt": "2026-12-21T00:57:25.933Z",
+  "updatedAt": "2026-12-22T03:04:45.786Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261213-g2ecf9dce4",
@@ -969,11 +969,11 @@
       "ideTag": null,
       "spotlight": false,
       "version": "Official Post",
-      "title": "Search Live adds new visual responses for your voice conversations.",
+      "title": "Playground is expanding to more countries and languages around the world.",
       "changeType": "feature",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\"&gt;Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\"&gt;Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "highlights": [
-        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\"&gt;Google Search Live now delivers visual response"
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\"&gt;Google Playground expands to 30+ new countries and 40"
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -983,7 +983,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "verified": true
     },
     {
@@ -1057,10 +1057,10 @@
       "version": "image-text-to-text",
       "title": "Qwen4-35B-A3B-FP8 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 449286，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 456751，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B-FP8",
-        "任务类型：image-text-to-text · 累计下载 449286 · 点赞 1135",
+        "任务类型：image-text-to-text · 累计下载 456751 · 点赞 1143",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -1088,10 +1088,10 @@
       "version": "image-text-to-text",
       "title": "Qwen4-35B-A3B 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 439362，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 455790，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B",
-        "任务类型：image-text-to-text · 累计下载 439362 · 点赞 10926",
+        "任务类型：image-text-to-text · 累计下载 455790 · 点赞 11128",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-21T00:57:25.904Z",
+  "updatedAt": "2026-12-22T03:04:45.767Z",
   "items": [
     {
       "id": "or-openai-gpt-6-3-astra",
@@ -229,11 +229,11 @@
       "ideTag": null,
       "spotlight": false,
       "version": "Official Post",
-      "title": "Search Live adds new visual responses for your voice conversations.",
+      "title": "Playground is expanding to more countries and languages around the world.",
       "changeType": "feature",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\"&gt;Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\"&gt;Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "highlights": [
-        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\"&gt;Google Search Live now delivers visual response"
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\"&gt;Google Playground expands to 30+ new countries and 40"
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -243,7 +243,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "verified": true
     }
   ]

@@ -3,7 +3,7 @@
   "label": "2026 第51周 (12-14 ~ 12-20)",
   "weekStart": "2026-12-14",
   "weekEnd": "2026-12-20",
-  "updatedAt": "2026-12-21T00:57:25.932Z",
+  "updatedAt": "2026-12-22T03:04:45.785Z",
   "items": [
     {
       "id": "gh-openai-codex-rust-v0-180-0-alpha-8",
@@ -2105,10 +2105,10 @@
       "version": "image-to-video",
       "title": "SCAIL-2 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 SCAIL-2，下载量 15656，标签：scail-2 / character-animation / video-generation / pose-driven。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 SCAIL-2，下载量 20279，标签：scail-2 / character-animation / video-generation / pose-driven。",
       "highlights": [
         "官方开源仓库：zai-org/SCAIL-2",
-        "任务类型：image-to-video · 累计下载 15656 · 点赞 371",
+        "任务类型：image-to-video · 累计下载 20279 · 点赞 373",
         "核心特性标签：scail-2, character-animation, video-generation, pose-driven"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -2242,10 +2242,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3.1-Pro 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 184479，标签：transformers / safetensors / kimi_k31 / text-generation。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 187819，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 184479 · 点赞 2467",
+        "任务类型：image-text-to-text · 累计下载 187819 · 点赞 2517",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",
@@ -2354,10 +2354,10 @@
       "version": "image-text-to-text",
       "title": "DeepSeek-V4.1-Flash-1214 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 121760，标签：transformers / safetensors / deepseek_v41 / text-generation。",
+      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 134345，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "任务类型：image-text-to-text · 累计下载 121760 · 点赞 4312",
+        "任务类型：image-text-to-text · 累计下载 134345 · 点赞 4557",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",
@@ -2414,11 +2414,11 @@
       "pricing": {
         "currency": "USD",
         "inputPer1M": 0.034,
-        "cachedInputPer1M": 0.016,
-        "outputPer1M": 0.6
+        "cachedInputPer1M": 0.009,
+        "outputPer1M": 0.46
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.034/1M · 缓存 $0.016/1M · 输出 $0.6/1M",
+      "tokenImpact": "实时 API 单价：输入 $0.034/1M · 缓存 $0.009/1M · 输出 $0.46/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
@@ -2437,10 +2437,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 70435，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 71836，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Instruct",
-        "任务类型：text-generation · 累计下载 70435 · 点赞 505",
+        "任务类型：text-generation · 累计下载 71836 · 点赞 505",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -2468,10 +2468,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 3965，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 3930，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base",
-        "任务类型：text-generation · 累计下载 3965 · 点赞 70",
+        "任务类型：text-generation · 累计下载 3930 · 点赞 70",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -2499,10 +2499,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base-woSyn 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 886，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 891，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base-woSyn",
-        "任务类型：text-generation · 累计下载 886 · 点赞 56",
+        "任务类型：text-generation · 累计下载 891 · 点赞 56",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",

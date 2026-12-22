@@ -1,7 +1,105 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T00:57:25.896Z",
+  "updatedAt": "2026-12-22T03:04:45.761Z",
   "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-16",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T10:23:41Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.16",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.16 (0.180.0-alpha.16)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.16",
+      "highlights": [
+        "Release 0.180.0-alpha.16"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.16\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-15",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T06:34:25Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.15",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.15 (0.180.0-alpha.15)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.15",
+      "highlights": [
+        "Release 0.180.0-alpha.15"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.15\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
     {
       "id": "gh-openai-codex-rust-v0-180-0-alpha-13",
       "date": "2026-12-21",
@@ -49,6 +147,35 @@
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
       "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-21",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "changeType": "major",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "highlights": [
+        "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "verified": true
     },
     {

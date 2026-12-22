@@ -3,8 +3,462 @@
   "label": "2026 第52周 (12-21 ~ 12-27)",
   "weekStart": "2026-12-21",
   "weekEnd": "2026-12-27",
-  "updatedAt": "2026-12-21T00:57:25.932Z",
+  "updatedAt": "2026-12-22T03:04:45.785Z",
   "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-20",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T01:27:43Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.20",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.20 (0.180.0-alpha.20)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.20",
+      "highlights": [
+        "Release 0.180.0-alpha.20"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.20\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "or-openai-gpt-6-2-cyber",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-21T21:25:42.000Z",
+      "toolName": "OpenAI: GPT-6.2 Cyber",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1.05M Context",
+      "title": "OpenAI: GPT-6.2 Cyber 上线发布",
+      "changeType": "major",
+      "summary": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerab",
+      "highlights": [
+        "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerab"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 40,
+        "cachedInputPer1M": 2,
+        "outputPer1M": 200
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $40/1M · 缓存 $2/1M · 输出 $200/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/openai/gpt-6.2-cyber",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-19",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-21T20:57:22Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.19",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.19 (0.180.0-alpha.19)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.19",
+      "highlights": [
+        "Release 0.180.0-alpha.19"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.19\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-anthropic-claude-code-v2-1-354",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-21T19:35:06Z",
+      "toolName": "Anthropic Claude Code",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v2.1.354",
+      "title": "Anthropic Claude Code v2.1.354 发布",
+      "changeType": "pricing",
+      "summary": "What's changed",
+      "highlights": [
+        "What's changed",
+        "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+        "Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+        "Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-"
+      ],
+      "rawExcerpt": "## What's changed\n\n- Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok\n- Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok\n- Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use `/model claude-opus-5-5`\n- Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with `/effort` or `/autocompact`\n- On Enterprise plans, Opus 5.6 and Sonnet 5.6 are off at first, and an admin can turn them on. `opus`, `sonnet` and saved 5.5 picks then use them; the default stays on Opus 5.5 for now\n- Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (`bedrock-mantle`)\n- Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)\n- Changed new sessions with fast mode on, in the terminal and VS Code, to stay on Opus 5.5 where Opus 5.6 can't run fast; pick Opus 5.6 in the model menu to switch\n- Changed the default Opus to one that requires data retention, unless your organization is confirmed for zero data retention with it; to stay on Opus 5.5, set `ANTHROPIC_DEFAULT_OPUS_MODEL`\n- Changed the Claude apps gateway to stay on the 5.5 models",
+      "previousGen": "Claude Sonnet 4.5",
+      "vsPrevious": {
+        "pros": [
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+        ],
+        "cons": [
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 720,
+        "tps": 95,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.89,
+        "avgTurnsPerTask": 1.3
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 89%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · anthropics/claude-code",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "catalogModelId": "claude-code-sonnet55",
+      "verified": true
+    },
+    {
+      "id": "or-anthropic-claude-opus-5-6",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-21T18:22:39.000Z",
+      "toolName": "Anthropic: Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1M Context",
+      "title": "Anthropic: Claude Opus 5.6 上线发布",
+      "changeType": "major",
+      "summary": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a larg",
+      "highlights": [
+        "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a larg"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 4,
+        "cachedInputPer1M": 0.2,
+        "outputPer1M": 20
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "实时 API 单价：输入 $4/1M · 缓存 $0.2/1M · 输出 $20/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-5.6",
+      "verified": true
+    },
+    {
+      "id": "or-anthropic-claude-sonnet-5-6",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-21T18:22:38.000Z",
+      "toolName": "Anthropic: Claude Sonnet 5.6",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "1M Context",
+      "title": "Anthropic: Claude Sonnet 5.6 上线发布",
+      "changeType": "major",
+      "summary": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropi",
+      "highlights": [
+        "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropi"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "实时 API 单价：输入 $2/1M · 缓存 $0.1/1M · 输出 $10/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-18",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-21T18:02:07Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.18",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.18 (0.180.0-alpha.18)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.18",
+      "highlights": [
+        "Release 0.180.0-alpha.18"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.18\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-12-22",
+      "publishedAt": "Mon, 21 Dec 2026 18:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "Introducing Google Antigravity on Android and iOS",
+      "changeType": "major",
+      "summary": "Google Antigravity is now available as a native mobile app on Android and iOS.",
+      "highlights": [
+        "Google Antigravity is now available as a native mobile app on Android and iOS."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/antigravity-mobile",
+      "verified": true
+    },
+    {
+      "id": "rss-google-ai-rss-aHR0cHM6Ly9ibG9nLm",
+      "date": "2026-12-22",
+      "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "toolName": "Google",
+      "vendor": "Google",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": null,
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "changeType": "patch",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\"&gt;Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "highlights": [
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\"&gt;Here are 70 of Google's most helpful A"
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Google AI Official Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-16",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T10:23:41Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.16",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.16 (0.180.0-alpha.16)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.16",
+      "highlights": [
+        "Release 0.180.0-alpha.16"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.16\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-180-0-alpha-15",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T06:34:25Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.180.0-alpha.15",
+      "title": "OpenAI Codex CLI rust-v0.180.0-alpha.15 (0.180.0-alpha.15)",
+      "changeType": "patch",
+      "summary": "Release 0.180.0-alpha.15",
+      "highlights": [
+        "Release 0.180.0-alpha.15"
+      ],
+      "rawExcerpt": "Release 0.180.0-alpha.15\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
     {
       "id": "gh-openai-codex-rust-v0-180-0-alpha-13",
       "date": "2026-12-21",
@@ -52,6 +506,35 @@
       "sourceName": "GitHub · openai/codex",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
       "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
+      "date": "2026-12-21",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "toolName": "OpenAI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "global-foundation",
+      "categoryLabel": "海外基座模型",
+      "ideTag": "chatgpt-codex",
+      "spotlight": true,
+      "version": "Official Post",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "changeType": "major",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "highlights": [
+        "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "OpenAI Official News",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "verified": true
     },
     {
