@@ -3,7 +3,7 @@
   "label": "2026 第25周 (06-15 ~ 06-21)",
   "weekStart": "2026-06-15",
   "weekEnd": "2026-06-21",
-  "updatedAt": "2026-12-22T03:04:45.788Z",
+  "updatedAt": "2026-12-23T01:58:58.601Z",
   "items": [
     {
       "id": "hf-moonshotai-Kimi-K2-7-Code",
@@ -18,10 +18,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K2.7-Code 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K2.7-Code，下载量 69600，标签：transformers / safetensors / kimi_k25 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K2.7-Code，下载量 69402，标签：transformers / safetensors / kimi_k25 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K2.7-Code",
-        "任务类型：image-text-to-text · 累计下载 69600 · 点赞 1420",
+        "任务类型：image-text-to-text · 累计下载 69402 · 点赞 1420",
         "核心特性标签：transformers, safetensors, kimi_k25, feature-extraction"
       ],
       "previousGen": "Kimi-K2",

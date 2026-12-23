@@ -1,7 +1,57 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T03:04:45.760Z",
+  "updatedAt": "2026-12-23T01:58:58.578Z",
   "items": [
+    {
+      "id": "gh-anthropic-claude-code-v2-1-355",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T05:55:45Z",
+      "toolName": "Anthropic Claude Code",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v2.1.355",
+      "title": "Anthropic Claude Code v2.1.355 发布",
+      "changeType": "patch",
+      "summary": "What's changed",
+      "highlights": [
+        "What's changed",
+        "Bug fixes and reliability improvements"
+      ],
+      "rawExcerpt": "## What's changed\n\n- Bug fixes and reliability improvements\n",
+      "previousGen": "Claude Sonnet 4.5",
+      "vsPrevious": {
+        "pros": [
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+        ],
+        "cons": [
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 720,
+        "tps": 95,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.89,
+        "avgTurnsPerTask": 1.3
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 89%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · anthropics/claude-code",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "catalogModelId": "claude-code-sonnet55",
+      "verified": true
+    },
     {
       "id": "gh-openai-codex-rust-v0-180-0-alpha-20",
       "date": "2026-12-22",

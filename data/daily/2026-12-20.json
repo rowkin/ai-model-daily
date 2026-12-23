@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-22T03:04:45.761Z",
+  "updatedAt": "2026-12-23T01:58:58.578Z",
   "items": [
     {
       "id": "hf-zai-org-SCAIL-2",
@@ -15,10 +15,10 @@
       "version": "image-to-video",
       "title": "SCAIL-2 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 SCAIL-2，下载量 20279，标签：scail-2 / character-animation / video-generation / pose-driven。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 SCAIL-2，下载量 20838，标签：scail-2 / character-animation / video-generation / pose-driven。",
       "highlights": [
         "官方开源仓库：zai-org/SCAIL-2",
-        "任务类型：image-to-video · 累计下载 20279 · 点赞 373",
+        "任务类型：image-to-video · 累计下载 20838 · 点赞 373",
         "核心特性标签：scail-2, character-animation, video-generation, pose-driven"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
