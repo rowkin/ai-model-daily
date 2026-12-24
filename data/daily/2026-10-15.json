@@ -1,6 +1,6 @@
 {
   "date": "2026-10-15",
-  "updatedAt": "2026-12-23T01:58:58.591Z",
+  "updatedAt": "2026-12-24T02:17:27.813Z",
   "items": [
     {
       "id": "hf-zai-org-GLM-5-3-Flash-BF16",
@@ -15,10 +15,10 @@
       "version": "image-text-to-text",
       "title": "GLM-5.3-Flash-BF16 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash-BF16，下载量 68575，标签：transformers / safetensors / glm5_next / image-text-to-text。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.3-Flash-BF16，下载量 68671，标签：transformers / safetensors / glm5_next / image-text-to-text。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.3-Flash-BF16",
-        "任务类型：image-text-to-text · 累计下载 68575 · 点赞 95",
+        "任务类型：image-text-to-text · 累计下载 68671 · 点赞 96",
         "核心特性标签：transformers, safetensors, glm5_next, image-text-to-text"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
