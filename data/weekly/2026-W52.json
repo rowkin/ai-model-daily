@@ -3,8 +3,332 @@
   "label": "2026 第52周 (12-21 ~ 12-27)",
   "weekStart": "2026-12-21",
   "weekEnd": "2026-12-27",
-  "updatedAt": "2026-12-24T02:17:27.870Z",
+  "updatedAt": "2026-12-25T02:13:11.975Z",
   "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-21",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T01:41:49Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.21",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.21 (0.181.0-alpha.21)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.21",
+      "highlights": [
+        "Release 0.181.0-alpha.21"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.21\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-20",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-24T23:52:51Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.20",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.20 (0.181.0-alpha.20)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.20",
+      "highlights": [
+        "Release 0.181.0-alpha.20"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.20\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-19",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-24T22:18:05Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.19",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.19 (0.181.0-alpha.19)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.19",
+      "highlights": [
+        "Release 0.181.0-alpha.19"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.19\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-18",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-24T18:09:07Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.18",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.18 (0.181.0-alpha.18)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.18",
+      "highlights": [
+        "Release 0.181.0-alpha.18"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.18\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-17",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-24T16:28:08Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.17",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.17 (0.181.0-alpha.17)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.17",
+      "highlights": [
+        "Release 0.181.0-alpha.17"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.17\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
+      "date": "2026-12-24",
+      "publishedAt": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "toolName": "Google Antigravity",
+      "vendor": "Google Antigravity",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "ideTag": "antigravity",
+      "spotlight": true,
+      "version": "Antigravity Blog",
+      "title": "Build a holiday virtual fireplace with Antigravity Apps",
+      "changeType": "patch",
+      "summary": "Build, customize, and deploy an interactive holiday virtual fireplace on a live .cloud.run URL.",
+      "highlights": [
+        "Build, customize, and deploy an interactive holiday virtual fireplace on a live .cloud.run URL."
+      ],
+      "previousGen": "上一代官方版本",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": null,
+      "contextWindow": null,
+      "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
+      "sourceType": "official_blog",
+      "sourceName": "Antigravity Official Blog",
+      "sourceUrl": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps",
+      "verified": true
+    },
+    {
+      "id": "gh-anthropic-claude-code-v2-1-358",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T03:55:01Z",
+      "toolName": "Anthropic Claude Code",
+      "vendor": "Anthropic",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v2.1.358",
+      "title": "Anthropic Claude Code v2.1.358 发布",
+      "changeType": "patch",
+      "summary": "What's changed",
+      "highlights": [
+        "What's changed",
+        "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing"
+      ],
+      "rawExcerpt": "## What's changed\n\n- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing\n",
+      "previousGen": "Claude Sonnet 4.5",
+      "vsPrevious": {
+        "pros": [
+          "相比 4.5 降价约 33%（$3/$15 -> $2/$10），Cache Read 低至 $0.10/1M，长仓循环性价比跃升",
+          "原生 1M 上下文与稳健的 Subagent 并行编排，多文件重构一次通过率达 89%"
+        ],
+        "cons": [
+          "超复杂跨系统架构推演仍建议切换 Opus 5.5（$4/$20）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 720,
+        "tps": 95,
+        "reasoningOverhead": 1.3,
+        "passAt1": 0.89,
+        "avgTurnsPerTask": 1.3
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 2,
+        "cachedInputPer1M": 0.1,
+        "outputPer1M": 10
+      },
+      "contextWindow": "1M",
+      "tokenImpact": "基准 $2/1M 输入，Pass@1 约 89%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · anthropics/claude-code",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "catalogModelId": "claude-code-sonnet55",
+      "verified": true
+    },
     {
       "id": "gh-openai-codex-rust-v0-181-0-alpha-14",
       "date": "2026-12-24",
@@ -940,9 +1264,9 @@
       "version": "Antigravity Blog",
       "title": "Introducing Google Antigravity on Android and iOS",
       "changeType": "major",
-      "summary": "Google Antigravity is now available as a native mobile app on Android and iOS.",
+      "summary": "Google Antigravity is now available as a native mobile app on Android and iOS. Build locally or remotely, watch live progress, and guide agents in real time on mobile devices.",
       "highlights": [
-        "Google Antigravity is now available as a native mobile app on Android and iOS."
+        "Google Antigravity is now available as a native mobile app on Android and iOS. Build locally or remotely, watch live progress, and guide agents in real time on mobile devices."
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -1210,6 +1534,56 @@
       "verified": true
     },
     {
+      "id": "hf-zai-org-GLM-5-4-FP8",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T15:45:48.000Z",
+      "toolName": "GLM-5.4-FP8",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "text-generation",
+      "title": "GLM-5.4-FP8 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 449，标签：transformers / safetensors / glm_loop / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.4-FP8",
+        "任务类型：text-generation · 累计下载 449 · 点赞 15",
+        "核心特性标签：transformers, safetensors, glm_loop, text-generation"
+      ],
+      "previousGen": "GLM-5 / GLM-5.3",
+      "vsPrevious": {
+        "pros": [
+          "2026-12 最新升级至 1.05M 上下文，且 API 定价大幅下探至 $1.40 / $4.40 per 1M",
+          "在 SWE-bench 与多轮终端 Tool-Use 基准中保持国内第一梯队稳定性"
+        ],
+        "cons": [
+          "私有化部署高并发吞吐需较高显存规格"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥1.4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4-FP8",
+      "catalogModelId": "glm-54",
+      "verified": true
+    },
+    {
       "id": "hf-zai-org-GLM-5-4-BF16",
       "date": "2026-12-23",
       "publishedAt": "2026-12-23T15:32:49.000Z",
@@ -1222,10 +1596,10 @@
       "version": "text-generation",
       "title": "GLM-5.4-BF16 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 126，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 1887，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4-BF16",
-        "任务类型：text-generation · 累计下载 126 · 点赞 48",
+        "任务类型：text-generation · 累计下载 1887 · 点赞 60",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -1272,10 +1646,10 @@
       "version": "text-generation",
       "title": "GLM-5.4 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 328，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 4275，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4",
-        "任务类型：text-generation · 累计下载 328 · 点赞 577",
+        "任务类型：text-generation · 累计下载 4275 · 点赞 793",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-24T02:17:27.755Z",
+  "updatedAt": "2026-12-25T02:13:11.720Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -130,9 +130,9 @@
       "version": "Antigravity Blog",
       "title": "Nano Banana 3 in Google Antigravity",
       "changeType": "patch",
-      "summary": "Starting today, Nano Banana 3 is rolling out in Google Antigravity.",
+      "summary": "Nano Banana 3 is now available in Antigravity with improved quality and precise control for image generation tasks, built directly into your workflows.",
       "highlights": [
-        "Starting today, Nano Banana 3 is rolling out in Google Antigravity."
+        "Nano Banana 3 is now available in Antigravity with improved quality and precise control for image generation tasks, built directly into your workflows."
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-24T02:17:27.683Z",
+  "updatedAt": "2026-12-25T02:13:11.508Z",
   "items": [
     {
       "id": "gh-anthropic-claude-code-v2-1-355",
@@ -364,9 +364,9 @@
       "version": "Antigravity Blog",
       "title": "Introducing Google Antigravity on Android and iOS",
       "changeType": "major",
-      "summary": "Google Antigravity is now available as a native mobile app on Android and iOS.",
+      "summary": "Google Antigravity is now available as a native mobile app on Android and iOS. Build locally or remotely, watch live progress, and guide agents in real time on mobile devices.",
       "highlights": [
-        "Google Antigravity is now available as a native mobile app on Android and iOS."
+        "Google Antigravity is now available as a native mobile app on Android and iOS. Build locally or remotely, watch live progress, and guide agents in real time on mobile devices."
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
