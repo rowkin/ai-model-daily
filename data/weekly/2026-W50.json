@@ -3,7 +3,7 @@
   "label": "2026 第50周 (12-07 ~ 12-13)",
   "weekStart": "2026-12-07",
   "weekEnd": "2026-12-13",
-  "updatedAt": "2026-12-25T02:13:11.994Z",
+  "updatedAt": "2026-12-26T02:03:53.047Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-75-0-nightly-20261213-g2ecf9dce4",
@@ -1057,10 +1057,10 @@
       "version": "image-text-to-text",
       "title": "Qwen4-35B-A3B-FP8 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 492676，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 506624，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B-FP8",
-        "任务类型：image-text-to-text · 累计下载 492676 · 点赞 1149",
+        "任务类型：image-text-to-text · 累计下载 506624 · 点赞 1153",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -1088,10 +1088,10 @@
       "version": "image-text-to-text",
       "title": "Qwen4-35B-A3B 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 516189，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 536454，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B",
-        "任务类型：image-text-to-text · 累计下载 516189 · 点赞 11626",
+        "任务类型：image-text-to-text · 累计下载 536454 · 点赞 11730",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",

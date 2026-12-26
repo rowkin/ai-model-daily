@@ -1,8 +1,57 @@
 {
   "monthKey": "2026-12",
   "label": "2026年12月",
-  "updatedAt": "2026-12-25T02:13:11.998Z",
+  "updatedAt": "2026-12-26T02:03:53.276Z",
   "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-22",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T04:29:15Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.22",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.22 (0.181.0-alpha.22)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.22",
+      "highlights": [
+        "Release 0.181.0-alpha.22"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.22\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
     {
       "id": "gh-openai-codex-rust-v0-181-0-alpha-21",
       "date": "2026-12-25",
@@ -4658,6 +4707,39 @@
       "verified": true
     },
     {
+      "id": "or-moonshotai-kimi-k3-2-flash",
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T13:57:46.000Z",
+      "toolName": "MoonshotAI: Kimi K3.2 Flash",
+      "vendor": "月之暗面 Moonshot",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "1.05M Context",
+      "title": "MoonshotAI: Kimi K3.2 Flash 上线发布",
+      "changeType": "major",
+      "summary": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensiti",
+      "highlights": [
+        "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensiti"
+      ],
+      "previousGen": "上一代同系列基座模型",
+      "vsPrevious": null,
+      "metrics": null,
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 0.3,
+        "cachedInputPer1M": 0.006,
+        "outputPer1M": 1.2
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "实时 API 单价：输入 $0.3/1M · 缓存 $0.006/1M · 输出 $1.2/1M",
+      "sourceType": "model_registry",
+      "sourceName": "OpenRouter · Live Model Registry",
+      "sourceUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "verified": true
+    },
+    {
       "id": "hf-zai-org-GLM-5-4-FP8",
       "date": "2026-12-23",
       "publishedAt": "2026-12-23T15:45:48.000Z",
@@ -4670,10 +4752,10 @@
       "version": "text-generation",
       "title": "GLM-5.4-FP8 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 449，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 2709，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4-FP8",
-        "任务类型：text-generation · 累计下载 449 · 点赞 15",
+        "任务类型：text-generation · 累计下载 2709 · 点赞 19",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -4720,10 +4802,10 @@
       "version": "text-generation",
       "title": "GLM-5.4-BF16 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 1887，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 5262，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4-BF16",
-        "任务类型：text-generation · 累计下载 1887 · 点赞 60",
+        "任务类型：text-generation · 累计下载 5262 · 点赞 61",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -4770,10 +4852,10 @@
       "version": "text-generation",
       "title": "GLM-5.4 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 4275，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 9103，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4",
-        "任务类型：text-generation · 累计下载 4275 · 点赞 793",
+        "任务类型：text-generation · 累计下载 9103 · 点赞 860",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -4820,10 +4902,10 @@
       "version": "image-to-video",
       "title": "SCAIL-2 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 SCAIL-2，下载量 21329，标签：scail-2 / character-animation / video-generation / pose-driven。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 SCAIL-2，下载量 21846，标签：scail-2 / character-animation / video-generation / pose-driven。",
       "highlights": [
         "官方开源仓库：zai-org/SCAIL-2",
-        "任务类型：image-to-video · 累计下载 21329 · 点赞 371",
+        "任务类型：image-to-video · 累计下载 21846 · 点赞 371",
         "核心特性标签：scail-2, character-animation, video-generation, pose-driven"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -4957,10 +5039,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3.1-Pro 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 195022，标签：transformers / safetensors / kimi_k31 / text-generation。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 184917，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 195022 · 点赞 2640",
+        "任务类型：image-text-to-text · 累计下载 184917 · 点赞 2655",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",
@@ -5069,10 +5151,10 @@
       "version": "image-text-to-text",
       "title": "DeepSeek-V4.1-Flash-1214 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 195267，标签：transformers / safetensors / deepseek_v41 / text-generation。",
+      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1214，下载量 210061，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "任务类型：image-text-to-text · 累计下载 195267 · 点赞 5020",
+        "任务类型：image-text-to-text · 累计下载 210061 · 点赞 5106",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",
@@ -5128,12 +5210,12 @@
       "metrics": null,
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 0.01,
-        "cachedInputPer1M": 0.09,
-        "outputPer1M": 0.12
+        "inputPer1M": 0.02,
+        "cachedInputPer1M": 0.018,
+        "outputPer1M": 0.1
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.01/1M · 缓存 $0.09/1M · 输出 $0.12/1M",
+      "tokenImpact": "实时 API 单价：输入 $0.02/1M · 缓存 $0.018/1M · 输出 $0.1/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
@@ -5152,10 +5234,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 76907，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Instruct，下载量 77874，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Instruct",
-        "任务类型：text-generation · 累计下载 76907 · 点赞 505",
+        "任务类型：text-generation · 累计下载 77874 · 点赞 505",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -5183,10 +5265,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 3051，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base，下载量 2913，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base",
-        "任务类型：text-generation · 累计下载 3051 · 点赞 70",
+        "任务类型：text-generation · 累计下载 2913 · 点赞 70",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -5214,10 +5296,10 @@
       "version": "text-generation",
       "title": "Seed-OSS-36B-Base-woSyn 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 1076，标签：transformers / safetensors / seed_oss / text-generation。",
+      "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 Seed-OSS-36B-Base-woSyn，下载量 1117，标签：transformers / safetensors / seed_oss / text-generation。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/Seed-OSS-36B-Base-woSyn",
-        "任务类型：text-generation · 累计下载 1076 · 点赞 56",
+        "任务类型：text-generation · 累计下载 1117 · 点赞 56",
         "核心特性标签：transformers, safetensors, seed_oss, text-generation"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -5361,10 +5443,10 @@
       "version": "image-text-to-text",
       "title": "Qwen4-35B-A3B-FP8 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 492676，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B-FP8，下载量 506624，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B-FP8",
-        "任务类型：image-text-to-text · 累计下载 492676 · 点赞 1149",
+        "任务类型：image-text-to-text · 累计下载 506624 · 点赞 1153",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -5392,10 +5474,10 @@
       "version": "image-text-to-text",
       "title": "Qwen4-35B-A3B 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 516189，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen4-35B-A3B，下载量 536454，标签：transformers / safetensors / qwen4_moe / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen4-35B-A3B",
-        "任务类型：image-text-to-text · 累计下载 516189 · 点赞 11626",
+        "任务类型：image-text-to-text · 累计下载 536454 · 点赞 11730",
         "核心特性标签：transformers, safetensors, qwen4_moe, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -5669,10 +5751,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 337353，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 325959，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3",
-        "任务类型：image-text-to-text · 累计下载 337353 · 点赞 11902",
+        "任务类型：image-text-to-text · 累计下载 325959 · 点赞 11905",
         "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
       ],
       "previousGen": "Kimi-K2",
