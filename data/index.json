@@ -1,13 +1,29 @@
 {
-  "lastCrawlAt": "2026-12-26T02:03:53.506Z",
-  "latestDate": "2026-12-25",
+  "lastCrawlAt": "2026-12-27T01:15:02.863Z",
+  "latestDate": "2026-12-27",
   "latestWeek": "2026-W52",
   "latestMonth": "2026-12",
-  "totalDays": 66,
+  "totalDays": 68,
   "totalWeeks": 25,
   "totalMonths": 13,
-  "totalItems": 197,
+  "totalItems": 199,
   "dates": [
+    {
+      "date": "2026-12-27",
+      "count": 1,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "count": 1,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent"
+      ]
+    },
     {
       "date": "2026-12-25",
       "count": 7,
@@ -571,8 +587,8 @@
       "label": "2026 第52周 (12-21 ~ 12-27)",
       "weekStart": "2026-12-21",
       "weekEnd": "2026-12-27",
-      "count": 39,
-      "spotlightCount": 35
+      "count": 41,
+      "spotlightCount": 37
     },
     {
       "weekKey": "2026-W51",
@@ -771,8 +787,8 @@
     {
       "monthKey": "2026-12",
       "label": "2026年12月",
-      "count": 137,
-      "spotlightCount": 106
+      "count": 139,
+      "spotlightCount": 108
     },
     {
       "monthKey": "2026-11",
@@ -858,20 +874,20 @@
       "url": "https://artificialanalysis.ai/models"
     },
     {
-      "id": "hf-deepseek",
-      "label": "HuggingFace (deepseek-ai)",
-      "type": "HuggingFace Official Org",
-      "status": "ok",
-      "itemCount": 4,
-      "url": "https://huggingface.co/deepseek-ai"
-    },
-    {
       "id": "openrouter-models",
       "label": "OpenRouter Live Model Registry (GPT-6 / Gemini 4 / Claude 5.5 / 国产最新)",
       "type": "Live Model Registry",
       "status": "ok",
       "itemCount": 24,
       "url": "https://openrouter.ai/models"
+    },
+    {
+      "id": "hf-deepseek",
+      "label": "HuggingFace (deepseek-ai)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/deepseek-ai"
     },
     {
       "id": "hf-qwen",

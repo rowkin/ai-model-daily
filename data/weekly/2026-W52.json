@@ -3,8 +3,106 @@
   "label": "2026 第52周 (12-21 ~ 12-27)",
   "weekStart": "2026-12-21",
   "weekEnd": "2026-12-27",
-  "updatedAt": "2026-12-26T02:03:53.046Z",
+  "updatedAt": "2026-12-27T01:15:02.818Z",
   "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-24",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T01:07:08Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.24",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.24 (0.181.0-alpha.24)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.24",
+      "highlights": [
+        "Release 0.181.0-alpha.24"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.24\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-23",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:25:31Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.23",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.23 (0.181.0-alpha.23)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.23",
+      "highlights": [
+        "Release 0.181.0-alpha.23"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.23\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
     {
       "id": "gh-openai-codex-rust-v0-181-0-alpha-22",
       "date": "2026-12-25",
@@ -1628,10 +1726,10 @@
       "version": "text-generation",
       "title": "GLM-5.4-FP8 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 2709，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 4590，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4-FP8",
-        "任务类型：text-generation · 累计下载 2709 · 点赞 19",
+        "任务类型：text-generation · 累计下载 4590 · 点赞 23",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -1678,10 +1776,10 @@
       "version": "text-generation",
       "title": "GLM-5.4-BF16 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 5262，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 15294，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4-BF16",
-        "任务类型：text-generation · 累计下载 5262 · 点赞 61",
+        "任务类型：text-generation · 累计下载 15294 · 点赞 97",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -1728,10 +1826,10 @@
       "version": "text-generation",
       "title": "GLM-5.4 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 9103，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 11852，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4",
-        "任务类型：text-generation · 累计下载 9103 · 点赞 860",
+        "任务类型：text-generation · 累计下载 11852 · 点赞 958",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
