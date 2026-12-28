@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T01:57:56.108Z",
+  "items": [
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-32",
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T20:21:22Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.32",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.32 (0.181.0-alpha.32)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.32",
+      "highlights": [
+        "Release 0.181.0-alpha.32"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.32\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    },
+    {
+      "id": "gh-openai-codex-rust-v0-181-0-alpha-31",
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T18:40:53Z",
+      "toolName": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "rust-v0.181.0-alpha.31",
+      "title": "OpenAI Codex CLI rust-v0.181.0-alpha.31 (0.181.0-alpha.31)",
+      "changeType": "patch",
+      "summary": "Release 0.181.0-alpha.31",
+      "highlights": [
+        "Release 0.181.0-alpha.31"
+      ],
+      "rawExcerpt": "Release 0.181.0-alpha.31\n\n",
+      "previousGen": "GPT-6.2 Astra / GPT-5.3 Codex",
+      "vsPrevious": {
+        "pros": [
+          "Codex 2026-12 最新默认旗舰（Artificial Analysis 榜首梯队），1.05M 上下文 + Terminal-Bench / 复杂重构一次通过率达 94%",
+          "Prompt Caching 缓存命中后输入单价直降 95%（$8.00 -> $0.40/1M），长仓多轮 Agent 循环经济性可控"
+        ],
+        "cons": [
+          "非缓存输入 $8/1M、输出 $40/1M，日常简单 CRUD 建议切换 GPT-6.2 Sol（$2/$10）"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 1050,
+        "tps": 88,
+        "reasoningOverhead": 1.75,
+        "passAt1": 0.94,
+        "avgTurnsPerTask": 1.15
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 8,
+        "cachedInputPer1M": 0.4,
+        "outputPer1M": 40
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $8/1M 输入，Pass@1 约 94%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · openai/codex",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
+      "catalogModelId": "gpt-63-astra",
+      "verified": true
+    }
+  ]
+}

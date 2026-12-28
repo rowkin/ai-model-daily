@@ -1,17 +1,25 @@
 {
-  "lastCrawlAt": "2026-12-27T01:15:02.863Z",
-  "latestDate": "2026-12-27",
-  "latestWeek": "2026-W52",
+  "lastCrawlAt": "2026-12-28T01:57:56.139Z",
+  "latestDate": "2026-12-28",
+  "latestWeek": "2026-W53",
   "latestMonth": "2026-12",
-  "totalDays": 68,
-  "totalWeeks": 25,
+  "totalDays": 69,
+  "totalWeeks": 26,
   "totalMonths": 13,
-  "totalItems": 199,
+  "totalItems": 204,
   "dates": [
     {
+      "date": "2026-12-28",
+      "count": 2,
+      "spotlightCount": 2,
+      "categories": [
+        "coding-agent"
+      ]
+    },
+    {
       "date": "2026-12-27",
-      "count": 1,
-      "spotlightCount": 1,
+      "count": 4,
+      "spotlightCount": 4,
       "categories": [
         "coding-agent"
       ]
@@ -583,12 +591,20 @@
   ],
   "weekly": [
     {
+      "weekKey": "2026-W53",
+      "label": "2026 第53周 (12-28 ~ 01-03)",
+      "weekStart": "2026-12-28",
+      "weekEnd": "2027-01-03",
+      "count": 2,
+      "spotlightCount": 2
+    },
+    {
       "weekKey": "2026-W52",
       "label": "2026 第52周 (12-21 ~ 12-27)",
       "weekStart": "2026-12-21",
       "weekEnd": "2026-12-27",
-      "count": 41,
-      "spotlightCount": 37
+      "count": 44,
+      "spotlightCount": 40
     },
     {
       "weekKey": "2026-W51",
@@ -787,8 +803,8 @@
     {
       "monthKey": "2026-12",
       "label": "2026年12月",
-      "count": 139,
-      "spotlightCount": 108
+      "count": 144,
+      "spotlightCount": 113
     },
     {
       "monthKey": "2026-11",
@@ -890,12 +906,12 @@
       "url": "https://huggingface.co/deepseek-ai"
     },
     {
-      "id": "hf-qwen",
-      "label": "HuggingFace (Qwen)",
-      "type": "HuggingFace Official Org",
+      "id": "openai-codex",
+      "label": "OpenAI Codex CLI (openai/codex)",
+      "type": "GitHub Releases",
       "status": "ok",
-      "itemCount": 4,
-      "url": "https://huggingface.co/Qwen"
+      "itemCount": 5,
+      "url": "https://github.com/openai/codex/releases"
     },
     {
       "id": "antigravity-blog-rss",
@@ -904,6 +920,22 @@
       "status": "ok",
       "itemCount": 12,
       "url": "https://antigravity.google/blog/rss.xml"
+    },
+    {
+      "id": "hf-qwen",
+      "label": "HuggingFace (Qwen)",
+      "type": "HuggingFace Official Org",
+      "status": "ok",
+      "itemCount": 4,
+      "url": "https://huggingface.co/Qwen"
+    },
+    {
+      "id": "openai-news-rss",
+      "label": "OpenAI Official News",
+      "type": "Official RSS",
+      "status": "ok",
+      "itemCount": 12,
+      "url": "https://openai.com/news/rss.xml"
     },
     {
       "id": "hf-zai",
@@ -922,12 +954,12 @@
       "url": "https://huggingface.co/moonshotai"
     },
     {
-      "id": "openai-news-rss",
-      "label": "OpenAI Official News",
-      "type": "Official RSS",
+      "id": "google-gemini-cli",
+      "label": "Google Gemini CLI (google-gemini/gemini-cli)",
+      "type": "GitHub Releases",
       "status": "ok",
-      "itemCount": 12,
-      "url": "https://openai.com/news/rss.xml"
+      "itemCount": 5,
+      "url": "https://github.com/google-gemini/gemini-cli/releases"
     },
     {
       "id": "hf-bytedance-seed",
@@ -952,22 +984,6 @@
       "status": "ok",
       "itemCount": 12,
       "url": "https://qwenlm.github.io/blog/index.xml"
-    },
-    {
-      "id": "openai-codex",
-      "label": "OpenAI Codex CLI (openai/codex)",
-      "type": "GitHub Releases",
-      "status": "ok",
-      "itemCount": 5,
-      "url": "https://github.com/openai/codex/releases"
-    },
-    {
-      "id": "google-gemini-cli",
-      "label": "Google Gemini CLI (google-gemini/gemini-cli)",
-      "type": "GitHub Releases",
-      "status": "ok",
-      "itemCount": 5,
-      "url": "https://github.com/google-gemini/gemini-cli/releases"
     },
     {
       "id": "anthropic-claude-code",
