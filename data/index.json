@@ -1,17 +1,26 @@
 {
-  "lastCrawlAt": "2026-12-28T01:57:56.139Z",
-  "latestDate": "2026-12-28",
+  "lastCrawlAt": "2026-12-29T04:08:36.963Z",
+  "latestDate": "2026-12-29",
   "latestWeek": "2026-W53",
   "latestMonth": "2026-12",
-  "totalDays": 69,
+  "totalDays": 70,
   "totalWeeks": 26,
   "totalMonths": 13,
-  "totalItems": 204,
+  "totalItems": 207,
   "dates": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "count": 2,
-      "spotlightCount": 2,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent",
+        "global-foundation"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "count": 3,
+      "spotlightCount": 3,
       "categories": [
         "coding-agent"
       ]
@@ -595,8 +604,8 @@
       "label": "2026 第53周 (12-28 ~ 01-03)",
       "weekStart": "2026-12-28",
       "weekEnd": "2027-01-03",
-      "count": 2,
-      "spotlightCount": 2
+      "count": 5,
+      "spotlightCount": 4
     },
     {
       "weekKey": "2026-W52",
@@ -803,8 +812,8 @@
     {
       "monthKey": "2026-12",
       "label": "2026年12月",
-      "count": 144,
-      "spotlightCount": 113
+      "count": 147,
+      "spotlightCount": 115
     },
     {
       "monthKey": "2026-11",
@@ -890,12 +899,12 @@
       "url": "https://artificialanalysis.ai/models"
     },
     {
-      "id": "openrouter-models",
-      "label": "OpenRouter Live Model Registry (GPT-6 / Gemini 4 / Claude 5.5 / 国产最新)",
-      "type": "Live Model Registry",
+      "id": "antigravity-blog-rss",
+      "label": "Antigravity Official Blog",
+      "type": "Official RSS",
       "status": "ok",
-      "itemCount": 24,
-      "url": "https://openrouter.ai/models"
+      "itemCount": 12,
+      "url": "https://antigravity.google/blog/rss.xml"
     },
     {
       "id": "hf-deepseek",
@@ -906,20 +915,12 @@
       "url": "https://huggingface.co/deepseek-ai"
     },
     {
-      "id": "openai-codex",
-      "label": "OpenAI Codex CLI (openai/codex)",
-      "type": "GitHub Releases",
+      "id": "openrouter-models",
+      "label": "OpenRouter Live Model Registry (GPT-6 / Gemini 4 / Claude 5.5 / 国产最新)",
+      "type": "Live Model Registry",
       "status": "ok",
-      "itemCount": 5,
-      "url": "https://github.com/openai/codex/releases"
-    },
-    {
-      "id": "antigravity-blog-rss",
-      "label": "Antigravity Official Blog",
-      "type": "Official RSS",
-      "status": "ok",
-      "itemCount": 12,
-      "url": "https://antigravity.google/blog/rss.xml"
+      "itemCount": 24,
+      "url": "https://openrouter.ai/models"
     },
     {
       "id": "hf-qwen",
@@ -954,14 +955,6 @@
       "url": "https://huggingface.co/moonshotai"
     },
     {
-      "id": "google-gemini-cli",
-      "label": "Google Gemini CLI (google-gemini/gemini-cli)",
-      "type": "GitHub Releases",
-      "status": "ok",
-      "itemCount": 5,
-      "url": "https://github.com/google-gemini/gemini-cli/releases"
-    },
-    {
       "id": "hf-bytedance-seed",
       "label": "HuggingFace (ByteDance-Seed)",
       "type": "HuggingFace Official Org",
@@ -984,6 +977,22 @@
       "status": "ok",
       "itemCount": 12,
       "url": "https://qwenlm.github.io/blog/index.xml"
+    },
+    {
+      "id": "openai-codex",
+      "label": "OpenAI Codex CLI (openai/codex)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/openai/codex/releases"
+    },
+    {
+      "id": "google-gemini-cli",
+      "label": "Google Gemini CLI (google-gemini/gemini-cli)",
+      "type": "GitHub Releases",
+      "status": "ok",
+      "itemCount": 5,
+      "url": "https://github.com/google-gemini/gemini-cli/releases"
     },
     {
       "id": "anthropic-claude-code",

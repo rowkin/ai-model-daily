@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-28T01:57:56.116Z",
+  "updatedAt": "2026-12-29T04:08:36.894Z",
   "items": [
     {
       "id": "or-openai-gpt-6-3-astra",
@@ -229,11 +229,11 @@
       "ideTag": null,
       "spotlight": false,
       "version": "Official Post",
-      "title": "Playground is expanding to more countries and languages around the world.",
+      "title": "New updates to SynthID Detector",
       "changeType": "feature",
-      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\"&gt;Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "summary": "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\"&gt;Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "highlights": [
-        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\"&gt;Google Playground expands to 30+ new countries and 40"
+        "&lt;img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\"&gt;Google updates SynthID Detector to che"
       ],
       "previousGen": "上一代官方版本",
       "vsPrevious": null,
@@ -243,7 +243,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Google AI Official Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "verified": true
     }
   ]
