@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-29T04:08:36.890Z",
+  "updatedAt": "2026-12-30T02:29:42.702Z",
   "items": [
     {
       "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
@@ -28,7 +28,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Antigravity Official Blog",
-      "sourceUrl": "https://antigravity.google/blog/agent-view-in-antigravity-cli",
+      "sourceUrl": "https://antigravity.google/blog/agent-view-in-antigravity-cli/",
       "verified": true
     },
     {
@@ -355,10 +355,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3.1-Pro 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 175893，标签：transformers / safetensors / kimi_k31 / text-generation。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3.1-Pro，下载量 180421，标签：transformers / safetensors / kimi_k31 / text-generation。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3.1-Pro",
-        "任务类型：image-text-to-text · 累计下载 175893 · 点赞 2773",
+        "任务类型：image-text-to-text · 累计下载 180421 · 点赞 2819",
         "核心特性标签：transformers, safetensors, kimi_k31, text-generation"
       ],
       "previousGen": "Kimi-K2",

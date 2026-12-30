@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-29T04:08:36.891Z",
+  "updatedAt": "2026-12-30T02:29:42.703Z",
   "items": [
     {
       "id": "gh-openai-codex-rust-v0-180-0-alpha-2",
@@ -448,7 +448,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Antigravity Official Blog",
-      "sourceUrl": "https://antigravity.google/blog/gemini-extends-protein-structure-prediction",
+      "sourceUrl": "https://antigravity.google/blog/gemini-extends-protein-structure-prediction/",
       "verified": true
     },
     {

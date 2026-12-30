@@ -3,7 +3,7 @@
   "label": "2026 第49周 (11-30 ~ 12-06)",
   "weekStart": "2026-11-30",
   "weekEnd": "2026-12-06",
-  "updatedAt": "2026-12-29T04:08:36.952Z",
+  "updatedAt": "2026-12-30T02:29:42.729Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -89,7 +89,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Antigravity Official Blog",
-      "sourceUrl": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork",
+      "sourceUrl": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork/",
       "verified": true
     },
     {
@@ -172,12 +172,12 @@
       "metrics": null,
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 0.02,
-        "cachedInputPer1M": 0,
-        "outputPer1M": 0.15
+        "inputPer1M": 0.06,
+        "cachedInputPer1M": 0.003,
+        "outputPer1M": 0.36
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.02/1M · 输出 $0.15/1M",
+      "tokenImpact": "实时 API 单价：输入 $0.06/1M · 缓存 $0.003/1M · 输出 $0.36/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",
@@ -351,10 +351,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 307011，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 306369，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3",
-        "任务类型：image-text-to-text · 累计下载 307011 · 点赞 11914",
+        "任务类型：image-text-to-text · 累计下载 306369 · 点赞 11914",
         "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
       ],
       "previousGen": "Kimi-K2",

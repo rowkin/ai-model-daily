@@ -3,7 +3,7 @@
   "label": "2026 第48周 (11-23 ~ 11-29)",
   "weekStart": "2026-11-23",
   "weekEnd": "2026-11-29",
-  "updatedAt": "2026-12-29T04:08:36.952Z",
+  "updatedAt": "2026-12-30T02:29:42.729Z",
   "items": [
     {
       "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
@@ -31,7 +31,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Antigravity Official Blog",
-      "sourceUrl": "https://antigravity.google/blog/mcp-apps-in-antigravity",
+      "sourceUrl": "https://antigravity.google/blog/mcp-apps-in-antigravity/",
       "verified": true
     },
     {
@@ -60,7 +60,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Antigravity Official Blog",
-      "sourceUrl": "https://antigravity.google/blog/plugin-ecosystem-momentum",
+      "sourceUrl": "https://antigravity.google/blog/plugin-ecosystem-momentum/",
       "verified": true
     },
     {

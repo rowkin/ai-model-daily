@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-29T04:08:36.895Z",
+  "updatedAt": "2026-12-30T02:29:42.707Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -142,7 +142,7 @@
       "tokenImpact": "官方公告发布，建议点击原文核对新模型能力与 IDE 适配细节。",
       "sourceType": "official_blog",
       "sourceName": "Antigravity Official Blog",
-      "sourceUrl": "https://antigravity.google/blog/nano-banana-3",
+      "sourceUrl": "https://antigravity.google/blog/nano-banana-3/",
       "verified": true
     },
     {
