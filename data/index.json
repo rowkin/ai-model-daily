@@ -1,13 +1,21 @@
 {
-  "lastCrawlAt": "2026-12-30T02:29:42.740Z",
-  "latestDate": "2026-12-29",
+  "lastCrawlAt": "2026-12-31T02:14:42.720Z",
+  "latestDate": "2026-12-31",
   "latestWeek": "2026-W53",
   "latestMonth": "2026-12",
-  "totalDays": 70,
+  "totalDays": 71,
   "totalWeeks": 26,
   "totalMonths": 13,
-  "totalItems": 207,
+  "totalItems": 208,
   "dates": [
+    {
+      "date": "2026-12-31",
+      "count": 1,
+      "spotlightCount": 1,
+      "categories": [
+        "coding-agent"
+      ]
+    },
     {
       "date": "2026-12-29",
       "count": 2,
@@ -604,8 +612,8 @@
       "label": "2026 第53周 (12-28 ~ 01-03)",
       "weekStart": "2026-12-28",
       "weekEnd": "2027-01-03",
-      "count": 5,
-      "spotlightCount": 4
+      "count": 6,
+      "spotlightCount": 5
     },
     {
       "weekKey": "2026-W52",
@@ -812,8 +820,8 @@
     {
       "monthKey": "2026-12",
       "label": "2026年12月",
-      "count": 147,
-      "spotlightCount": 115
+      "count": 148,
+      "spotlightCount": 116
     },
     {
       "monthKey": "2026-11",

@@ -3,8 +3,60 @@
   "label": "2026 第53周 (12-28 ~ 01-03)",
   "weekStart": "2026-12-28",
   "weekEnd": "2027-01-03",
-  "updatedAt": "2026-12-30T02:29:42.726Z",
+  "updatedAt": "2026-12-31T02:14:42.705Z",
   "items": [
+    {
+      "id": "gh-google-gemini-cli-v0-76-0-nightly-20261230-g4b0312ccb",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T00:15:33Z",
+      "toolName": "Google Gemini CLI",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v0.76.0-nightly.20261230.g4b0312ccb",
+      "title": "Google Gemini CLI v0.76.0-nightly.20261230.g4b0312ccb (Release v0.76.0-nightly.20261230.g4b0312ccb)",
+      "changeType": "feature",
+      "summary": "What's Changed",
+      "highlights": [
+        "What's Changed",
+        "fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890",
+        "fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30851",
+        "fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30917"
+      ],
+      "rawExcerpt": "## What's Changed\n* fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890\n* fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30851\n* fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30917\n* fix(build): clear bundle/ before esbuild by @msuozzo in https://github.com/google-gemini/gemini-cli/pull/30978\n* ci(workflows): harden chained E2E workflow context validation, permissions, and fork gating by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30995\n* fix(core): prevent out-of-workspace shell file reads without confirmation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31036\n* ci: migrate npm publishing workflow to OSS Exit Gate by @zarturod in https://github.com/google-gemini/gemini-cli/pull/31018\n* fix(core): prevent headless exit_plan_mode from escalating to YOLO by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31123\n* fix(core): handle ANSI-C quoting and parsed substitutions in shell policy checks by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/31126\n\n## New Contributors\n* @msuozzo made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30978\n* @zarturod made their first ",
+      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
+      "vsPrevious": {
+        "pros": [
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
+        ],
+        "cons": [
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 780,
+        "tps": 115,
+        "reasoningOverhead": 1.45,
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 3,
+        "cachedInputPer1M": 0.15,
+        "outputPer1M": 15
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · google-gemini/gemini-cli",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+      "catalogModelId": "gemini-4-neon",
+      "verified": true
+    },
     {
       "id": "gh-openai-codex-rust-v0-181-0-alpha-34",
       "date": "2026-12-29",
