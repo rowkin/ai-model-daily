@@ -1,28 +1,25 @@
 {
-  "crawledAt": "2026-12-31T02:14:42.719Z",
-  "count": 1,
+  "crawledAt": "2027-01-01T02:30:32.478Z",
+  "count": 4,
   "items": [
     {
-      "id": "gh-google-gemini-cli-v0-76-0-nightly-20261230-g4b0312ccb",
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-31T00:15:33Z",
+      "id": "gh-google-gemini-cli-v0-76-0-nightly-20270101-g4b0312ccb",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T01:59:53Z",
       "toolName": "Google Gemini CLI",
       "vendor": "Google",
       "region": "global",
       "category": "coding-agent",
       "categoryLabel": "产研编码工具",
       "spotlight": true,
-      "version": "v0.76.0-nightly.20261230.g4b0312ccb",
-      "title": "Google Gemini CLI v0.76.0-nightly.20261230.g4b0312ccb (Release v0.76.0-nightly.20261230.g4b0312ccb)",
-      "changeType": "feature",
-      "summary": "What's Changed",
+      "version": "v0.76.0-nightly.20270101.g4b0312ccb",
+      "title": "Google Gemini CLI v0.76.0-nightly.20270101.g4b0312ccb (Release v0.76.0-nightly.20270101.g4b0312ccb)",
+      "changeType": "patch",
+      "summary": "Google Gemini CLI 发布 v0.76.0-nightly.20270101.g4b0312ccb 官方版本更新。",
       "highlights": [
-        "What's Changed",
-        "fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890",
-        "fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30851",
-        "fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30917"
+        "发布官方版本 v0.76.0-nightly.20270101.g4b0312ccb，详见 GitHub Release 说明。"
       ],
-      "rawExcerpt": "## What's Changed\n* fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890\n* fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30851\n* fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30917\n* fix(build): clear bundle/ before esbuild by @msuozzo in https://github.com/google-gemini/gemini-cli/pull/30978\n* ci(workflows): harden chained E2E workflow context validation, permissions, and fork gating by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30995\n* fix(core): prevent out-of-workspace shell file reads without confirmation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31036\n* ci: migrate npm publishing workflow to OSS Exit Gate by @zarturod in https://github.com/google-gemini/gemini-cli/pull/31018\n* fix(core): prevent headless exit_plan_mode from escalating to YOLO by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31123\n* fix(core): handle ANSI-C quoting and parsed substitutions in shell policy checks by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/31126\n\n## New Contributors\n* @msuozzo made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30978\n* @zarturod made their first ",
+      "rawExcerpt": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261230.g4b0312ccb...v0.76.0-nightly.20270101.g4b0312ccb",
       "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
       "vsPrevious": {
         "pros": [
@@ -50,8 +47,158 @@
       "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
       "sourceType": "github_release",
       "sourceName": "GitHub · google-gemini/gemini-cli",
-      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb",
       "catalogModelId": "gemini-4-neon",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-4-FP8",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:24:02.000Z",
+      "toolName": "GLM-5.4-FP8",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "GLM-5.4-FP8 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 13189，标签：transformers / safetensors / glm_loop / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.4-FP8",
+        "任务类型：image-text-to-text · 累计下载 13189 · 点赞 33",
+        "核心特性标签：transformers, safetensors, glm_loop, text-generation"
+      ],
+      "previousGen": "GLM-5 / GLM-5.3",
+      "vsPrevious": {
+        "pros": [
+          "2026-12 最新升级至 1.05M 上下文，且 API 定价大幅下探至 $1.40 / $4.40 per 1M",
+          "在 SWE-bench 与多轮终端 Tool-Use 基准中保持国内第一梯队稳定性"
+        ],
+        "cons": [
+          "私有化部署高并发吞吐需较高显存规格"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥1.4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4-FP8",
+      "catalogModelId": "glm-54",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-4-BF16",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:24:02.000Z",
+      "toolName": "GLM-5.4-BF16",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "GLM-5.4-BF16 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 26509，标签：transformers / safetensors / glm_loop / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.4-BF16",
+        "任务类型：image-text-to-text · 累计下载 26509 · 点赞 224",
+        "核心特性标签：transformers, safetensors, glm_loop, text-generation"
+      ],
+      "previousGen": "GLM-5 / GLM-5.3",
+      "vsPrevious": {
+        "pros": [
+          "2026-12 最新升级至 1.05M 上下文，且 API 定价大幅下探至 $1.40 / $4.40 per 1M",
+          "在 SWE-bench 与多轮终端 Tool-Use 基准中保持国内第一梯队稳定性"
+        ],
+        "cons": [
+          "私有化部署高并发吞吐需较高显存规格"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥1.4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+      "catalogModelId": "glm-54",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-4",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:21:01.000Z",
+      "toolName": "GLM-5.4",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "GLM-5.4 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 26325，标签：transformers / safetensors / glm_loop / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.4",
+        "任务类型：image-text-to-text · 累计下载 26325 · 点赞 1453",
+        "核心特性标签：transformers, safetensors, glm_loop, text-generation"
+      ],
+      "previousGen": "GLM-5 / GLM-5.3",
+      "vsPrevious": {
+        "pros": [
+          "2026-12 最新升级至 1.05M 上下文，且 API 定价大幅下探至 $1.40 / $4.40 per 1M",
+          "在 SWE-bench 与多轮终端 Tool-Use 基准中保持国内第一梯队稳定性"
+        ],
+        "cons": [
+          "私有化部署高并发吞吐需较高显存规格"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥1.4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "catalogModelId": "glm-54",
       "verified": true
     }
   ]

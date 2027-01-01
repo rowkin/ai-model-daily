@@ -3,7 +3,7 @@
   "label": "2026 第49周 (11-30 ~ 12-06)",
   "weekStart": "2026-11-30",
   "weekEnd": "2026-12-06",
-  "updatedAt": "2026-12-31T02:14:42.708Z",
+  "updatedAt": "2027-01-01T02:30:32.468Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -172,12 +172,12 @@
       "metrics": null,
       "pricing": {
         "currency": "USD",
-        "inputPer1M": 0.06,
-        "cachedInputPer1M": 0.003,
-        "outputPer1M": 0.36
+        "inputPer1M": 0.02,
+        "cachedInputPer1M": 0,
+        "outputPer1M": 0.15
       },
       "contextWindow": "1.05M",
-      "tokenImpact": "实时 API 单价：输入 $0.06/1M · 缓存 $0.003/1M · 输出 $0.36/1M",
+      "tokenImpact": "实时 API 单价：输入 $0.02/1M · 输出 $0.15/1M",
       "sourceType": "model_registry",
       "sourceName": "OpenRouter · Live Model Registry",
       "sourceUrl": "https://openrouter.ai/qwen/qwen4-35b-a3b",
@@ -351,10 +351,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 300558，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 295987，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3",
-        "任务类型：image-text-to-text · 累计下载 300558 · 点赞 11919",
+        "任务类型：image-text-to-text · 累计下载 295987 · 点赞 11922",
         "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
       ],
       "previousGen": "Kimi-K2",

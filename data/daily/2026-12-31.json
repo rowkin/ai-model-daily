@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T02:14:42.670Z",
+  "updatedAt": "2027-01-01T02:30:32.429Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-76-0-nightly-20261230-g4b0312ccb",
@@ -52,6 +52,156 @@
       "sourceName": "GitHub · google-gemini/gemini-cli",
       "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
       "catalogModelId": "gemini-4-neon",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-4-FP8",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:24:02.000Z",
+      "toolName": "GLM-5.4-FP8",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "GLM-5.4-FP8 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 13189，标签：transformers / safetensors / glm_loop / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.4-FP8",
+        "任务类型：image-text-to-text · 累计下载 13189 · 点赞 33",
+        "核心特性标签：transformers, safetensors, glm_loop, text-generation"
+      ],
+      "previousGen": "GLM-5 / GLM-5.3",
+      "vsPrevious": {
+        "pros": [
+          "2026-12 最新升级至 1.05M 上下文，且 API 定价大幅下探至 $1.40 / $4.40 per 1M",
+          "在 SWE-bench 与多轮终端 Tool-Use 基准中保持国内第一梯队稳定性"
+        ],
+        "cons": [
+          "私有化部署高并发吞吐需较高显存规格"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥1.4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4-FP8",
+      "catalogModelId": "glm-54",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-4-BF16",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:24:02.000Z",
+      "toolName": "GLM-5.4-BF16",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "GLM-5.4-BF16 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 26509，标签：transformers / safetensors / glm_loop / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.4-BF16",
+        "任务类型：image-text-to-text · 累计下载 26509 · 点赞 224",
+        "核心特性标签：transformers, safetensors, glm_loop, text-generation"
+      ],
+      "previousGen": "GLM-5 / GLM-5.3",
+      "vsPrevious": {
+        "pros": [
+          "2026-12 最新升级至 1.05M 上下文，且 API 定价大幅下探至 $1.40 / $4.40 per 1M",
+          "在 SWE-bench 与多轮终端 Tool-Use 基准中保持国内第一梯队稳定性"
+        ],
+        "cons": [
+          "私有化部署高并发吞吐需较高显存规格"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥1.4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+      "catalogModelId": "glm-54",
+      "verified": true
+    },
+    {
+      "id": "hf-zai-org-GLM-5-4",
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:21:01.000Z",
+      "toolName": "GLM-5.4",
+      "vendor": "智谱 AI",
+      "region": "domestic",
+      "category": "domestic-reasoning",
+      "categoryLabel": "国内 · 通用推理与对话",
+      "spotlight": false,
+      "version": "image-text-to-text",
+      "title": "GLM-5.4 官方权重 / Model Card 更新",
+      "changeType": "feature",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 26325，标签：transformers / safetensors / glm_loop / text-generation。",
+      "highlights": [
+        "官方开源仓库：zai-org/GLM-5.4",
+        "任务类型：image-text-to-text · 累计下载 26325 · 点赞 1453",
+        "核心特性标签：transformers, safetensors, glm_loop, text-generation"
+      ],
+      "previousGen": "GLM-5 / GLM-5.3",
+      "vsPrevious": {
+        "pros": [
+          "2026-12 最新升级至 1.05M 上下文，且 API 定价大幅下探至 $1.40 / $4.40 per 1M",
+          "在 SWE-bench 与多轮终端 Tool-Use 基准中保持国内第一梯队稳定性"
+        ],
+        "cons": [
+          "私有化部署高并发吞吐需较高显存规格"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 620,
+        "tps": 98,
+        "reasoningOverhead": 1.5,
+        "passAt1": 0.87,
+        "avgTurnsPerTask": 1.4
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 1.4,
+        "cachedInputPer1M": 0.26,
+        "outputPer1M": 4.4
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "参考同系 API 单价：¥1.4/1M 输入，支持私有化部署控本",
+      "sourceType": "huggingface_org",
+      "sourceName": "HuggingFace · zai-org",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4",
+      "catalogModelId": "glm-54",
       "verified": true
     }
   ]

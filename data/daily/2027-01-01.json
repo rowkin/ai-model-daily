@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T02:30:32.427Z",
+  "items": [
+    {
+      "id": "gh-google-gemini-cli-v0-76-0-nightly-20270101-g4b0312ccb",
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T01:59:53Z",
+      "toolName": "Google Gemini CLI",
+      "vendor": "Google",
+      "region": "global",
+      "category": "coding-agent",
+      "categoryLabel": "产研编码工具",
+      "spotlight": true,
+      "version": "v0.76.0-nightly.20270101.g4b0312ccb",
+      "title": "Google Gemini CLI v0.76.0-nightly.20270101.g4b0312ccb (Release v0.76.0-nightly.20270101.g4b0312ccb)",
+      "changeType": "patch",
+      "summary": "Google Gemini CLI 发布 v0.76.0-nightly.20270101.g4b0312ccb 官方版本更新。",
+      "highlights": [
+        "发布官方版本 v0.76.0-nightly.20270101.g4b0312ccb，详见 GitHub Release 说明。"
+      ],
+      "rawExcerpt": "**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261230.g4b0312ccb...v0.76.0-nightly.20270101.g4b0312ccb",
+      "previousGen": "Gemini 3.1 Pro / 2.5 Pro",
+      "vsPrevious": {
+        "pros": [
+          "Antigravity Orchestrator 推荐模型，兼顾极快端到端速度与高准确率，Cache Read 仅 $0.15/1M",
+          "前端 UI / 多模态设计稿还原与全仓上下文吞吐体验极佳"
+        ],
+        "cons": [
+          "开源 Gemini CLI 已停止个人免费账号直连，需配置付费 Gemini API Key 或使用 Antigravity"
+        ]
+      },
+      "metrics": {
+        "ttftMs": 780,
+        "tps": 115,
+        "reasoningOverhead": 1.45,
+        "passAt1": 0.88,
+        "avgTurnsPerTask": 1.35
+      },
+      "pricing": {
+        "currency": "USD",
+        "inputPer1M": 3,
+        "cachedInputPer1M": 0.15,
+        "outputPer1M": 15
+      },
+      "contextWindow": "1.05M",
+      "tokenImpact": "基准 $3/1M 输入，Pass@1 约 88%",
+      "sourceType": "github_release",
+      "sourceName": "GitHub · google-gemini/gemini-cli",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb",
+      "catalogModelId": "gemini-4-neon",
+      "verified": true
+    }
+  ]
+}
