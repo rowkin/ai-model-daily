@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2027-01-01T02:30:32.429Z",
+  "updatedAt": "2027-01-02T02:28:07.954Z",
   "items": [
     {
       "id": "gh-google-gemini-cli-v0-76-0-nightly-20261230-g4b0312ccb",
@@ -67,10 +67,10 @@
       "version": "image-text-to-text",
       "title": "GLM-5.4-FP8 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 13189，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-FP8，下载量 14225，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4-FP8",
-        "任务类型：image-text-to-text · 累计下载 13189 · 点赞 33",
+        "任务类型：image-text-to-text · 累计下载 14225 · 点赞 33",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -117,10 +117,10 @@
       "version": "image-text-to-text",
       "title": "GLM-5.4-BF16 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 26509，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4-BF16，下载量 27786，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4-BF16",
-        "任务类型：image-text-to-text · 累计下载 26509 · 点赞 224",
+        "任务类型：image-text-to-text · 累计下载 27786 · 点赞 224",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",
@@ -167,10 +167,10 @@
       "version": "image-text-to-text",
       "title": "GLM-5.4 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 26325，标签：transformers / safetensors / glm_loop / text-generation。",
+      "summary": "智谱 AI 在 HuggingFace 官方组织 (zai-org) 更新了 GLM-5.4，下载量 28564，标签：transformers / safetensors / glm_loop / text-generation。",
       "highlights": [
         "官方开源仓库：zai-org/GLM-5.4",
-        "任务类型：image-text-to-text · 累计下载 26325 · 点赞 1453",
+        "任务类型：image-text-to-text · 累计下载 28564 · 点赞 1501",
         "核心特性标签：transformers, safetensors, glm_loop, text-generation"
       ],
       "previousGen": "GLM-5 / GLM-5.3",

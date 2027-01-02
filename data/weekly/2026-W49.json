@@ -3,7 +3,7 @@
   "label": "2026 第49周 (11-30 ~ 12-06)",
   "weekStart": "2026-11-30",
   "weekEnd": "2026-12-06",
-  "updatedAt": "2027-01-01T02:30:32.468Z",
+  "updatedAt": "2027-01-02T02:28:07.986Z",
   "items": [
     {
       "id": "rss-openai-news-rss-aHR0cHM6Ly9vcGVuYW",
@@ -261,7 +261,7 @@
       "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 GenFirst，下载量 0，标签：pytorch / diffusers / safetensors / diffusion。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/GenFirst",
-        "任务类型：text-to-image · 累计下载 0 · 点赞 8",
+        "任务类型：text-to-image · 累计下载 0 · 点赞 9",
         "核心特性标签：pytorch, diffusers, safetensors, diffusion"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -351,10 +351,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K3 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 295987，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K3，下载量 271787，标签：transformers / safetensors / kimi_k3 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K3",
-        "任务类型：image-text-to-text · 累计下载 295987 · 点赞 11922",
+        "任务类型：image-text-to-text · 累计下载 271787 · 点赞 11920",
         "核心特性标签：transformers, safetensors, kimi_k3, feature-extraction"
       ],
       "previousGen": "Kimi-K2",

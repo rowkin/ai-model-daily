@@ -1,7 +1,7 @@
 {
   "monthKey": "2026-11",
   "label": "2026年11月",
-  "updatedAt": "2027-01-01T02:30:32.475Z",
+  "updatedAt": "2027-01-02T02:28:07.992Z",
   "items": [
     {
       "id": "rss-antigravity-blog-rss-aHR0cHM6Ly9hbnRpZ3",
@@ -727,10 +727,10 @@
       "version": "image-text-to-text",
       "title": "Qwen2-VL-2B-Instruct 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen2-VL-2B-Instruct，下载量 854409，标签：transformers / safetensors / qwen2_vl / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen2-VL-2B-Instruct，下载量 833467，标签：transformers / safetensors / qwen2_vl / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen2-VL-2B-Instruct",
-        "任务类型：image-text-to-text · 累计下载 854409 · 点赞 533",
+        "任务类型：image-text-to-text · 累计下载 833467 · 点赞 533",
         "核心特性标签：transformers, safetensors, qwen2_vl, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -758,10 +758,10 @@
       "version": "image-text-to-text",
       "title": "Qwen3.6-27B 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen3.6-27B，下载量 835922，标签：transformers / safetensors / qwen3_5 / image-text-to-text。",
+      "summary": "阿里云 通义千问 在 HuggingFace 官方组织 (Qwen) 更新了 Qwen3.6-27B，下载量 799343，标签：transformers / safetensors / qwen3_5 / image-text-to-text。",
       "highlights": [
         "官方开源仓库：Qwen/Qwen3.6-27B",
-        "任务类型：image-text-to-text · 累计下载 835922 · 点赞 2349",
+        "任务类型：image-text-to-text · 累计下载 799343 · 点赞 2349",
         "核心特性标签：transformers, safetensors, qwen3_5, image-text-to-text"
       ],
       "previousGen": "上一代同系列开源权重",
@@ -789,10 +789,10 @@
       "version": "image-text-to-text",
       "title": "Kimi-K2.5 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K2.5，下载量 195286，标签：transformers / safetensors / kimi_k25 / feature-extraction。",
+      "summary": "月之暗面 Moonshot 在 HuggingFace 官方组织 (moonshotai) 更新了 Kimi-K2.5，下载量 189800，标签：transformers / safetensors / kimi_k25 / feature-extraction。",
       "highlights": [
         "官方开源仓库：moonshotai/Kimi-K2.5",
-        "任务类型：image-text-to-text · 累计下载 195286 · 点赞 2579",
+        "任务类型：image-text-to-text · 累计下载 189800 · 点赞 2579",
         "核心特性标签：transformers, safetensors, kimi_k25, feature-extraction"
       ],
       "previousGen": "Kimi-K2",
@@ -872,10 +872,10 @@
       "version": "image-text-to-text",
       "title": "DeepSeek-V4.1-Flash-1017 官方权重 / Model Card 更新",
       "changeType": "feature",
-      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1017，下载量 369481，标签：transformers / safetensors / deepseek_v41 / text-generation。",
+      "summary": "深度求索 DeepSeek 在 HuggingFace 官方组织 (deepseek-ai) 更新了 DeepSeek-V4.1-Flash-1017，下载量 357827，标签：transformers / safetensors / deepseek_v41 / text-generation。",
       "highlights": [
         "官方开源仓库：deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "任务类型：image-text-to-text · 累计下载 369481 · 点赞 6125",
+        "任务类型：image-text-to-text · 累计下载 357827 · 点赞 6123",
         "核心特性标签：transformers, safetensors, deepseek_v41, text-generation"
       ],
       "previousGen": "DeepSeek-V3 / R1",

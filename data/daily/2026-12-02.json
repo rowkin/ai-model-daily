@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2027-01-01T02:30:32.444Z",
+  "updatedAt": "2027-01-02T02:28:07.968Z",
   "items": [
     {
       "id": "hf-ByteDance-Seed-GenFirst",
@@ -18,7 +18,7 @@
       "summary": "字节跳动 Seed 在 HuggingFace 官方组织 (ByteDance-Seed) 更新了 GenFirst，下载量 0，标签：pytorch / diffusers / safetensors / diffusion。",
       "highlights": [
         "官方开源仓库：ByteDance-Seed/GenFirst",
-        "任务类型：text-to-image · 累计下载 0 · 点赞 8",
+        "任务类型：text-to-image · 累计下载 0 · 点赞 9",
         "核心特性标签：pytorch, diffusers, safetensors, diffusion"
       ],
       "previousGen": "上一代同系列开源权重",
